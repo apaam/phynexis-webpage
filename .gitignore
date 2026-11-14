@@ -11,6 +11,12 @@ build/
 # Doxygen output (regenerated locally / in CI)
 static/doxygen/
 
+# Product sync cache
+.cache/
+
+# Local browser automation artifacts
+.playwright-cli/
+
 # Python
 __pycache__/
 *.py[cod]

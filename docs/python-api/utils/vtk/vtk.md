@@ -3,8 +3,6 @@ title: "vtk"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# vtk
-
 > **C++**: `phynexis::utils::vtk`
 > **Python**: `phynexis.utils.vtk`
 > **Header**: `src/utils/vtk/*.hpp`

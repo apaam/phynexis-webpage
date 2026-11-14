@@ -3,8 +3,6 @@ title: "Field Views"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# Field Views
-
 > **C++**: `phynexis::fields::{FieldViewBase, ScalarFieldView, Vec3FieldView, Vec4FieldView, Vec6FieldView, VecNFieldView, VecXFieldView}`
 > **Python**: `phynexis.fields`
 > **Headers**: `src/fields/views/*.hpp`

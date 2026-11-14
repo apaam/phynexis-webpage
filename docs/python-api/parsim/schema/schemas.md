@@ -3,8 +3,6 @@ title: "Schemas"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# Schemas
-
 > **Python**: `phynexis.parsim`
 > **Headers**: `src/parsim/schema/*.hpp`
 

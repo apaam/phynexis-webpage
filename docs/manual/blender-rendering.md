@@ -2,8 +2,6 @@
 title: "Blender rendering"
 ---
 
-## Blender rendering
-
 Offline path-traced frames and animations using Blender’s **BVtkNodes** workflow. VTK sequences should use zero-padded indices (e.g. `case_000.vtk` … `case_999.vtk`) when driving time-dependent imports—see hints at the end of this page.
 
 ### Install Blender and add-ons

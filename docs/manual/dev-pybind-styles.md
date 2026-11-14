@@ -2,8 +2,6 @@
 title: "Pybind11 binding conventions"
 ---
 
-## Pybind11 binding conventions
-
 This document summarizes conventions for exposing C++ classes and functions to Python via pybind11 in the **Phynexis source tree**. End-user imports appear under the `phynexis` package; see the [Python API overview](../python-api/index.md) for the submodule map (`phynexis.netdem`, `phynexis.utils`, …).
 
 ### `__repr__` binding

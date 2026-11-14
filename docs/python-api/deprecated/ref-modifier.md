@@ -3,8 +3,6 @@ title: "ModifierManager"
 displayed_sidebar: pythonApiSidebar
 ---
 
-## ModifierManager
-
 This class manages a collection of modifiers that can be enabled or disabled.
 
 ### Constructor

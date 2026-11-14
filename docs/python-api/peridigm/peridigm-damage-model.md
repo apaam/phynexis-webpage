@@ -3,8 +3,6 @@ title: "PeriDigmDamageModel"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# PeriDigmDamageModel
-
 > **C++**: `phynexis::peridigm::PeriDigmDamageModel`  
 > **Python**: `phynexis.peridigm.PeriDigmDamageModel`  
 > **Header**: `src/peridigm/peridigm_damage_model.hpp`

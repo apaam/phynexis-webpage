@@ -3,8 +3,6 @@ title: "FieldManager"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# FieldManager
-
 > **C++**: `phynexis::fields::FieldManager`
 > **Python**: `phynexis.fields.FieldManager`
 > **Header**: `src/fields/core/manager.hpp`

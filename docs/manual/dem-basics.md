@@ -12,8 +12,6 @@ element method (DEM). The intention is to introduce the main components
 and basic computational workflow of a DEM model, providing necessary
 background information to the research presented in this dissertation.
 
-## Overview of DEM
-
 DEM is a particle-based numerical model that is particularly suitable
 for describing the mechanical behavior of bulk granular materials. It
 was first proposed by Cundall & Strack (1979) [@Cundall_Strack_1979] for the analysis of

@@ -3,8 +3,6 @@ title: "SaveOptions / LoadOptions"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# SaveOptions / LoadOptions
-
 > **C++**: `phynexis::utils::SaveOptions`, `LoadOptions`, `SaveVtkOptions`, `FileFormat`
 > **Python**: `phynexis.utils.SaveOptions`, `LoadOptions`, `SaveVtkOptions`, `FileFormat`
 > **Header**: `src/utils/serde/save_options.hpp`

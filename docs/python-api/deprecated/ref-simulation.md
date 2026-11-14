@@ -3,8 +3,6 @@ title: "Simulation"
 displayed_sidebar: pythonApiSidebar
 ---
 
-## Simulation
-
 This class represents a simulation.
 
 ### Attributes

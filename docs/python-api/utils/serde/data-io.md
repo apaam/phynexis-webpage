@@ -3,8 +3,6 @@ title: "DataIO"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# DataIO
-
 > **C++**: `phynexis::utils::DataIO`
 > **Python**: `phynexis.utils.DataIO`
 > **Header**: `src/utils/serde/data_io.hpp`

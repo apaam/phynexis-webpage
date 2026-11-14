@@ -1,0 +1,23 @@
+{
+  "files": {
+    "releases.json": "9b38f9fe1f4e981dd3980a2becb7f8c6bb553c88ed9f593465625cb026360637",
+    "skills.json": "0deda09f810fc010963856928823b3b5c0fb887053caa8dce19f4a6a42e2229e",
+    "status.json": "4da58ffbb14ce9bfaa893446e79dd29038453348b9718f2df4987550b8f09bc2"
+  },
+  "generated_at": "2026-11-14T14:28:40Z",
+  "products": {
+    "phynexis": {
+      "ref": "main",
+      "revision": "8aaed3d3ffd7"
+    },
+    "phynexis-graph": {
+      "ref": "main",
+      "revision": "5e0b06780ca7"
+    },
+    "phynexis-viewer": {
+      "ref": "main",
+      "revision": "c84cd8854041"
+    }
+  },
+  "schema_version": 1
+}

@@ -3,8 +3,6 @@ title: "LevelSetField"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# LevelSetField
-
 > **C++**: `phynexis::utils::LevelSetField`
 > **Python**: `phynexis.utils.LevelSetField`
 > **Header**: `src/utils/level_set_field.hpp`

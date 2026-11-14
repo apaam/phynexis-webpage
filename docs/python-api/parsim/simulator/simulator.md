@@ -3,8 +3,6 @@ title: "Simulator"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# Simulator
-
 > **Python**: `phynexis.parsim`
 > **Headers**: `src/parsim/simulator/*.hpp`, `src/parsim/context/*.hpp`
 

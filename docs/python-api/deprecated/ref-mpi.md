@@ -3,8 +3,6 @@ title: "MPIManager"
 displayed_sidebar: pythonApiSidebar
 ---
 
-## MPIManager
-
 This class provides an interface for MPI-based parallelism.
 
 ### Constructor

@@ -3,8 +3,6 @@ title: "Shape"
 displayed_sidebar: pythonApiSidebar
 ---
 
-## Shape
-
 This class represents a shape.
 
 ### Constructor

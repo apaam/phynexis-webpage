@@ -3,8 +3,6 @@ title: "PortInfo / MethodSignature"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# PortInfo / MethodSignature
-
 > **C++**: `phynexis::workflow::PortInfo` / `phynexis::workflow::MethodSignature`
 > **Python**: `phynexis.workflow.PortInfo` / `phynexis.workflow.MethodSignature`
 > **Header**: `src/workflow/types.hpp`

@@ -3,8 +3,6 @@ title: "FieldBase"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# FieldBase
-
 > **C++**: `phynexis::fields::FieldBase`
 > **Python**: `phynexis.fields.FieldBase`
 > **Header**: `src/fields/core/field_base.hpp`

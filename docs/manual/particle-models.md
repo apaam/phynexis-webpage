@@ -5,8 +5,6 @@ sidebar_label: "Particle models (CN draft)"
 
 [This page is prepared in Chinese, and will be part of a book aiming at beginners of DEM.]
 
-## 聚合超椭球（Poly-super-ellipsoid）
-
 ### 表达式（Formulation）
 
 超椭球的表面可表示为 [@Zhao_Zhao_2019]

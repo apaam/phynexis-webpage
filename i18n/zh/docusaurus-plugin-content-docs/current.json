@@ -1,0 +1,86 @@
+{
+  "version.label": {
+    "message": "当前",
+    "description": "The label for version current"
+  },
+  "sidebar.userGuideSidebar.category.Getting Started": {
+    "message": "开始使用",
+    "description": "The label for category 'Getting Started' in sidebar 'userGuideSidebar'"
+  },
+  "sidebar.userGuideSidebar.category.Advanced Topics": {
+    "message": "进阶主题",
+    "description": "The label for category 'Advanced Topics' in sidebar 'userGuideSidebar'"
+  },
+  "sidebar.userGuideSidebar.category.Developer Guide": {
+    "message": "开发者指南",
+    "description": "The label for category 'Developer Guide' in sidebar 'userGuideSidebar'"
+  },
+  "sidebar.userGuideSidebar.category.Theory": {
+    "message": "理论",
+    "description": "The label for category 'Theory' in sidebar 'userGuideSidebar'"
+  },
+  "sidebar.pythonApiSidebar.category.utils": {
+    "message": "utils",
+    "description": "The label for category 'utils' in sidebar 'pythonApiSidebar'"
+  },
+  "sidebar.pythonApiSidebar.category.mesh": {
+    "message": "mesh",
+    "description": "The label for category 'mesh' in sidebar 'pythonApiSidebar'"
+  },
+  "sidebar.pythonApiSidebar.category.serde": {
+    "message": "serde",
+    "description": "The label for category 'serde' in sidebar 'pythonApiSidebar'"
+  },
+  "sidebar.pythonApiSidebar.category.types": {
+    "message": "types",
+    "description": "The label for category 'types' in sidebar 'pythonApiSidebar'"
+  },
+  "sidebar.pythonApiSidebar.category.wrappers": {
+    "message": "wrappers",
+    "description": "The label for category 'wrappers' in sidebar 'pythonApiSidebar'"
+  },
+  "sidebar.pythonApiSidebar.category.fields": {
+    "message": "fields",
+    "description": "The label for category 'fields' in sidebar 'pythonApiSidebar'"
+  },
+  "sidebar.pythonApiSidebar.category.core": {
+    "message": "core",
+    "description": "The label for category 'core' in sidebar 'pythonApiSidebar'"
+  },
+  "sidebar.pythonApiSidebar.category.views": {
+    "message": "views",
+    "description": "The label for category 'views' in sidebar 'pythonApiSidebar'"
+  },
+  "sidebar.pythonApiSidebar.category.parsim": {
+    "message": "parsim",
+    "description": "The label for category 'parsim' in sidebar 'pythonApiSidebar'"
+  },
+  "sidebar.pythonApiSidebar.category.ml": {
+    "message": "ml",
+    "description": "The label for category 'ml' in sidebar 'pythonApiSidebar'"
+  },
+  "sidebar.pythonApiSidebar.category.shape": {
+    "message": "shape",
+    "description": "The label for category 'shape' in sidebar 'pythonApiSidebar'"
+  },
+  "sidebar.pythonApiSidebar.category.peridigm": {
+    "message": "peridigm",
+    "description": "The label for category 'peridigm' in sidebar 'pythonApiSidebar'"
+  },
+  "sidebar.pythonApiSidebar.category.workflow": {
+    "message": "workflow",
+    "description": "The label for category 'workflow' in sidebar 'pythonApiSidebar'"
+  },
+  "sidebar.pythonApiSidebar.category.Deprecated": {
+    "message": "已弃用",
+    "description": "The label for category 'Deprecated' in sidebar 'pythonApiSidebar'"
+  },
+  "sidebar.showcaseSidebar.category.Cases": {
+    "message": "算例",
+    "description": "The label for category 'Cases' in sidebar 'showcaseSidebar'"
+  },
+  "sidebar.showcaseSidebar.category.Gallery": {
+    "message": "图库",
+    "description": "The label for category 'Gallery' in sidebar 'showcaseSidebar'"
+  }
+}

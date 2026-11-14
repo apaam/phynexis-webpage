@@ -3,8 +3,6 @@ title: "CodedNetLaplace"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# CodedNetLaplace
-
 > **C++**: `phynexis::ml::shape::CodedNetLaplace`  
 > **Python**: `phynexis.ml.shape.CodedNetLaplace`  
 > **Header**: `src/ml/shape/coded_net_laplace.hpp`

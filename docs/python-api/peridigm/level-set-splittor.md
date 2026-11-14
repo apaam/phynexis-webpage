@@ -3,8 +3,6 @@ title: "LevelSetSplittor"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# LevelSetSplittor
-
 > **C++**: `phynexis::peridigm::LevelSetSplittor`  
 > **Python**: `phynexis.peridigm.LevelSetSplittor`  
 > **Header**: `src/peridigm/level_set_splittor.hpp`

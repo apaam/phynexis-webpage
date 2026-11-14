@@ -3,8 +3,6 @@ title: "PeriDigmSettings"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# PeriDigmSettings
-
 > **C++**: `phynexis::peridigm::PeriDigmSettings`  
 > **Python**: `phynexis.peridigm.PeriDigmSettings`  
 > **Header**: `src/peridigm/peridigm_settings.hpp`

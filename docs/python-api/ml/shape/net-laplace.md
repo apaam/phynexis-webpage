@@ -3,8 +3,6 @@ title: "NetLaplace"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# NetLaplace
-
 > **C++**: `phynexis::ml::shape::NetLaplace`  
 > **Python**: `phynexis.ml.shape.NetLaplace`  
 > **Header**: `src/ml/shape/net_laplace.hpp`

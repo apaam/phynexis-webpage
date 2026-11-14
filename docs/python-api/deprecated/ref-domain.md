@@ -3,8 +3,6 @@ title: "CellManager"
 displayed_sidebar: pythonApiSidebar
 ---
 
-## CellManager
-
 This class represents a cell manager.
 
 ### Constructor

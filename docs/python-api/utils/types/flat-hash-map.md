@@ -3,8 +3,6 @@ title: "FlatHashMap"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# FlatHashMap
-
 > **C++**: `phynexis::utils::FlatHashMap<Key, Value>`
 > **Python**: `phynexis.utils.FlatHashMap` (alias for `FlatHashMap64_32`)
 > **Header**: `src/utils/types/flat_hash_map.hpp`

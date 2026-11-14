@@ -22,8 +22,11 @@ If you only want to **use Phynexis (Python)**, open **[Manual home](https://apaa
 
 | Goal | Where to go |
 |------|-------------|
-| Install, get started, examples | [Manual home](https://apaam.github.io/webpage/docs/manual/) (**Docs**), [Installation](https://apaam.github.io/webpage/docs/manual/installation/), [Examples](https://apaam.github.io/webpage/docs/examples/) |
+| New here, or unsure where to begin | [Start here](https://apaam.github.io/webpage/start/) |
+| Daily check: what works, what changed | [Development status](https://apaam.github.io/webpage/status/), [Release notes](https://apaam.github.io/webpage/releases/) |
+| Install, get started, examples | [Manual home](https://apaam.github.io/webpage/docs/manual/) (**Docs**), [Installation](https://apaam.github.io/webpage/docs/manual/installation/), [Examples & Gallery](https://apaam.github.io/webpage/docs/showcase/) |
 | Distribution overview, PDFs, software tables | [Software & Tools](https://apaam.github.io/webpage/docs/download/) |
+| Use the site or a shipped skill from an agent | [For agents](https://apaam.github.io/webpage/agents/), [Shipped skills](https://apaam.github.io/webpage/skills/) |
 | Contact, collaboration, licensing | [About](https://apaam.github.io/webpage/docs/about/) (also linked from Download where relevant) |
 | Python API lookup | **API → Python** on the site, plus **phynexis-python-api.pdf** on the download page |
 
@@ -83,17 +86,44 @@ git_proxy_unset() { unset http_proxy https_proxy HTTP_PROXY HTTPS_PROXY; }
 | Production build (`./build/`) | `make build` |
 | Preview the production build | `make serve` |
 | Regenerate Doxygen under `static/doxygen/` | `make doxygen` |
+| Sync product status and release notes | `make sync-products` |
+| Refresh vendored KaTeX CSS/fonts | `make sync-katex` |
+| Validate committed product data | `make check` |
 | Remove build artifacts | `make clean` |
 
 Local dev URL (see `package.json` / `Makefile` for the port): <http://localhost:3001/webpage/>.
 
+### Product status and release notes
+
+The pages `/products/`, `/status/`, and `/releases/` read committed JSON under
+`src/data/generated/`. That data is generated from each product repository, not
+written here:
+
+- Each public product keeps `docs/status.yaml` in its own repository: channel,
+  version, milestone, feature matrix, known issues, and optional curated release
+  notes. Optional Chinese fields (`summary_zh`, `features[].name_zh`,
+  `milestone.name_zh`, `known_issues[].summary_zh`, `release_notes_zh`) are used
+  by the Chinese site.
+- `scripts/products.yaml` lists the products and their local checkouts.
+- `make sync-products` reads the **committed** tree at each product's `ref` and
+  writes `status.json`, `releases.json`, and `.lock.json`. Release entries come
+  from git tags plus conventional commit subjects, unless the product sets
+  `changelog.mode: curated`.
+- `make check` validates the schemas, lock hashes, docs links, and the public
+  content gate. Never edit the generated JSON by hand; CI rejects the hash
+  mismatch.
+
+Product repositories are private, so the sync runs on a local checkout and CI
+only reads the committed JSON. See `CONTRIBUTING.md` for the full workflow.
+
 ### Authoring
 
 - **Language:** Write documentation in **English** (same as the deployed site).
-- Markdown lives in `docs/`; sidebars in `sidebars.ts`. Narrative guides sit under **`docs/manual/`** (`userGuideSidebar`). Python API pages under **`docs/python-api/`** use a separate **`pythonApiSidebar`** (module tree + link back to the manual) so the manual nav is not cluttered with API entries.
+- Do not repeat the frontmatter `title` as the first `#` or `##` heading; the docs layout already renders the title as the page heading.
+- Markdown lives in `docs/`; sidebars in `sidebars.ts`. The Examples & Gallery index is MDX backed by `src/data/showcase.ts` and `src/components/ShowcaseGrid.tsx`; cases and gallery pages live under `docs/showcase/`. Narrative guides sit under **`docs/manual/`** (`userGuideSidebar`). Python API pages under **`docs/python-api/`** use a separate **`pythonApiSidebar`** (module tree + link back to the manual) so the manual nav is not cluttered with API entries.
 - Static assets go under `static/` (e.g. `static/img/foo.png` → `/img/foo.png` in Markdown).
 - Landing page: `src/pages/index.tsx`.
-- Math: KaTeX via `remark-math` + `rehype-katex` — `$inline$` and `$$display$$`.
+- Math: KaTeX via `remark-math` + `rehype-katex` — `$inline$` and `$$display$$`. The KaTeX stylesheet and fonts are vendored under `static/assets/katex/`; refresh them with `make sync-katex` after changing the `katex` dependency.
 
 ### Doxygen (C++ API reference)
 
@@ -120,8 +150,8 @@ Use **kebab-case** for files and directories (e.g. `dem-basics.md`). Keep code i
 本仓内容已面向 Phynexis（原 APAAM 项目），**计划改名为 `phynexis-webpage`，目前暂缓**。原因有二：
 
 1. **项目站地址绑定仓库名。** GitHub Pages 的项目站沿用仓库名作为路径，改名后 `https://apaam.github.io/webpage/` 会永久 404，GitHub 不会为项目站建立重定向。
-2. **发布通道尚未恢复。** apaam 组织已整体禁用 GitHub Actions（2026-08 迁往 Gitea 所致），本仓 Pages 的 `build_type` 为 `workflow`，自 2026-07-02 起未再部署。在通道恢复前改名，新站址只会挂上旧产物，样式与资源全部 404。
+2. **发布通道绑定仓库名。** 本仓的 GitHub Actions 曾单独关闭，组织策略本身允许；Pages 的 `build_type` 为 `workflow`。`.github/workflows/deploy.yml` 与 `ci.yml` 已就绪，开启仓库级 Actions 后 `push main` 即自动构建并部署。在通道恢复前改名，新站址只会挂上旧产物，样式与资源全部 404。
 
-待发布通道确定（为单仓重开 Actions，或改用 `gh-pages` 分支发布）后，再连同 `docusaurus.config.ts` 中的 `baseUrl`、`projectName`、`editUrl` 与外部引用一并改名。
+待首次重新部署验证通过后，再连同 `docusaurus.config.ts` 中的 `baseUrl`、`projectName`、`editUrl` 与外部引用一并改名。
 
-**状态：** 站点当前最新内容对应 2026-07-02 的那次部署，`main` 之后的提交尚未上线。
+**状态：** 线上产物停留在 2026-07-02，`main` 之后有积压。首次重新部署前请在本机跑 `npm run build && npm run serve`，确认积压内容与断链无误。

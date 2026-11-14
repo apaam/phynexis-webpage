@@ -3,8 +3,6 @@ title: "NeuralNet"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# NeuralNet
-
 > **C++**: `phynexis::ml::NeuralNet`  
 > **Python**: `phynexis.ml.NeuralNet`  
 > **Header**: `src/ml/neural_net.hpp`

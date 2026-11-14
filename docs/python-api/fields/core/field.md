@@ -3,8 +3,6 @@ title: "Field / ScalarField"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# Field / ScalarField
-
 > **C++**: `phynexis::fields::Field<T>`
 > **Python**: `phynexis.fields.ScalarField` / `Int32Field` / `Int64Field` / `BoolField`
 > **Header**: `src/fields/core/field.hpp`

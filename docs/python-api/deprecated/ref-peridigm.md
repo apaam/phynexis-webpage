@@ -3,8 +3,6 @@ title: "Peridigm"
 displayed_sidebar: pythonApiSidebar
 ---
 
-## Peridigm
-
 ## DomainSplittor
 
 This class represents a domain splittor.

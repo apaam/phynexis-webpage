@@ -3,8 +3,6 @@ title: "NetField"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# NetField
-
 > **C++**: `phynexis::ml::shape::NetField`  
 > **Python**: `phynexis.ml.shape.NetField`  
 > **Header**: `src/ml/shape/net_field.hpp`

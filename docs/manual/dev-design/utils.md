@@ -3,8 +3,6 @@ title: "Utils Module Design"
 sidebar_label: "Utils Design"
 ---
 
-# Utils Module Design
-
 `phynexis::utils` is the foundational utility layer. It is not a simulation module — it provides the type system, containers, serialization, math primitives, logging, geometry abstractions, and third-party library wrappers that all other modules depend on.
 
 This document explains the design rationale behind the type system, container choices, serialization architecture, and the wrapper pattern that isolates third-party dependencies.

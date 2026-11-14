@@ -3,8 +3,6 @@ title: "Voronoi"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# Voronoi
-
 > **C++**: `phynexis::utils::voronoi`
 > **Python**: `phynexis.utils.voronoi`
 > **Header**: `src/utils/voronoi/*.hpp`

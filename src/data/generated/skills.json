@@ -1,0 +1,84 @@
+{
+  "generated_at": "2026-11-14T14:28:41Z",
+  "schema_version": 1,
+  "skills": [
+    {
+      "checks": {
+        "discovery": true,
+        "docs": true,
+        "examples": true,
+        "feedback": true,
+        "install": true,
+        "triggers": true,
+        "troubleshooting": true
+      },
+      "description": "荷算（Phynexis）颗粒与多相流仿真平台引导：NetDEM 离散元 + OpenFOAM 流固耦合（CFD-DEM）。 引擎 CLI 按代对齐：phynexis-v0、phynexis-v1。装了 v1 时 phynexis 与 phynexis-v1 是同一条命令。 phynexis-server、phynexis-viewer、phynexis-graph 不分代；对不上就改引擎，不在这三个工具里分叉。 两代…",
+      "digest": "sha256:83f5a590e583e1b766bc177bc3a01f2a42bd5aa2b1ac18f1e955d0359a4b75fd",
+      "docs": "/docs/manual/",
+      "install_as": "phynexis",
+      "passed": 7,
+      "product": "phynexis",
+      "product_label": "Phynexis",
+      "references": 5,
+      "skill": "phynexis",
+      "skill_product": "phynexis-v1",
+      "source": ".agents/skills/phynexis",
+      "total": 7,
+      "triggers": 21,
+      "updated": "2026-11-14",
+      "version": "1.4.4"
+    },
+    {
+      "checks": {
+        "discovery": true,
+        "docs": true,
+        "examples": true,
+        "feedback": true,
+        "install": true,
+        "triggers": true,
+        "troubleshooting": true
+      },
+      "description": "荷视（Phynexis Viewer）像 ParaView 一样直接吃原始文件：按扩展名选 reader（.foam / .vtk / .vtk.series），用管线（reader → filter → rep）挑块、切片、等值面、阈值、流线、glyph， 再在网页里转/剖切/换色， 或用 Blender Cycles 出静帧；一份 scene.json 驱动两条车道。转出来的包（普通目录）是管线跑出来的缓存，…",
+      "digest": "sha256:c438f635356baf07962988d2cebb032b205cb40b5842224f2220d4cd70b2f049",
+      "docs": "/docs/showcase/gallery/animations/",
+      "install_as": "phynexis-viewer",
+      "passed": 7,
+      "product": "phynexis-viewer",
+      "product_label": "Phynexis Viewer",
+      "references": 10,
+      "skill": "phynexis-viewer",
+      "skill_product": "heshi",
+      "source": ".agents/skills/phynexis-viewer",
+      "total": 7,
+      "triggers": 20,
+      "updated": "2026-11-14",
+      "version": "0.2.4"
+    },
+    {
+      "checks": {
+        "discovery": true,
+        "docs": true,
+        "examples": true,
+        "feedback": true,
+        "install": true,
+        "triggers": true,
+        "troubleshooting": true
+      },
+      "description": "荷图（Phynexis Graph）图编辑器与无头图引擎：一份 JSON 图（steps）校验、翻译成 Python 运行脚本或 OpenFOAM 字典，再执行。 独立命令 phynexis-graph；装了新版引擎时也可 phynexis-v1 graph，旧代 phynexis-v0 graph。 建图/改图、把图生成运行脚本或 OpenFOAM case、跑 builtin 示例、排错走这里。 要跑算例先装引擎走…",
+      "digest": "sha256:0cc448ed30295154e548a06506ce40f16be0ea0e8e15e003ca88415469343cf7",
+      "docs": "/docs/showcase/",
+      "install_as": "phynexis-graph",
+      "passed": 7,
+      "product": "phynexis-graph",
+      "product_label": "Phynexis Graph",
+      "references": 4,
+      "skill": "phynexis-graph",
+      "skill_product": "hetu",
+      "source": "ops/skills/phynexis-graph",
+      "total": 7,
+      "triggers": 14,
+      "updated": "2026-11-14",
+      "version": "0.1.0"
+    }
+  ]
+}

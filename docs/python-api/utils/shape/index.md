@@ -3,8 +3,6 @@ title: "Shape"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# Shape
-
 > **C++**: `phynexis::utils::shape::Shape`
 > **Python**: `phynexis.utils.Shape` (alias), `phynexis.utils.shape.Shape`
 > **Header**: `src/utils/shape/shape.hpp`

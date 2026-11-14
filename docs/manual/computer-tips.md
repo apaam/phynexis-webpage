@@ -3,8 +3,6 @@ title: "Developer Tools"
 sidebar_label: "Git & workstation"
 ---
 
-## Developer Tools
-
 Notes for Linux and macOS workstations when using Git, GitHub, and related tooling alongside Phynexis development. Third-party tools linked here are **not** part of Phynexis; vet security and licensing before use.
 
 ### GitHub authentication with the `gh` CLI

@@ -3,8 +3,6 @@ title: "sampling"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# sampling
-
 > **C++**: `phynexis::utils::sampling`
 > **Python**: `phynexis.utils.sampling`
 > **Header**: `src/utils/sampling/*.hpp`

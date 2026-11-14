@@ -3,8 +3,6 @@ title: "CodedNetSDF"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# CodedNetSDF
-
 > **C++**: `phynexis::ml::shape::CodedNetSDF`  
 > **Python**: `phynexis.ml.shape.CodedNetSDF`  
 > **Header**: `src/ml/shape/coded_net_sdf.hpp`

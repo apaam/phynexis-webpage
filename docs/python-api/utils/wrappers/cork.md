@@ -3,8 +3,6 @@ title: "Cork"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# Cork
-
 > **C++**: `phynexis::utils::wrappers::CorkWrapper`
 > **Python**: `phynexis.utils.wrappers.CorkWrapper`
 > **Header**: `src/utils/wrappers/cork_wrapper.hpp`

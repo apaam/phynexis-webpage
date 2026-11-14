@@ -3,8 +3,6 @@ title: "Operators"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# Operators
-
 > **Python**: `phynexis.fields`
 > **Headers**: `src/fields/operators/*.hpp`
 

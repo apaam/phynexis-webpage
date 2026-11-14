@@ -3,8 +3,6 @@ title: "TriangleMesh"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# TriangleMesh
-
 > **C++**: `phynexis::utils::mesh::TriangleMesh`
 > **Python**: `phynexis.utils.TriangleMesh`
 > **Header**: `src/utils/mesh/triangle_mesh.hpp`

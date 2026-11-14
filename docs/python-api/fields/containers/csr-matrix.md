@@ -3,8 +3,6 @@ title: "CSRMatrix"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# CSRMatrix
-
 > **C++**: `phynexis::fields::CSRMatrix<ValueType, IndexType>`
 > **Python**: `phynexis.fields.CSRMatrix` (alias `CSRMatrixd`), `phynexis.fields.CSRMatrixi`
 > **Header**: `src/fields/containers/csr_matrix.hpp`

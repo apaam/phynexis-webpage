@@ -3,8 +3,6 @@ title: "math"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# math
-
 > **C++**: `phynexis::utils::math`
 > **Python**: `phynexis.utils.math`
 > **Header**: `src/utils/math/math.hpp`

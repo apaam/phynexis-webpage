@@ -2,8 +2,6 @@
 title: "ParaView rendering"
 ---
 
-## ParaView rendering
-
 VTK output from `DataDumper` (see [Basic usage](basic-usage.md)) opens in [ParaView](https://www.paraview.org/). File naming often follows time-step or cycle indices; use **File → Open** and select `*.vtk` or `*.vtk.series` collections as produced by your run.
 
 ### Spherical particles

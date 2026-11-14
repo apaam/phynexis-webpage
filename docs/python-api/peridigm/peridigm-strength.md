@@ -3,8 +3,6 @@ title: "PeriDigmStrength"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# PeriDigmStrength
-
 > **C++**: `phynexis::peridigm::PeriDigmStrength`  
 > **Python**: `phynexis.peridigm.PeriDigmStrength`  
 > **Header**: `src/peridigm/peridigm_strength.hpp`

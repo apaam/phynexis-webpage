@@ -3,8 +3,6 @@ title: "LevelSetFunction"
 displayed_sidebar: pythonApiSidebar
 ---
 
-## LevelSetFunction
-
 This class represents a level set function.
 
 ### Constructor

@@ -1,0 +1,116 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Generated product status",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "products"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"const": 1},
+    "generated_at": {"type": "string", "format": "date-time"},
+    "products": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "label",
+          "order",
+          "channel",
+          "summary",
+          "features",
+          "links",
+          "updated",
+          "sync"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"type": "string"},
+          "label": {"type": "string"},
+          "label_zh": {"type": "string"},
+          "order": {"type": "integer"},
+          "channel": {"enum": ["stable", "beta", "dev", "maintenance"]},
+          "summary": {"type": "string"},
+          "summary_zh": {"type": "string"},
+          "version": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "display": {"type": "string"},
+              "tag": {"type": ["string", "null"]},
+              "date": {"type": ["string", "null"]},
+              "source": {"enum": ["status", "tag", "none"]}
+            }
+          },
+          "platforms": {"type": "array", "items": {"type": "string"}},
+          "milestone": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "name": {"type": "string"},
+              "name_zh": {"type": "string"},
+              "status": {"enum": ["planned", "wip", "beta", "stable", "deprecated"]},
+              "target": {"type": "string"}
+            }
+          },
+          "features": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["name", "status"],
+              "additionalProperties": false,
+              "properties": {
+                "name": {"type": "string"},
+                "name_zh": {"type": "string"},
+                "status": {"enum": ["planned", "wip", "beta", "stable", "deprecated"]},
+                "docs": {"type": "string"}
+              }
+            }
+          },
+          "known_issues": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["summary"],
+              "additionalProperties": false,
+              "properties": {
+                "summary": {"type": "string"},
+                "summary_zh": {"type": "string"},
+                "severity": {"enum": ["minor", "major", "blocker"]},
+                "since": {"type": "string"}
+              }
+            }
+          },
+          "links": {
+            "type": "object",
+            "required": ["docs"],
+            "additionalProperties": false,
+            "properties": {
+              "docs": {"type": "string"},
+              "download": {"type": "string"},
+              "release_notes": {"type": "string"}
+            }
+          },
+          "updated": {"type": "string"},
+          "sync": {
+            "type": "object",
+            "required": ["ok", "last_success"],
+            "additionalProperties": false,
+            "properties": {
+              "ok": {"type": "boolean"},
+              "last_success": {"type": "string"}
+            }
+          },
+          "source": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "ref": {"type": "string"},
+              "revision": {"type": "string"},
+              "private": {"type": "boolean"}
+            }
+          }
+        }
+      }
+    }
+  }
+}

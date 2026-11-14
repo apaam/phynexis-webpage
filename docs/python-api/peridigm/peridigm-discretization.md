@@ -3,8 +3,6 @@ title: "PeriDigmDiscretization"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# PeriDigmDiscretization
-
 > **C++**: `phynexis::peridigm::PeriDigmDiscretization`  
 > **Python**: `phynexis.peridigm.PeriDigmDiscretization`  
 > **Header**: `src/peridigm/peridigm_discretization.hpp`

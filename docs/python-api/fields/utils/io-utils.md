@@ -3,8 +3,6 @@ title: "I/O and Utilities"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# I/O and Utilities
-
 > **Python**: `phynexis.fields`
 > **Headers**: `src/fields/utils/*.hpp`
 

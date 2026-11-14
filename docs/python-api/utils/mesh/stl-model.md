@@ -3,8 +3,6 @@ title: "STLModel"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# STLModel
-
 > **C++**: `phynexis::utils::STLModel`
 > **Python**: `phynexis.utils.STLModel`
 > **Header**: `src/utils/mesh/stl_model.hpp`
@@ -236,7 +234,7 @@ Write an `STLModel` to an OFF file.
 import phynexis
 
 # Read STL
-model = phynexis.utils.read("/Users/lzhshou/Documents/myResearch/myProjects/apaam/repo/phynexis/data/sphere.stl")
+model = phynexis.utils.read("data/sphere.stl")
 print("vertices:", len(model.vertices), "facets:", len(model.facets))
 
 # Write OFF

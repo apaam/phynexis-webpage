@@ -3,8 +3,6 @@ title: "TetMeshSplittor"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# TetMeshSplittor
-
 > **C++**: `phynexis::peridigm::TetMeshSplittor`  
 > **Python**: `phynexis.peridigm.TetMeshSplittor`  
 > **Header**: `src/peridigm/tetmesh_splittor.hpp`

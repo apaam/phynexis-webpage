@@ -3,8 +3,6 @@ title: "Vectors and Matrices"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# Vectors and Matrices
-
 > **C++**: `phynexis::utils::Vec2`, `Vec3`, `Vec4`, `Vec6`, `Mat2`, `Mat3`
 > **Python**: `phynexis.utils.Vec2d`, `Vec2i`, `Vec3d`, `Vec3i`, `Vec4d`, `Vec4i`, `Vec6d`, `Mat2d`, `Mat3d`
 > **Header**: `src/utils/types/vec*.hpp`, `mat*.hpp`

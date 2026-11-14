@@ -3,8 +3,6 @@ title: "LinkedFieldView"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# LinkedFieldView
-
 > **C++**: `phynexis::fields::LinkedFieldView`
 > **Python**: `phynexis.fields.LinkedFieldView`
 > **Header**: `src/fields/views/linked_field_view.hpp`

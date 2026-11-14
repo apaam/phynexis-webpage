@@ -2,8 +2,6 @@
 title: "Installation"
 ---
 
-## Installation
-
 The **Docs** link in the header opens the [manual home](index.md). Use this page first if you need to install or upgrade the Python package; use the sidebar for every other guide.
 
 Phynexis is distributed as a Python package. The recommended way to install is via `pip` using the wheel file provided by the authors.

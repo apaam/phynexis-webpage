@@ -1,11 +1,18 @@
 import type {ReactNode} from 'react';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import useBaseUrl from '@docusaurus/useBaseUrl';
+import Head from '@docusaurus/Head';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
 import Translate, {translate} from '@docusaurus/Translate';
 
+import ProductMatrix from '@site/src/components/ProductMatrix';
+import statusJson from '@site/src/data/generated/status.json';
+import type {StatusData} from '@site/src/types/generated';
+
 import styles from './index.module.css';
+
+const products = (statusJson as unknown as StatusData).products;
 
 function ExternalIcon(): ReactNode {
   return (
@@ -26,14 +33,30 @@ function ExternalIcon(): ReactNode {
 export default function Home(): ReactNode {
   const {siteConfig} = useDocusaurusContext();
   const doxygenHref = useBaseUrl('/doxygen/html/');
+  const heroBg = useBaseUrl('/img/hero-bg.png');
+  const heroBgWebp = useBaseUrl('/img/hero-bg.webp');
 
   return (
     <Layout
       title={translate({id: 'homepage.hero.eyebrow', message: 'Phynexis'})}
       description={translate({id: 'homepage.description', message: siteConfig.tagline})}>
+      <Head>
+        <link rel="preload" as="image" href={heroBgWebp} type="image/webp" />
+      </Head>
       <main className={styles.main}>
         <header className={styles.hero}>
-          <div className={styles.heroBg} aria-hidden />
+          <div className={styles.heroBg} aria-hidden>
+            <picture>
+              <source srcSet={heroBgWebp} type="image/webp" />
+              <img
+                src={heroBg}
+                alt=""
+                width={2848}
+                height={1600}
+                fetchPriority="high"
+              />
+            </picture>
+          </div>
           <div className={styles.container}>
             <div className={styles.heroInner}>
               <p className={styles.heroEyebrow}>
@@ -60,6 +83,12 @@ export default function Home(): ReactNode {
                 </Link>
               </div>
               <p className={styles.heroHint}>
+                <Link className={styles.heroHintLink} to="/start/">
+                  <Translate id="homepage.hero.start">Start here</Translate>
+                </Link>
+                <span className={styles.heroHintSep} aria-hidden>
+                  ·
+                </span>
                 <Link className={styles.heroHintLink} to="/docs/python-api/">
                   <Translate id="homepage.hero.pythonApi">Python API</Translate>
                 </Link>
@@ -91,6 +120,21 @@ export default function Home(): ReactNode {
                 }
               </Translate>
             </p>
+          </div>
+        </section>
+
+        <section className={styles.products} aria-labelledby="products-heading">
+          <div className={styles.container}>
+            <div className={styles.productsHead}>
+              <h2 id="products-heading" className={styles.sectionTitle}>
+                <Translate id="homepage.products.heading">Product family</Translate>
+              </h2>
+              <Link className={styles.productsLink} to="/status/">
+                <Translate id="homepage.products.status">Development status</Translate>
+                <span aria-hidden> →</span>
+              </Link>
+            </div>
+            <ProductMatrix products={products} showSummary={false} />
           </div>
         </section>
 
@@ -206,11 +250,13 @@ export default function Home(): ReactNode {
               </Link>
             </div>
             <div className={styles.pathMore}>
-              <Link to="/docs/examples/" className={styles.pathChip}>
-                <Translate id="homepage.paths.examples">Examples</Translate>
+              <Link to="/docs/showcase/" className={styles.pathChip}>
+                <Translate id="homepage.paths.showcase">
+                  Examples &amp; gallery
+                </Translate>
               </Link>
-              <Link to="/docs/gallery/animations/" className={styles.pathChip}>
-                <Translate id="homepage.paths.gallery">Gallery</Translate>
+              <Link to="/agents/" className={styles.pathChip}>
+                <Translate id="homepage.paths.agents">For agents</Translate>
               </Link>
               <a
                 href={doxygenHref}

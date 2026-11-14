@@ -2,13 +2,11 @@
 title: "CFD–DEM simulation"
 ---
 
-## CFD–DEM simulation
-
 Phynexis couples discrete-element solids with fluid solvers based on **OpenFOAM**, using solver variants such as **hybridCFDdem**, **interIBdem**, and **semiResolvedCFDdem**. This page describes how to run **bundled OpenFOAM-style cases** that ship with the **licensed Phynexis / CFDDEM source tree**.
 
 :::info Engine vs this website
 
-Paths such as `cfddem/examples/...` refer to directories **inside your engine checkout**, not the **[Examples](../examples/index.md)** section of this documentation site. The site Examples are standalone **Python scripts**; CFD–DEM tutorials live next to OpenFOAM case files in the distribution you received.
+Paths such as `cfddem/examples/...` refer to directories **inside your engine checkout**, not the **[Examples & gallery](../showcase/index.mdx)** section of this documentation site. The site examples are standalone **Python scripts**; CFD–DEM tutorials live next to OpenFOAM case files in the distribution you received.
 
 :::
 
@@ -68,7 +66,7 @@ Illustrative workflow (paths relative to your **`cfddem`** checkout):
 - Open **`interIBdem.foam`** in ParaView for the fluid fields; set **Case Type** to **Decomposed Case** when working with decomposed meshes, and optionally disable **Skip Zero Time**.
 - DEM VTK sequences typically appear under **`dem/`** (for example `particle_mesh_*.vtk.series`). For spherical particles you can group series and map velocities with ParaView filters; for CFD–fluid interfaces, a **Contour** on **`alpha.water`** at `0.5` is common for two-phase surfaces.
 
-General ParaView workflows for Phynexis VTK output (particles, walls, contact tubes, rendering) are centralized in **[ParaView rendering](paraview-rendering.md)**.
+A current solver writes `<case>.viewer` next to the case. When `dem/` holds a VTK series, that file uses the composite reader, so 荷视 opens the fluid and the particles together. See **[Phynexis Viewer](viewer.md)**. ParaView workflows for the same VTK output stay in **[ParaView rendering](paraview-rendering.md)**.
 
 ### Modifying the water-entry case
 

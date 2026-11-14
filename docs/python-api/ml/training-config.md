@@ -3,8 +3,6 @@ title: "TrainingConfig"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# TrainingConfig
-
 > **C++**: `phynexis::ml::TrainingConfig`  
 > **Python**: `phynexis.ml.TrainingConfig`  
 > **Header**: `src/ml/neural_net.hpp`

@@ -1,0 +1,312 @@
+{
+  "generated_at": "2026-11-14T14:28:40Z",
+  "products": {
+    "phynexis": {
+      "in_progress": null,
+      "label": "Phynexis",
+      "mode": "curated",
+      "releases": [
+        {
+          "date": "2026-11-13",
+          "sections": {
+            "features": [
+              "Deformable periodic cell for DEM representative volume elements.",
+              "Drucker–Prager yielding in NetFEM, with a VTK example case.",
+              ".viewer descriptors for dumps and OpenFOAM cases.",
+              "Parallel VTU shards with a merge tool."
+            ],
+            "fixes": [
+              "Prescribed particle velocity timing, and tangent IPC slides off facet corners.",
+              "CFD–DEM viscosity naming and interface-force conservation across subdomain crossings.",
+              "Six-component VTK arrays written as tensor components."
+            ]
+          },
+          "sections_zh": {
+            "features": [
+              "用于 DEM 代表性体积单元的可变形周期胞元。",
+              "NetFEM 中的 Drucker–Prager 屈服，附 VTK 示例。",
+              "为 dump 与 OpenFOAM 算例写出 .viewer 描述文件。",
+              "并行 VTU 分片与合并工具。"
+            ],
+            "fixes": [
+              "修正指定颗粒速度的时序，以及切向 IPC 滑移越过面片角点的问题。",
+              "修正 CFD–DEM 粘度命名，以及界面力跨子域边界的守恒。",
+              "六分量 VTK 数组按张量分量写出。"
+            ]
+          },
+          "tag": null,
+          "version": "1.4.4"
+        },
+        {
+          "date": "2026-10-31",
+          "sections": {
+            "features": [
+              "Site lease attached to pack upgrades.",
+              "Sphere–triangle contact query at the closest point."
+            ],
+            "fixes": [
+              "Upgrade selects the pure-Python wheel and restarts invalid cached downloads.",
+              "Prefix and bundled MPI launchers stay consistent after a pip CLI install."
+            ]
+          },
+          "sections_zh": {
+            "features": [
+              "站点租约随扩展包升级一并附加。",
+              "在最近点查询球–三角形接触。"
+            ],
+            "fixes": [
+              "升级时选择纯 Python wheel，并重启无效的缓存下载。",
+              "pip 安装 CLI 后，前缀目录与内置 MPI 启动器保持一致。"
+            ]
+          },
+          "tag": null,
+          "version": "1.4.1"
+        }
+      ]
+    },
+    "phynexis-graph": {
+      "in_progress": null,
+      "label": "Phynexis Graph",
+      "mode": "auto",
+      "releases": [
+        {
+          "date": "2026-11-01",
+          "sections": {
+            "features": [
+              "Implement app-agent bridge for hetu",
+              "Show a single member on a new node",
+              "Open topics from a .graph launch file",
+              "Open .graph topics from the app and Finder",
+              "Draw a matte dipper on the lotus bowl",
+              "Dim incompatible ports while connecting",
+              "Open saved subgraphs in a tab",
+              "Add reusable subgraph nodes",
+              "Expand subgraph instances",
+              "Add a minimap",
+              "Browse types and add them to the canvas",
+              "Trace graph execution on the canvas",
+              "Read GRAPH_UI metadata in the editor",
+              "Collapse, focus mode, and edge labels",
+              "Carry GRAPH_UI metadata",
+              "Add opt-in node tracing",
+              "Surface live graph edits with one-step undo",
+              "Document the live document bridge",
+              "Expose the live graph document over a loopback socket",
+              "Add category accents and a cleaner node card",
+              "Add the document operation core",
+              "Bundle and register the phynexis-graph skill",
+              "Add desktop updater with unified update indicator",
+              "Register the viewer probe and selection filters",
+              "Register the viewer's authoring object types",
+              "Simplify the Hetu shell and restore the last session",
+              "Store graphs as steps and compact node catalogs",
+              "Round-trip OpenFOAM cases through graphs and Python",
+              "Write phynexis-graph documents and name script variables",
+              "Replace the puzzle app icon with the lotus graph",
+              "项目统一配置 project.yaml",
+              "Add frozen CLI, wheel hooks, and CPack archive"
+            ],
+            "fixes": [
+              "Filter app.subscribe events per connection",
+              "Place ports on the card border",
+              "Omit measured node size from saved graphs",
+              "Frame nodes after they are measured",
+              "Retry topic open and record why it failed",
+              "Send Tauri command arguments in camelCase",
+              "Show attribute values on the card",
+              "Keep edited literal values when saving",
+              "Keep desktop png icons as RGBA",
+              "Keep the webview responsive in the background",
+              "Stage the app bundle after VERSION is defined",
+              "Use the client's download glyph and keep the topbar static",
+              "Show the update dot only for an offer or a restart",
+              "Notarize the macOS app with Developer ID",
+              "Show 荷图 · Hetu in the window title",
+              "Bundle full src tree and bootstrap frozen graph CLI"
+            ]
+          },
+          "tag": "v0.1.0",
+          "version": "0.1.0"
+        }
+      ]
+    },
+    "phynexis-viewer": {
+      "in_progress": null,
+      "label": "Phynexis Viewer",
+      "mode": "auto",
+      "releases": [
+        {
+          "date": "2026-11-01",
+          "sections": {
+            "features": [
+              "A project is a plain directory plus a sibling .viewer pointer",
+              "Implement the agent bridge for heshi",
+              "Redraw the Heshi icon as mesh beside a cloud",
+              "Read parallel .vtu shards and .pvd collections",
+              "A first-open view that frames the result, not the room",
+              "Open on the last frame",
+              "Say when a channel ends before the timeline does",
+              "Add a single-instance viewer server with parent-death detection",
+              "\"All\" is the default, and saying so",
+              "Pick from what the data has, not from memory",
+              "Bundle and register the phynexis-viewer skill",
+              "Readable scenes — water that reflects, colour scales on a log axis",
+              "Replace the recent-row delete icon with a menu",
+              "Share popover placement and fix the pipeline menu anchor",
+              "ParaView-aligned filters, toolbar state, and a colour legend",
+              "Mesh channels keep the per-element velocity and force",
+              "Bundle the converter as an onedir sidecar",
+              "Open .viewer project pointers, including double-click"
+            ],
+            "fixes": [
+              "Clip analytic planes along their own axes",
+              "Indent pipeline tree items by depth",
+              "Skip the UInt64 length prefix in VTU appended blocks",
+              "Restore instanced geometry from the authored pose",
+              "Shapes.bin index offsets drifted by per-group vertex alignment",
+              "Compute vertex normals when the shape library ships none",
+              "Cull back faces of instanced shapes now that shells orient outward",
+              "Orient each shell of a compound shape by its own volume sign",
+              "Report the true colorBy/material/shape mode on scene-mirrored nodes",
+              "Keep the pipeline tab in step with a curated scene",
+              "One type scale for the chrome",
+              "Harden server record typing and error paths",
+              "Extract Block offers the series the reader read",
+              "Stage the app bundle after VERSION is defined",
+              "Colour a baked mesh by its per-element fields",
+              "Draw mesh channels that arrive as triangle strips",
+              "Keep the .blend engine and flag unknown palettes",
+              "Open a document that launched the app"
+            ]
+          },
+          "tag": "v0.2.4",
+          "version": "0.2.4"
+        },
+        {
+          "date": "2026-10-27",
+          "sections": {
+            "features": [
+              "Fit all frames or the current frame",
+              "Larger glyphs for the view-direction buttons",
+              "ParaView-style axis triads for the view buttons",
+              "Zoom to fit that keeps the current view direction",
+              "ParaView-style transport, zoom, and hover hints",
+              "All frames and the correct up axis for the noodles example",
+              "New-project flow, project mode, and the noodles example",
+              "Open project folders and build them with the converter",
+              "Project directories, `project build`, and a scripting session",
+              "Read VTK POLYDATA directly and split it by block",
+              "Validate pipeline, scene graph, topology and references",
+              "Generated JSON schemas, shared with Python",
+              "VSCode-style sidebar + inspector layout",
+              "Selection, glyph and streamTracer filters in the worker",
+              "Contour, calculator and probe filters in the worker",
+              "Warp-by-vector filter, Python and browser in step",
+              "Worker-live filter edits recompute in the browser",
+              "Browser-side slice/threshold/clip filters in a worker",
+              "Parse PXTP topology and expose it through FrameSource",
+              "Convert on the tailnet, render locally"
+            ],
+            "fixes": [
+              "Centre the view triads in their buttons",
+              "Show the noodles bowl whole",
+              "Uniform toolbar button and glyph sizes",
+              "Smaller timeline thumb, distinct play and step icons",
+              "Welcome behaviour matches Heyue's tabs",
+              "Do not pick hidden actors",
+              "Align the three column headers and drop the panel title row",
+              "Tubes honour the scene's colour-by field",
+              "Drop the duplicate frame around composite inspector controls",
+              "The welcome tab is an empty state, not a permanent tab",
+              "Fresh filter params on worker-live recompute, two build fixes",
+              "Close three TS/Python drift holes",
+              "Refresh packages when a job ends on the websocket"
+            ]
+          },
+          "tag": "v0.2.3",
+          "version": "0.2.3"
+        },
+        {
+          "date": "2026-10-26",
+          "sections": {
+            "features": [
+              "Publication-quality liquid bridge and contact-angle figures",
+              "Bed, phase, wetness, contact-line and liquid-bridge nodes"
+            ],
+            "fixes": [
+              "Write the 256px PNG named by the bundle list",
+              "Use the app icon for the NSIS installer",
+              "Give the app icon a Windows 11 rounded silhouette",
+              "Give the scour bed a contrasting ramp",
+              "Keep the default scenes lane-consistent",
+              "Honour hidden channels and explicit material colours",
+              "Read binary polyMesh and real CFD-DEM field shapes",
+              "Use the client's download glyph and keep the titlebar static"
+            ]
+          },
+          "tag": "v0.2.2",
+          "version": "0.2.2"
+        },
+        {
+          "date": "2026-10-26",
+          "sections": {
+            "features": [
+              "Pipeline source tree and schema property panel",
+              "Unify update indicator states and colors",
+              "Cache filter outputs on disk",
+              "Add cone and sphere glyph entities",
+              "Draw point channels at a bounded level of detail",
+              "Add probe and selection as pipeline nodes",
+              "Draw labels as a point-channel representation",
+              "Draw the colour legend and render PNG sequences",
+              "Support nested multiblock groups end to end",
+              "Ship an example pipeline and lock the node catalog"
+            ],
+            "fixes": [
+              "Hide the manual colour range until it is chosen",
+              "Raise the update badge only for a real offer"
+            ]
+          },
+          "tag": "v0.2.1",
+          "version": "0.2.1"
+        },
+        {
+          "date": "2026-10-26",
+          "sections": {
+            "features": [
+              "Complete the v2 CFD-DEM data path, VTK mesh fallback, probes and time averaging",
+              "Signed auto-updates and a heshi release channel",
+              "Add derivative fields and wireframe representation",
+              "Add own CFD-DEM pipeline and v2 data model",
+              "Keep the window title fixed and close tabs with Cmd+W",
+              "Keep projects and appearance in the window chrome",
+              "Author a .viewer project from a constructor",
+              "Restore the main window frame before show",
+              "Read OpenFOAM case dictionaries as objects",
+              "Add channel objects for bed surfaces and slices",
+              "Share the local Tauri target across apps",
+              "Center larger particles on the desktop icon",
+              "A desktop shell, and rods and OpenFOAM in the same scene",
+              "Procedural assets, and buildings that read as buildings",
+              "Packaging, distribution and the agent surface"
+            ],
+            "fixes": [
+              "Stamp only the version line in tauri.conf.json",
+              "Allow the page to close and focus the window",
+              "Track unsaved view edits and keep Ctrl+W on Windows and Linux",
+              "Make Cmd+Q and the red button ask before quitting with several tabs",
+              "Notarize the macOS app with Developer ID",
+              "Show 荷视 · Heshi in the window title",
+              "Publish the viewer shell as Heshi",
+              "Serve-package.sh creates public/ if the clone has no such directory",
+              "Stop tracking the dev symlink"
+            ]
+          },
+          "tag": "v0.2.0",
+          "version": "0.2.0"
+        }
+      ]
+    }
+  },
+  "schema_version": 1
+}

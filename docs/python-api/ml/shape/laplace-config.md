@@ -3,8 +3,6 @@ title: "LaplaceConfig"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# LaplaceConfig
-
 > **C++**: `phynexis::ml::shape::NetLaplace::LaplaceConfig`  
 > **Python**: `phynexis.ml.shape.LaplaceConfig`  
 > **Header**: `src/ml/shape/net_laplace.hpp`

@@ -3,8 +3,6 @@ title: "StringUtils"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# StringUtils
-
 > **C++**: `phynexis::utils::to_string`
 > **Python**: `phynexis.utils.to_string`
 > **Header**: `src/utils/string_utils.hpp`

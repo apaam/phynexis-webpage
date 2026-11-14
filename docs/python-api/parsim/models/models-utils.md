@@ -3,8 +3,6 @@ title: "Models and Utils"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# Models and Utils
-
 > **Python**: `phynexis.parsim`
 > **Headers**: `src/parsim/models/*.hpp`, `src/parsim/utils/*.hpp`
 

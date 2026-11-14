@@ -1,0 +1,55 @@
+name: Documentation or skill gap
+description: A page or shipped skill is wrong, missing, or does not match the installed version.
+title: "[docs] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form when a documentation page or a shipped agent skill is
+        wrong, incomplete, or out of date. Please include enough context for a
+        maintainer to reproduce the gap without asking follow-up questions.
+  - type: input
+    id: product
+    attributes:
+      label: Product
+      description: Phynexis, Hetu (Phynexis Graph), or Heshi (Phynexis Viewer)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Installed version
+      description: Output of `<product> --version` or the release tag.
+    validations:
+      required: true
+  - type: input
+    id: skill
+    attributes:
+      label: Skill and skill version
+      description: For example `phynexis` 1.4.4, or "not using a skill".
+  - type: input
+    id: page
+    attributes:
+      label: Page URL
+      description: The page that is wrong or missing.
+      placeholder: https://apaam.github.io/webpage/docs/...
+  - type: textarea
+    id: tried
+    attributes:
+      label: What the agent or user tried
+      description: The task, the commands or API calls, and the relevant output.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should have happened
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What actually happened
+      description: Include errors, wrong instructions, or the missing section.
+    validations:
+      required: true

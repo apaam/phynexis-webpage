@@ -3,8 +3,6 @@ title: "PeriDigmBlock"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# PeriDigmBlock
-
 > **C++**: `phynexis::peridigm::PeriDigmBlock`  
 > **Python**: `phynexis.peridigm.PeriDigmBlock`  
 > **Header**: `src/peridigm/peridigm_block.hpp`

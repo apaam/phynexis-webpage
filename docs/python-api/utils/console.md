@@ -3,8 +3,6 @@ title: "Console"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# Console
-
 > **C++**: `phynexis::utils::console`
 > **Python**: `phynexis.utils`
 > **Header**: `src/utils/console.hpp`

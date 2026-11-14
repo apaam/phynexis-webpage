@@ -3,8 +3,6 @@ title: "TimeUtils"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# TimeUtils
-
 > **C++**: `phynexis::utils::get_time_micros`
 > **Python**: `phynexis.utils.get_time_micros`
 > **Header**: `src/utils/time_utils.hpp`

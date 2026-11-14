@@ -3,8 +3,6 @@ title: "wrappers"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# wrappers
-
 > **C++**: `phynexis::utils::wrappers`
 > **Python**: `phynexis.utils.wrappers`
 > **Header**: `src/utils/wrappers/*.hpp`

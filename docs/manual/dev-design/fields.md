@@ -3,8 +3,6 @@ title: "Fields Module Design"
 sidebar_label: "Field Design"
 ---
 
-# Fields Module Design
-
 `phynexis::fields` is the storage and access layer for per-index data arrays. It is used throughout Phynexis (DEM, FEM, CFD–DEM, peridynamics, ML) to store particle properties, mesh node attributes, contact pair data, and any other quantity that varies with a contiguous index.
 
 This document explains the design rationale behind the class hierarchy and the relationships between metadata, schemas, layouts, storage, and views.

@@ -3,8 +3,6 @@ title: "FieldType"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# FieldType
-
 > **C++**: `phynexis::ml::shape::FieldType`  
 > **Python**: `phynexis.ml.shape.FieldType`  
 > **Header**: `src/ml/shape/net_field.hpp`

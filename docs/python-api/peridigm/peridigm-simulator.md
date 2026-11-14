@@ -3,8 +3,6 @@ title: "PeriDigmSimulator"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# PeriDigmSimulator
-
 > **C++**: `phynexis::peridigm::PeriDigmSimulator`  
 > **Python**: `phynexis.peridigm.PeriDigmSimulator`  
 > **Header**: `src/peridigm/peridigm_simulator.hpp`

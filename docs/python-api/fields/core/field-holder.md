@@ -3,8 +3,6 @@ title: "FieldHolder"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# FieldHolder
-
 > **C++**: `phynexis::fields::FieldHolder`
 > **Python**: `phynexis.fields.FieldHolder`
 > **Header**: `src/fields/core/field_holder.hpp`

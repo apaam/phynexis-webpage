@@ -2,8 +2,6 @@
 title: "Basic Usage"
 ---
 
-## Basic Usage
-
 This guide covers common tasks when working with the Phynexis Python API.
 
 The examples use short `phynexis.<Class>` names where symbols are exposed at package scope for convenience. The canonical layout uses lazily loaded submodules (`phynexis.netdem`, `phynexis.workflow`, …); see the [Python API overview](../python-api/index.md) and adjust imports if your build differs.
@@ -86,7 +84,7 @@ See [Restart and Checkpoint](tips/read-restart.md) for full details.
 
 ### Visualization
 
-VTK output from `DataDumper` opens directly in ParaView. Step-by-step recipes (point sprites vs reconstructed meshes, contact tubes, OSPRay, animations) are kept in **[ParaView rendering](paraview-rendering.md)** so this page stays focused on running and checkpointing simulations.
+A current export also writes a `.viewer` case file beside the dump. Open that file in 荷视; the steps are in **[Phynexis Viewer](viewer.md)**. VTK output from `DataDumper` still opens in ParaView. Recipes for point sprites, reconstructed meshes, contact tubes, OSPRay, and animations stay in **[ParaView rendering](paraview-rendering.md)**.
 
 ## Post-Processing
 

@@ -3,8 +3,6 @@ title: "OpenMP"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# OpenMP
-
 > **C++**: `phynexis::utils::parallel` / OpenMP runtime
 > **Python**: `phynexis.utils`
 > **Header**: `src/utils/parallel/parallel.hpp`

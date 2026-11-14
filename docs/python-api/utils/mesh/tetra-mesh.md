@@ -3,8 +3,6 @@ title: "TetraMesh"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# TetraMesh
-
 > **C++**: `phynexis::utils::mesh::TetraMesh`
 > **Python**: `phynexis.utils.TetraMesh`
 > **Header**: `src/utils/mesh/tetra_mesh.hpp`

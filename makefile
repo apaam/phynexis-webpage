@@ -1,4 +1,6 @@
-.PHONY: dev build serve doxygen pdf install clean check-python-api-md-tables
+.PHONY: dev build serve doxygen pdf install clean check-python-api-md-tables typecheck sync-products check-products check-changelog check ci sync-katex
+
+PY ?= $(shell test -x .venv/bin/python && echo .venv/bin/python || echo python3)
 
 install:
 	npm install
@@ -11,6 +13,31 @@ build:
 
 serve: build
 	npm run serve
+
+typecheck:
+	npm run typecheck
+
+sync-products:
+	$(PY) scripts/sync_products.py
+	$(PY) scripts/sync_skills.py
+
+sync-skills:
+	$(PY) scripts/sync_skills.py
+
+check-products:
+	$(PY) scripts/check_product_data.py
+
+check-changelog:
+	$(PY) scripts/check_public_changelog.py
+
+check: check-products check-changelog typecheck build
+
+ci: check
+
+sync-katex:
+	cp node_modules/katex/dist/katex.min.css static/assets/katex/katex.min.css
+	rm -rf static/assets/katex/fonts
+	cp -R node_modules/katex/dist/fonts static/assets/katex/fonts
 
 doxygen:
 	rm -rf static/doxygen

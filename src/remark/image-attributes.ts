@@ -42,6 +42,8 @@ function removeAttr(attrs: any[], name: string) {
 
 function applyImgAttrs(img: any, raw: string): void {
   const explicit = new Set<string>();
+  const naturalWidth = Number(getAttr(img.attributes, 'width')?.value);
+  const naturalHeight = Number(getAttr(img.attributes, 'height')?.value);
   for (const tok of raw.trim().split(/\s+/)) {
     if (tok.startsWith('.')) {
       setAttr(img.attributes, 'className', tok.slice(1));
@@ -56,8 +58,30 @@ function applyImgAttrs(img: any, raw: string): void {
       explicit.add(key);
     }
   }
-  if (explicit.has('width') && !explicit.has('height')) removeAttr(img.attributes, 'height');
-  if (explicit.has('height') && !explicit.has('width')) removeAttr(img.attributes, 'width');
+  if (explicit.has('width') && !explicit.has('height')) {
+    const width = Number(getAttr(img.attributes, 'width')?.value);
+    if (Number.isFinite(width) && width > 0 && naturalWidth > 0 && naturalHeight > 0) {
+      setAttr(
+        img.attributes,
+        'height',
+        String(Math.round((naturalHeight * width) / naturalWidth)),
+      );
+    } else {
+      removeAttr(img.attributes, 'height');
+    }
+  }
+  if (explicit.has('height') && !explicit.has('width')) {
+    const height = Number(getAttr(img.attributes, 'height')?.value);
+    if (Number.isFinite(height) && height > 0 && naturalWidth > 0 && naturalHeight > 0) {
+      setAttr(
+        img.attributes,
+        'width',
+        String(Math.round((naturalWidth * height) / naturalHeight)),
+      );
+    } else {
+      removeAttr(img.attributes, 'width');
+    }
+  }
 }
 
 function makeFigure(img: any, alt: string): any {
@@ -80,6 +104,14 @@ function makeFigure(img: any, alt: string): any {
 export default function remarkImageAttributes() {
   return (tree: any) => {
     visit(tree, (node: any) => {
+      if (isImgJsx(node)) {
+        if (!getAttr(node.attributes, 'loading')) {
+          setAttr(node.attributes, 'loading', 'lazy');
+        }
+        if (!getAttr(node.attributes, 'decoding')) {
+          setAttr(node.attributes, 'decoding', 'async');
+        }
+      }
       if (!Array.isArray(node?.children)) return;
       const kids = node.children;
       for (let i = 0; i < kids.length; i++) {

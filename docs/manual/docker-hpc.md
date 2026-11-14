@@ -2,8 +2,6 @@
 title: "Docker and HPC"
 ---
 
-## Docker and HPC
-
 Phynexis can be containerized for reproducible deployment on local workstations or HPC clusters. The snippets below assume you have the **Phynexis C++ source** under the terms of your distribution (this documentation repo does not ship the engine).
 
 Containers help keep compiler, MPI, and dependency stacks consistent across development, testing, and production machines.

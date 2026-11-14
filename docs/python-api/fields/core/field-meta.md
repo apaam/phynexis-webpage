@@ -3,8 +3,6 @@ title: "FieldMeta"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# FieldMeta
-
 > **C++**: `phynexis::fields::FieldMeta`
 > **Python**: `phynexis.fields.FieldMeta`
 > **Header**: `src/fields/core/field_meta.hpp`

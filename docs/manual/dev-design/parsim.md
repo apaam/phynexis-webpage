@@ -3,8 +3,6 @@ title: "Parsim Module Design"
 sidebar_label: "Parsim Design"
 ---
 
-# Parsim Module Design
-
 `phynexis::parsim` (Parallel Simulation) is the core simulation framework of Phynexis. It is not a physics model — it is the orchestration layer that defines how simulations are structured, executed, and parallelized. All domain-specific modules (DEM, FEM, CFD-DEM, peridynamics) build on top of parsim.
 
 This document explains the computational graph model, the phase-based operator system, domain decomposition, and the deferred initialization pattern that enables domain-specific extensions.

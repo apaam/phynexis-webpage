@@ -3,8 +3,6 @@ title: "operators"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# operators
-
 > **C++**: `phynexis::parsim::operators`
 > **Python**: `phynexis.parsim.operators`
 > **Header**: `src/parsim/operators/*.hpp`

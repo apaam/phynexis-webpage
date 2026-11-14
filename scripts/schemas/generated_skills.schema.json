@@ -1,0 +1,75 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Shipped skill index",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "skills"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"const": 1},
+    "generated_at": {"type": "string", "format": "date-time"},
+    "skills": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "product",
+          "product_label",
+          "skill_product",
+          "skill",
+          "version",
+          "install_as",
+          "digest",
+          "description",
+          "triggers",
+          "references",
+          "checks",
+          "passed",
+          "total",
+          "docs",
+          "source",
+          "updated"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "product": {"type": "string"},
+          "product_label": {"type": "string"},
+          "skill_product": {"type": "string"},
+          "skill": {"type": "string"},
+          "version": {"type": "string"},
+          "install_as": {"type": "string"},
+          "digest": {"type": "string", "pattern": "^sha256:[0-9a-f]{64}$"},
+          "description": {"type": "string"},
+          "triggers": {"type": "integer", "minimum": 0},
+          "references": {"type": "integer", "minimum": 0},
+          "checks": {
+            "type": "object",
+            "required": [
+              "triggers",
+              "install",
+              "discovery",
+              "examples",
+              "troubleshooting",
+              "docs",
+              "feedback"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "triggers": {"type": "boolean"},
+              "install": {"type": "boolean"},
+              "discovery": {"type": "boolean"},
+              "examples": {"type": "boolean"},
+              "troubleshooting": {"type": "boolean"},
+              "docs": {"type": "boolean"},
+              "feedback": {"type": "boolean"}
+            }
+          },
+          "passed": {"type": "integer", "minimum": 0},
+          "total": {"type": "integer", "minimum": 1},
+          "docs": {"type": "string"},
+          "source": {"type": "string"},
+          "updated": {"type": "string"}
+        }
+      }
+    }
+  }
+}

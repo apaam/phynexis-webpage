@@ -2,8 +2,6 @@
 title: "Architecture & Development"
 ---
 
-## Architecture & Development
-
 This guide is for developers extending or maintaining the **Phynexis simulation engine** (C++ core and pybind11 layer). It assumes access to the licensed Phynexis **source tree**, not this repository—which only hosts the public documentation site.
 
 ### Code Architecture

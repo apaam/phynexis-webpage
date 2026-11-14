@@ -3,8 +3,6 @@ title: "PeriDigmMaterial"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# PeriDigmMaterial
-
 > **C++**: `phynexis::peridigm::PeriDigmMaterial`  
 > **Python**: `phynexis.peridigm.PeriDigmMaterial`  
 > **Header**: `src/peridigm/peridigm_material.hpp`

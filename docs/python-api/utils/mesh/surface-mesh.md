@@ -3,8 +3,6 @@ title: "SurfaceMesh"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# SurfaceMesh
-
 > **C++**: `phynexis::utils::mesh::SurfaceMesh`
 > **Python**: `phynexis.utils.SurfaceMesh`
 > **Header**: `src/utils/mesh/surface_mesh.hpp`

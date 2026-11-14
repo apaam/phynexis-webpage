@@ -3,8 +3,6 @@ title: "Field Schemas"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# Field Schemas
-
 > **C++**: `phynexis::fields::{Scalar,Vec3,Vec4,Vec6,VecN,VecX}FieldSchema`
 > **Python**: `phynexis.fields.{ScalarFieldSchema,Vec3FieldSchema,Vec4FieldSchema,Vec6FieldSchema,VecNFieldSchema,VecXFieldSchema}`
 > **Header**: `src/fields/schema/*.hpp`

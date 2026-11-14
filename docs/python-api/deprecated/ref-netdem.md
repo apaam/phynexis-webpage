@@ -3,8 +3,6 @@ title: "PyNetDEM"
 displayed_sidebar: pythonApiSidebar
 ---
 
-## PyNetDEM
-
 PyNetDEM is a Python interface for NetDEM.
 
 ### Modules

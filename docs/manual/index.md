@@ -27,6 +27,7 @@ Use the sidebar to browse every guide—under **Getting Started**, **Phynexis Ov
 
 | Page | What it covers |
 |------|----------------|
+| [Phynexis Viewer](viewer.md) | Open a dump in 荷视, including the case file and a remote server |
 | [ParaView rendering](paraview-rendering.md) | Scientific visualization |
 | [Blender rendering](blender-rendering.md) | Offline rendering |
 
@@ -62,6 +63,6 @@ Python reference pages use their **own left sidebar** (module tree only). Open *
 
 ## Outside this manual
 
-- [Examples](../examples/index.md) — runnable scripts
-- [Gallery — animations](../gallery/animations.md), [snapshots](../gallery/snapshots.md)
+- [Examples & gallery](../showcase/index.mdx) — runnable scripts and visual results
+- [Gallery — animations](../showcase/gallery/animations.md), [snapshots](../showcase/gallery/snapshots.md)
 - [Download](../download/index.md) — software, tools, PDF export

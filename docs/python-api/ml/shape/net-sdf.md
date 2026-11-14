@@ -3,8 +3,6 @@ title: "NetSDF"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# NetSDF
-
 > **C++**: `phynexis::ml::shape::NetSDF`  
 > **Python**: `phynexis.ml.shape.NetSDF`  
 > **Header**: `src/ml/shape/net_sdf.hpp`

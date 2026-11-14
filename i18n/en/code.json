@@ -14,6 +14,10 @@
   "homepage.hero.install": {
     "message": "Install"
   },
+  "homepage.hero.start": {
+    "message": "Start here",
+    "description": "Start here link in the hero"
+  },
   "homepage.hero.manual": {
     "message": "Manual"
   },
@@ -82,6 +86,14 @@
   },
   "homepage.paths.examples": {
     "message": "Examples"
+  },
+  "homepage.paths.showcase": {
+    "message": "Examples & gallery",
+    "description": "Examples and gallery link on the landing page"
+  },
+  "homepage.paths.agents": {
+    "message": "For agents",
+    "description": "Agent guide link on the landing page"
   },
   "homepage.paths.gallery": {
     "message": "Gallery"

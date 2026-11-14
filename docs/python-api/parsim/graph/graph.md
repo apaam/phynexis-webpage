@@ -3,8 +3,6 @@ title: "Graph"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# Graph
-
 > **Python**: `phynexis.parsim`
 > **Headers**: `src/parsim/graph/*.hpp`
 

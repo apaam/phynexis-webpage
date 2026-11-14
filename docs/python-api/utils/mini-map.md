@@ -3,8 +3,6 @@ title: "MiniMap"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# MiniMap
-
 > **C++**: `phynexis::utils::MiniMap<Int64, Int64>`
 > **Python**: `phynexis.utils.MiniMapIdx64`
 > **Header**: `src/utils/mini_map.hpp`

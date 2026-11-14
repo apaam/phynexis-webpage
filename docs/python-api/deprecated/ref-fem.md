@@ -3,8 +3,6 @@ title: "TetMesh"
 displayed_sidebar: pythonApiSidebar
 ---
 
-## TetMesh
-
 This class represents a tetrahedral mesh.
 
 ### Constructor

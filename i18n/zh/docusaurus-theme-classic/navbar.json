@@ -1,0 +1,90 @@
+{
+  "title": {
+    "message": "Phynexis",
+    "description": "The title in the navbar"
+  },
+  "logo.alt": {
+    "message": "Phynexis",
+    "description": "The alt text of navbar logo"
+  },
+  "item.label.Products": {
+    "message": "产品",
+    "description": "Navbar item with label Products"
+  },
+  "item.label.Docs": {
+    "message": "文档",
+    "description": "Navbar item with label Docs"
+  },
+  "item.label.API": {
+    "message": "API",
+    "description": "Navbar item with label API"
+  },
+  "item.label.Examples": {
+    "message": "示例",
+    "description": "Navbar item with label Examples"
+  },
+  "item.label.Gallery": {
+    "message": "图库",
+    "description": "Navbar item with label Gallery"
+  },
+  "item.label.Download": {
+    "message": "下载",
+    "description": "Navbar item with label Download"
+  },
+  "item.label.About": {
+    "message": "关于",
+    "description": "Navbar item with label About"
+  },
+  "item.label.Overview": {
+    "message": "概览",
+    "description": "Navbar item with label Overview"
+  },
+  "item.label.Development status": {
+    "message": "研发进度",
+    "description": "Navbar item with label Development status"
+  },
+  "item.label.Release notes": {
+    "message": "发布记录",
+    "description": "Navbar item with label Release notes"
+  },
+  "item.label.Python": {
+    "message": "Python",
+    "description": "Navbar item with label Python"
+  },
+  "item.label.C++ (Doxygen)": {
+    "message": "C++ (Doxygen)",
+    "description": "Navbar item with label C++ (Doxygen)"
+  },
+  "item.label.Start": {
+    "message": "开始",
+    "description": "Navbar item with label Start"
+  },
+  "item.label.Status": {
+    "message": "研发状态",
+    "description": "Navbar item with label Status"
+  },
+  "item.label.Releases": {
+    "message": "发布",
+    "description": "Navbar item with label Releases"
+  },
+  "item.label.Manual": {
+    "message": "手册",
+    "description": "Navbar item with label Manual"
+  },
+  "item.label.Python API": {
+    "message": "Python API",
+    "description": "Navbar item with label Python API"
+  },
+  "item.label.Examples & Gallery": {
+    "message": "算例与图库",
+    "description": "Navbar item with label Examples & Gallery"
+  },
+  "item.label.For agents": {
+    "message": "智能体入口",
+    "description": "Navbar item with label For agents"
+  },
+  "item.label.Shipped skills": {
+    "message": "随包技能",
+    "description": "Navbar item with label Shipped skills"
+  }
+}

@@ -3,8 +3,6 @@ title: "PyTorchUtils"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# PyTorchUtils
-
 > **C++**: `phynexis::ml::PyTorchUtils`  
 > **Python**: `phynexis.ml.PyTorchUtils`  
 > **Header**: `src/ml/pytorch_interface.hpp`

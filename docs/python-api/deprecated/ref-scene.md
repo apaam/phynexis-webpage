@@ -3,8 +3,6 @@ title: "DEMObjectPool"
 displayed_sidebar: pythonApiSidebar
 ---
 
-## DEMObjectPool
-
 This class represents a pool of DEM objects.
 
 ### Constructor

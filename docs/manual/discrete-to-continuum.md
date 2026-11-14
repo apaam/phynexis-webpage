@@ -5,8 +5,6 @@ sidebar_label: "Stress & homogenization (CN draft)"
 
 [This page is prepared in Chinese, and will be part of a book aiming at beginners of DEM.]
 
-## 应力 (Stress)
-
 基于连续性介质理论，材料的动量守恒方程可表示为（忽略体力及加速度项）
 
 $$

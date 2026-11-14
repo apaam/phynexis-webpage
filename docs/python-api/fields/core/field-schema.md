@@ -3,8 +3,6 @@ title: "FieldSchema"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# FieldSchema
-
 > **C++**: `phynexis::fields::FieldSchema`
 > **Python**: `phynexis.fields.FieldSchema`
 > **Header**: `src/fields/core/field_schema.hpp`

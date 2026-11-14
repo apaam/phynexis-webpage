@@ -1,0 +1,134 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Product status metadata",
+  "type": "object",
+  "required": ["schema", "product", "features", "links"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {"const": 1},
+    "product": {
+      "type": "object",
+      "required": ["id", "label", "order", "channel", "summary"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"type": "string", "pattern": "^[a-z0-9-]+$"},
+        "label": {"type": "string", "minLength": 1},
+        "label_zh": {"type": "string", "minLength": 1},
+        "order": {"type": "integer", "minimum": 1},
+        "channel": {"enum": ["stable", "beta", "dev", "maintenance"]},
+        "summary": {"type": "string", "minLength": 8},
+        "summary_zh": {"type": "string", "minLength": 4}
+      }
+    },
+    "version": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "latest_tag": {"type": ["string", "null"]},
+        "tag_pattern": {"type": "string", "minLength": 1},
+        "display": {"type": "string", "minLength": 1},
+        "date": {"type": "string", "format": "date"}
+      }
+    },
+    "platforms": {
+      "type": "array",
+      "items": {"type": "string", "minLength": 1},
+      "uniqueItems": true
+    },
+    "milestone": {
+      "type": "object",
+      "required": ["name", "status"],
+      "additionalProperties": false,
+      "properties": {
+        "name": {"type": "string", "minLength": 1},
+        "name_zh": {"type": "string", "minLength": 1},
+        "status": {"enum": ["planned", "wip", "beta", "stable", "deprecated"]},
+        "target": {"type": "string", "minLength": 1}
+      }
+    },
+    "features": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "status"],
+        "additionalProperties": false,
+        "properties": {
+          "name": {"type": "string", "minLength": 1},
+          "name_zh": {"type": "string", "minLength": 1},
+          "status": {"enum": ["planned", "wip", "beta", "stable", "deprecated"]},
+          "docs": {"type": "string", "pattern": "^/docs/"}
+        }
+      }
+    },
+    "known_issues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["summary"],
+        "additionalProperties": false,
+        "properties": {
+          "summary": {"type": "string", "minLength": 1},
+          "summary_zh": {"type": "string", "minLength": 1},
+          "severity": {"enum": ["minor", "major", "blocker"]},
+          "since": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "links": {
+      "type": "object",
+      "required": ["docs"],
+      "additionalProperties": false,
+      "properties": {
+        "docs": {"type": "string", "pattern": "^/"},
+        "download": {"type": "string", "pattern": "^/"},
+        "release_notes": {"type": "string", "pattern": "^/"}
+      }
+    },
+    "changelog": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "mode": {"enum": ["auto", "curated"]},
+        "public_types": {
+          "type": "array",
+          "items": {"type": "string", "minLength": 1},
+          "uniqueItems": true
+        },
+        "exclude_scopes": {
+          "type": "array",
+          "items": {"type": "string", "minLength": 1},
+          "uniqueItems": true
+        },
+        "show_unreleased": {"type": "boolean"},
+        "max_releases": {"type": "integer", "minimum": 1, "maximum": 50}
+      }
+    },
+    "release_notes": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "date": {"type": "string", "format": "date"},
+          "features": {"type": "array", "items": {"type": "string"}},
+          "fixes": {"type": "array", "items": {"type": "string"}},
+          "performance": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "release_notes_zh": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "date": {"type": "string", "format": "date"},
+          "features": {"type": "array", "items": {"type": "string"}},
+          "fixes": {"type": "array", "items": {"type": "string"}},
+          "performance": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "updated": {"type": "string", "format": "date"}
+  }
+}

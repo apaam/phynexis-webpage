@@ -5,6 +5,7 @@ import remarkMath from 'remark-math';
 import rehypeKatex from 'rehype-katex';
 import rehypeCitation from 'rehype-citation';
 import remarkImageAttributes from './src/remark/image-attributes';
+import rehypeTableScope from './src/rehype/table-scope';
 
 const baseUrl = '/webpage/';
 
@@ -34,11 +35,12 @@ const config: Config = {
   organizationName: 'apaam',
   projectName: 'webpage',
 
-  onBrokenLinks: 'warn',
+  onBrokenLinks: 'throw',
+  onBrokenAnchors: 'throw',
   markdown: {
     format: 'detect',
     hooks: {
-      onBrokenMarkdownLinks: 'warn',
+      onBrokenMarkdownLinks: 'throw',
     },
   },
 
@@ -64,32 +66,108 @@ const config: Config = {
           routeBasePath: 'docs',
           sidebarPath: './sidebars.ts',
           editUrl: 'https://github.com/apaam/webpage/edit/main/',
+          showLastUpdateTime: true,
+          showLastUpdateAuthor: false,
           remarkPlugins: [remarkMath, remarkImageAttributes],
           rehypePlugins: [
             rehypeKatex,
             [rehypeCitation, {bibliography: './static/files/refs.bib'}],
+            rehypeTableScope,
           ],
         },
         blog: false,
         theme: {
-          customCss: './src/css/custom.css',
+          customCss: [
+            './src/css/custom.css',
+            './src/css/product-pages.css',
+            './src/css/showcase.css',
+          ],
         },
       } satisfies Preset.Options,
     ],
   ],
 
+  plugins: [
+    [
+      '@docusaurus/plugin-client-redirects',
+      {
+        redirects: [
+          {from: '/docs/examples', to: '/docs/showcase'},
+          {from: '/docs/examples/index', to: '/docs/showcase'},
+          {
+            from: '/docs/examples/random-packing',
+            to: '/docs/showcase/cases/random-packing',
+          },
+          {
+            from: '/docs/examples/blade-mixing',
+            to: '/docs/showcase/cases/blade-mixing',
+          },
+          {
+            from: '/docs/examples/granular-mixing',
+            to: '/docs/showcase/cases/granular-mixing',
+          },
+          {
+            from: '/docs/examples/triaxial-compression',
+            to: '/docs/showcase/cases/triaxial-compression',
+          },
+          {
+            from: '/docs/examples/angle-of-repose',
+            to: '/docs/showcase/cases/angle-of-repose',
+          },
+          {
+            from: '/docs/gallery',
+            to: '/docs/showcase/gallery/animations',
+          },
+          {
+            from: '/docs/gallery/animations',
+            to: '/docs/showcase/gallery/animations',
+          },
+          {
+            from: '/docs/gallery/snapshots',
+            to: '/docs/showcase/gallery/snapshots',
+          },
+        ],
+      },
+    ],
+  ],
+
   stylesheets: [
     {
-      href: 'https://cdn.jsdelivr.net/npm/katex@0.13.24/dist/katex.min.css',
+      href: `${baseUrl}assets/katex/katex.min.css`,
       type: 'text/css',
-      integrity:
-        'sha384-odtC+0UGzzFL/6PNoE8rX/SPcQDXBJ+uRepguP4QkPCm2LBxH3FA3y+fKSiJ+AmM',
-      crossorigin: 'anonymous',
+    },
+  ],
+
+  headTags: [
+    {
+      tagName: 'meta',
+      attributes: {
+        name: 'theme-color',
+        content: '#ffffff',
+        media: '(prefers-color-scheme: light)',
+      },
+    },
+    {
+      tagName: 'meta',
+      attributes: {
+        name: 'theme-color',
+        content: '#0c0c0e',
+        media: '(prefers-color-scheme: dark)',
+      },
+    },
+    {
+      tagName: 'link',
+      attributes: {
+        rel: 'preload',
+        as: 'image',
+        href: `${baseUrl}img/hero-bg.webp`,
+        type: 'image/webp',
+      },
     },
   ],
 
   themeConfig: {
-    image: 'img/logo.svg',
+    image: 'img/og.jpg',
     colorMode: {
       defaultMode: 'light',
       disableSwitch: false,
@@ -100,21 +178,27 @@ const config: Config = {
       logo: {
         alt: 'Phynexis',
         src: 'img/logo.svg',
+        width: 32,
+        height: 32,
       },
       items: [
         {
-          to: '/docs/manual/',
-          label: 'Docs',
+          to: '/start/',
+          label: 'Start',
           position: 'left',
         },
         {
           type: 'dropdown',
-          label: 'API',
+          label: 'Docs',
           position: 'left',
           items: [
             {
+              to: '/docs/manual/',
+              label: 'Manual',
+            },
+            {
               to: '/docs/python-api/',
-              label: 'Python',
+              label: 'Python API',
             },
             {
               href: pathnameForStaticAsset('doxygen/html/'),
@@ -122,17 +206,34 @@ const config: Config = {
               target: '_blank',
               rel: 'noopener noreferrer',
             },
+            {
+              to: '/docs/showcase/',
+              label: 'Examples & Gallery',
+            },
+            {
+              to: '/agents/',
+              label: 'For agents',
+            },
+            {
+              to: '/skills/',
+              label: 'Shipped skills',
+            },
           ],
         },
         {
-          to: '/docs/examples/',
+          to: '/products/',
+          label: 'Products',
           position: 'left',
-          label: 'Examples',
         },
         {
-          to: '/docs/gallery/animations/',
+          to: '/status/',
+          label: 'Status',
           position: 'left',
-          label: 'Gallery',
+        },
+        {
+          to: '/releases/',
+          label: 'Releases',
+          position: 'left',
         },
         {
           to: '/docs/download/',
@@ -153,6 +254,15 @@ const config: Config = {
     footer: {
       style: 'light',
       links: [
+        {
+          title: 'Products',
+          items: [
+            {label: 'Start here', to: '/start/'},
+            {label: 'Overview', to: '/products/'},
+            {label: 'Development status', to: '/status/'},
+            {label: 'Release notes', to: '/releases/'},
+          ],
+        },
         {
           title: 'Manual',
           items: [
@@ -175,7 +285,9 @@ const config: Config = {
         {
           title: 'Resources',
           items: [
-            {label: 'Examples', to: '/docs/examples/'},
+            {label: 'Examples & Gallery', to: '/docs/showcase/'},
+            {label: 'For agents', to: '/agents/'},
+            {label: 'Shipped skills', to: '/skills/'},
             {label: 'Download', to: '/docs/download/'},
           ],
         },
@@ -183,6 +295,10 @@ const config: Config = {
           title: 'About',
           items: [
             {label: 'About', to: '/docs/about/'},
+            {
+              label: 'Contribute',
+              href: 'https://github.com/apaam/webpage/blob/main/CONTRIBUTING.md',
+            },
             {
               label: 'APAAM lab site',
               href: 'https://lzhshou.github.io/docs/publications/papers/',

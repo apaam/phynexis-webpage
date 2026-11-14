@@ -1,0 +1,90 @@
+{
+  "link.title.Products": {
+    "message": "产品",
+    "description": "The title of the footer links column with title=Products in the footer"
+  },
+  "link.title.Manual": {
+    "message": "手册",
+    "description": "The title of the footer links column with title=Manual in the footer"
+  },
+  "link.title.API": {
+    "message": "API",
+    "description": "The title of the footer links column with title=API in the footer"
+  },
+  "link.title.Resources": {
+    "message": "资源",
+    "description": "The title of the footer links column with title=Resources in the footer"
+  },
+  "link.title.About": {
+    "message": "关于",
+    "description": "The title of the footer links column with title=About in the footer"
+  },
+  "link.item.label.Overview": {
+    "message": "概览",
+    "description": "The label of footer link with label=Overview linking to /products/"
+  },
+  "link.item.label.Development status": {
+    "message": "研发状态",
+    "description": "The label of footer link with label=Development status linking to /status/"
+  },
+  "link.item.label.Release notes": {
+    "message": "发布记录",
+    "description": "The label of footer link with label=Release notes linking to /releases/"
+  },
+  "link.item.label.Manual home": {
+    "message": "手册首页",
+    "description": "The label of footer link with label=Manual home linking to /docs/manual/"
+  },
+  "link.item.label.Installation": {
+    "message": "安装",
+    "description": "The label of footer link with label=Installation linking to /docs/manual/installation/"
+  },
+  "link.item.label.Python API": {
+    "message": "Python API",
+    "description": "The label of footer link with label=Python API linking to /docs/python-api/"
+  },
+  "link.item.label.C++ (Doxygen)": {
+    "message": "C++ (Doxygen)",
+    "description": "The label of footer link with label=C++ (Doxygen) linking to pathname:///doxygen/html/"
+  },
+  "link.item.label.Examples": {
+    "message": "示例",
+    "description": "The label of footer link with label=Examples linking to /docs/examples/"
+  },
+  "link.item.label.Download": {
+    "message": "下载",
+    "description": "The label of footer link with label=Download linking to /docs/download/"
+  },
+  "link.item.label.About": {
+    "message": "关于",
+    "description": "The label of footer link with label=About linking to /docs/about/"
+  },
+  "link.item.label.APAAM lab site": {
+    "message": "APAAM 实验室主页",
+    "description": "The label of footer link with label=APAAM lab site linking to https://lzhshou.github.io/docs/publications/papers/"
+  },
+  "copyright": {
+    "message": "© 2026 Phynexis · APAAM Lab",
+    "description": "The footer copyright"
+  },
+  "link.item.label.Start here": {
+    "message": "从这里开始",
+    "description": "The label of footer link with label=Start here linking to /start/"
+  },
+  "link.item.label.Contribute": {
+    "message": "参与贡献",
+    "description": "The label of footer link with label=Contribute linking to https://github.com/apaam/webpage/blob/main/CONTRIBUTING.md"
+  },
+  "link.item.label.Examples & Gallery": {
+    "message": "算例与图库",
+    "description": "The label of footer link with label=Examples & Gallery linking to /docs/showcase/"
+  },
+  "link.item.label.For agents": {
+    "message": "智能体入口",
+    "description": "The label of footer link with label=For agents linking to /agents/"
+  },
+  "link.item.label.Shipped skills": {
+    "message": "随包技能",
+    "description": "The label of footer link with label=Shipped skills linking to /skills/"
+  }
+}

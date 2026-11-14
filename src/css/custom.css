@@ -8,6 +8,8 @@
    ============================================================================ */
 
 :root {
+  color-scheme: light;
+
   /* Primary Accent - Deep Teal */
   --ifm-color-primary: #0d7377;
   --ifm-color-primary-dark: #0a5c5f;
@@ -26,7 +28,7 @@
   /* Text Colors - Apple-style neutral gray */
   --ifm-font-color-base: #1d1d1f;
   --ifm-font-color-secondary: #6e6e73;
-  --ifm-font-color-tertiary: #86868b;
+  --ifm-font-color-tertiary: #75757a;
   --ifm-font-color-muted: #a1a1a6;
 
   /* Interactive States */
@@ -82,6 +84,8 @@
    ============================================================================ */
 
 [data-theme='dark'] {
+  color-scheme: dark;
+
   /* Primary Accent - Bright Teal for dark */
   --ifm-color-primary: #14a3a8;
   --ifm-color-primary-dark: #0d7377;
@@ -140,6 +144,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
 }
 
 body {
@@ -148,6 +153,63 @@ body {
   font-family: var(--ifm-font-family-base);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+/* Interaction defaults */
+a,
+button,
+[role='button'],
+summary {
+  -webkit-tap-highlight-color: rgba(13, 115, 119, 0.18);
+}
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible,
+[role='button']:focus-visible,
+[tabindex]:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}
+
+.theme-doc-markdown :is(h1, h2, h3, h4) {
+  text-wrap: balance;
+  scroll-margin-top: 5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .button:hover,
+  .pagination-nav__link:hover {
+    transform: none;
+  }
+}
+
+/* Chinese docs: content language notice */
+.doc-i18n-notice {
+  margin: 0 0 1.5rem;
+  padding: 0.75rem 1rem;
+  border-left: 3px solid var(--ifm-color-primary);
+  border-radius: 0 8px 8px 0;
+  background: var(--ifm-background-surface-color);
+  color: var(--ifm-font-color-secondary);
+  font-size: 0.875rem;
+  line-height: 1.6;
 }
 
 /* Selection */
@@ -174,6 +236,7 @@ body {
 }
 
 .navbar__brand {
+  flex-shrink: 0;
   font-weight: 600;
   font-size: 1.25rem;
   color: var(--ifm-font-color-base);
@@ -193,7 +256,9 @@ body {
   color: var(--ifm-font-color-secondary);
   padding: 0.5rem 1rem;
   border-radius: 8px;
-  transition: all 0.2s ease;
+  transition:
+    color 0.2s ease,
+    background-color 0.2s ease;
 }
 
 .navbar__link:hover {
@@ -223,7 +288,9 @@ body {
   border-radius: 8px;
   margin: 0 0.5rem;
   padding: 0.5rem 1rem;
-  transition: all 0.2s ease;
+  transition:
+    color 0.2s ease,
+    background-color 0.2s ease;
 }
 
 .dropdown__link:hover {
@@ -563,7 +630,12 @@ table tr:hover td {
   border-radius: 100px;
   font-weight: 500;
   padding: 0.75rem 1.5rem;
-  transition: all 0.3s ease;
+  transition:
+    color 0.2s ease,
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
 }
 
 .button--primary {
@@ -605,7 +677,11 @@ table tr:hover td {
   border: 1px solid var(--ifm-border-color);
   border-radius: 12px;
   padding: 1rem;
-  transition: all 0.3s ease;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
 }
 
 .pagination-nav__link:hover {
@@ -634,7 +710,7 @@ html {
   scrollbar-color: rgba(0, 0, 0, 0.08) transparent;
 }
 
-[data-theme='dark'] html {
+html[data-theme='dark'] {
   scrollbar-color: rgba(255, 255, 255, 0.28) transparent;
 }
 
@@ -678,7 +754,9 @@ html {
   display: flex;
   align-items: center;
   justify-content: center;
-  transition: all 0.2s ease;
+  transition:
+    color 0.2s ease,
+    background-color 0.2s ease;
 }
 
 .header-github-link:hover {
@@ -1103,6 +1181,7 @@ html {
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
+  scroll-margin-top: 5rem;
 }
 
 .videoGrid video {

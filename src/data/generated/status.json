@@ -1,0 +1,236 @@
+{
+  "generated_at": "2026-11-14T14:28:40Z",
+  "products": [
+    {
+      "channel": "beta",
+      "features": [
+        {
+          "docs": "/docs/manual/basic-usage/",
+          "name": "NetDEM contact solvers (sphere, facet, GJK, SDF)",
+          "name_zh": "NetDEM 接触求解器（球、面片、GJK、SDF）",
+          "status": "stable"
+        },
+        {
+          "docs": "/docs/manual/docker-hpc/",
+          "name": "Hybrid OpenMP and MPI parallelism",
+          "name_zh": "OpenMP 与 MPI 混合并行",
+          "status": "stable"
+        },
+        {
+          "docs": "/docs/manual/cfddem-simulation/",
+          "name": "CFD–DEM coupling solvers",
+          "name_zh": "CFD–DEM 耦合求解器",
+          "status": "beta"
+        },
+        {
+          "docs": "/docs/python-api/",
+          "name": "Python API and phynexis-v1 CLI",
+          "name_zh": "Python API 与 phynexis-v1 命令行",
+          "status": "beta"
+        },
+        {
+          "docs": "/docs/python-api/ml/",
+          "name": "Machine-learned shape fields",
+          "name_zh": "机器学习形状场",
+          "status": "beta"
+        },
+        {
+          "docs": "/docs/manual/viewer/",
+          "name": "VTK export and viewer descriptors",
+          "name_zh": "VTK 导出与 viewer 描述文件",
+          "status": "beta"
+        }
+      ],
+      "id": "phynexis",
+      "known_issues": [],
+      "label": "Phynexis",
+      "label_zh": "荷算",
+      "links": {
+        "docs": "/docs/manual/",
+        "download": "/docs/download/"
+      },
+      "milestone": {
+        "name": "Packaging and upgrade path",
+        "name_zh": "打包与升级路径",
+        "status": "wip",
+        "target": "2026-Q4"
+      },
+      "order": 1,
+      "platforms": [
+        "linux-x86_64",
+        "macos-arm64"
+      ],
+      "source": {
+        "private": true,
+        "ref": "main",
+        "revision": "8aaed3d3ffd7"
+      },
+      "summary": "Universal particle engine integrating NetDEM and CFD–DEM for granular and fluid–solid systems.",
+      "summary_zh": "集成 NetDEM 与 CFD–DEM 的通用颗粒引擎，面向颗粒材料与流固系统。",
+      "sync": {
+        "last_success": "2026-11-14",
+        "ok": true
+      },
+      "updated": "2026-11-14",
+      "version": {
+        "date": "2026-11-13",
+        "display": "1.4.4",
+        "source": "status",
+        "tag": null
+      }
+    },
+    {
+      "channel": "beta",
+      "features": [
+        {
+          "docs": "/docs/manual/viewer/",
+          "name": "Raw .foam, .vtk, and .vtk.series readers",
+          "name_zh": "原始 .foam、.vtk、.vtk.series 读取",
+          "status": "stable"
+        },
+        {
+          "docs": "/docs/manual/viewer/",
+          "name": "Pipeline editor (slice, threshold, isosurface, streamlines, glyph)",
+          "name_zh": "管线编辑器（切片、阈值、等值面、流线、glyph）",
+          "status": "beta"
+        },
+        {
+          "docs": "/docs/manual/viewer/",
+          "name": "Scene authoring and interactive rendering",
+          "name_zh": "场景编辑与交互渲染",
+          "status": "beta"
+        },
+        {
+          "name": "Desktop installers for macOS, Windows, and Linux",
+          "name_zh": "macOS、Windows、Linux 桌面安装包",
+          "status": "beta"
+        },
+        {
+          "docs": "/docs/manual/viewer/",
+          "name": "Image and video export",
+          "name_zh": "图片与视频导出",
+          "status": "beta"
+        },
+        {
+          "docs": "/docs/manual/viewer/",
+          "name": "Remote conversion server with a session key",
+          "name_zh": "带会话密钥的远程转换服务",
+          "status": "beta"
+        },
+        {
+          "docs": "/docs/manual/viewer/",
+          "name": "Open a remote folder from a saved host",
+          "name_zh": "从已保存的主机打开远程文件夹",
+          "status": "beta"
+        }
+      ],
+      "id": "phynexis-viewer",
+      "known_issues": [],
+      "label": "Phynexis Viewer",
+      "label_zh": "荷视",
+      "links": {
+        "docs": "/docs/manual/viewer/",
+        "download": "/docs/download/"
+      },
+      "milestone": {
+        "name": "Scene pipeline stabilization",
+        "name_zh": "场景管线稳定化",
+        "status": "wip",
+        "target": "2026-Q4"
+      },
+      "order": 2,
+      "platforms": [
+        "macos-arm64",
+        "windows-x86_64",
+        "linux-x86_64"
+      ],
+      "source": {
+        "private": true,
+        "ref": "main",
+        "revision": "c84cd8854041"
+      },
+      "summary": "Interactive viewer for DEM and CFD–DEM results, with a pipeline editor and scene authoring.",
+      "summary_zh": "用于 DEM 与 CFD–DEM 结果的交互式查看器，含管线编辑与场景编辑。",
+      "sync": {
+        "last_success": "2026-11-14",
+        "ok": true
+      },
+      "updated": "2026-11-14",
+      "version": {
+        "date": "2026-11-01",
+        "display": "0.2.4",
+        "source": "tag",
+        "tag": "v0.2.4"
+      }
+    },
+    {
+      "channel": "dev",
+      "features": [
+        {
+          "name": "Graph JSON validation and node library resolution",
+          "name_zh": "图 JSON 校验与节点库解析",
+          "status": "stable"
+        },
+        {
+          "name": "DAG ordering and JSON-to-Python translation",
+          "name_zh": "DAG 排序与 JSON→Python 翻译",
+          "status": "stable"
+        },
+        {
+          "name": "CLI validate, translate, and run",
+          "name_zh": "命令行校验、翻译与运行",
+          "status": "stable"
+        },
+        {
+          "name": "Desktop editor for authoring .graph projects",
+          "name_zh": "用于编辑 .graph 工程的桌面编辑器",
+          "status": "beta"
+        },
+        {
+          "name": "Agent bridge for editing graphs",
+          "name_zh": "用于编辑图的智能体桥接",
+          "status": "wip"
+        }
+      ],
+      "id": "phynexis-graph",
+      "known_issues": [],
+      "label": "Phynexis Graph",
+      "label_zh": "荷图",
+      "links": {
+        "docs": "/products/",
+        "download": "/docs/download/"
+      },
+      "milestone": {
+        "name": "Editor and catalog alignment",
+        "name_zh": "编辑器与目录对齐",
+        "status": "wip",
+        "target": "2026-Q4"
+      },
+      "order": 3,
+      "platforms": [
+        "macos-arm64",
+        "windows-x86_64",
+        "linux-x86_64"
+      ],
+      "source": {
+        "private": true,
+        "ref": "main",
+        "revision": "5e0b06780ca7"
+      },
+      "summary": "Headless graph engine and editor that turns JSON graphs into simulation scripts and OpenFOAM dictionaries.",
+      "summary_zh": "无头图引擎与编辑器，把 JSON 图转换为模拟脚本和 OpenFOAM 字典。",
+      "sync": {
+        "last_success": "2026-11-14",
+        "ok": true
+      },
+      "updated": "2026-11-14",
+      "version": {
+        "date": "2026-11-01",
+        "display": "0.1.0",
+        "source": "tag",
+        "tag": "v0.1.0"
+      }
+    }
+  ],
+  "schema_version": 1
+}

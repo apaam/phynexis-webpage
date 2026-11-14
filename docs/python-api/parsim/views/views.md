@@ -3,8 +3,6 @@ title: "views"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# views
-
 > **C++**: `phynexis::parsim::{NodeView,EdgeView,HyperEdgeView,PropertiesView}`
 > **Python**: `phynexis.parsim.{NodeViewByIndex,NodeViewById,EdgeViewByIndex,EdgeViewById,HyperEdgeViewByIndex,HyperEdgeViewById,PropertiesView}`
 > **Header**: `src/parsim/views/*.hpp`

@@ -1,0 +1,48 @@
+# Product sources for the generated status and release pages.
+#
+# scripts/sync_products.py reads this file, resolves each local checkout at
+# `ref`, reads `<status_path>` from the committed tree, and writes
+# src/data/generated/{status,releases}.json plus .lock.json.
+#
+# Only products listed here appear on the public site. Keep internal products
+# (for example phynexis-server) out of this file.
+#
+#   local_path   - checkout relative to the site repository root
+#   ref          - branch or tag read with `git show`; never the working tree
+#   tag_pattern  - glob used to derive the current version when status.yaml
+#                  does not set `version.display`
+#   skill_dir    - shipped agent skill directory in the product repository
+#   skill_product- provider id used by `xiaohe skills` (phynexis-v1, heshi, hetu)
+#   skill_install_as - workspace skill name after `xiaohe skills sync`
+#   skill_docs   - site page that covers the skill's workflow
+products:
+  - id: phynexis
+    label: Phynexis
+    local_path: ../phynexis
+    ref: main
+    status_path: docs/status.yaml
+    tag_pattern: "v*"
+    skill_dir: .agents/skills/phynexis
+    skill_product: phynexis-v1
+    skill_install_as: phynexis
+    skill_docs: /docs/manual/
+  - id: phynexis-viewer
+    label: Phynexis Viewer
+    local_path: ../phynexis-viewer
+    ref: main
+    status_path: docs/status.yaml
+    tag_pattern: "v*"
+    skill_dir: .agents/skills/phynexis-viewer
+    skill_product: heshi
+    skill_install_as: phynexis-viewer
+    skill_docs: /docs/showcase/gallery/animations/
+  - id: phynexis-graph
+    label: Phynexis Graph
+    local_path: ../phynexis-graph
+    ref: main
+    status_path: docs/status.yaml
+    tag_pattern: "v*"
+    skill_dir: ops/skills/phynexis-graph
+    skill_product: hetu
+    skill_install_as: phynexis-graph
+    skill_docs: /docs/showcase/

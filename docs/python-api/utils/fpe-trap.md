@@ -3,8 +3,6 @@ title: "FPE Traps"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# FPE Traps
-
 > **C++**: `phynexis::utils::fpe`
 > **Python**: `phynexis.utils`
 > **Header**: `src/utils/fpe_trap.hpp`

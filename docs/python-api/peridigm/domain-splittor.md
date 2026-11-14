@@ -3,8 +3,6 @@ title: "DomainSplittor"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# DomainSplittor
-
 > **C++**: `phynexis::peridigm::DomainSplittor`  
 > **Python**: `phynexis.peridigm.DomainSplittor`  
 > **Header**: `src/peridigm/domain_splittor.hpp`

@@ -3,8 +3,6 @@ title: "SDFCalculator"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# SDFCalculator
-
 > **C++**: `phynexis::utils::SDFCalculator`
 > **Python**: `phynexis.utils.SDFCalculator`
 > **Header**: `src/utils/sdf_calculator.hpp`

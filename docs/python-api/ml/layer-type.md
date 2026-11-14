@@ -3,8 +3,6 @@ title: "LayerType"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# LayerType
-
 > **C++**: `phynexis::ml::LayerType`  
 > **Python**: `phynexis.ml.LayerType`  
 > **Header**: `src/ml/neural_net.hpp`

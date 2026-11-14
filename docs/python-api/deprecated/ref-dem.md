@@ -3,8 +3,6 @@ title: "ContactModel"
 displayed_sidebar: pythonApiSidebar
 ---
 
-## ContactModel
-
 This class represents a contact model.
 
 ### Constructor

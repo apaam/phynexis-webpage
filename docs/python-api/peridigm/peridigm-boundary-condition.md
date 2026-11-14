@@ -3,8 +3,6 @@ title: "PeriDigmBoundaryCondition"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# PeriDigmBoundaryCondition
-
 > **C++**: `phynexis::peridigm::PeriDigmBoundaryCondition`  
 > **Python**: `phynexis.peridigm.PeriDigmBoundaryCondition`  
 > **Header**: `src/peridigm/peridigm_boundary_condition.hpp`

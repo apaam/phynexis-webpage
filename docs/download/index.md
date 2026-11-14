@@ -2,8 +2,6 @@
 title: "Software & Tools"
 ---
 
-## Software & Tools
-
 ### Phynexis
 
 Phynexis is distributed to academic and industrial collaborators under a research license agreement. For access to the source code, pre-built binaries, or licensing inquiries, please [contact us](../about/index.md).

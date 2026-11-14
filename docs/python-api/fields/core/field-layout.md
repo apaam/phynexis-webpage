@@ -3,8 +3,6 @@ title: "FieldLayout"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# FieldLayout
-
 > **C++**: `phynexis::fields::FieldLayout` (alias for `VecX<FieldMeta>`)
 > **Python**: `phynexis.fields.FieldLayout`
 > **Header**: `src/fields/core/field_layout.hpp`

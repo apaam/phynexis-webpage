@@ -2,8 +2,6 @@
 title: "Theory overview"
 ---
 
-## Theory overview
-
 This page introduces background material on the discrete element method (DEM) and related theory in Phynexis. Use the sibling pages in **Theory** for full detail on each topic.
 
 ### Core DEM concepts

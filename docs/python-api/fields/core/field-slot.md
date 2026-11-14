@@ -3,8 +3,6 @@ title: "FieldSlot"
 displayed_sidebar: pythonApiSidebar
 ---
 
-# FieldSlot
-
 > **C++**: `phynexis::fields::FieldSlot`
 > **Python**: `phynexis.fields.FieldSlot`
 > **Header**: `src/fields/core/field_slot.hpp`
