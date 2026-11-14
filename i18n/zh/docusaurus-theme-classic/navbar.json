@@ -51,10 +51,6 @@
     "message": "Python",
     "description": "Navbar item with label Python"
   },
-  "item.label.C++ (Doxygen)": {
-    "message": "C++ (Doxygen)",
-    "description": "Navbar item with label C++ (Doxygen)"
-  },
   "item.label.Start": {
     "message": "开始",
     "description": "Navbar item with label Start"

@@ -29,18 +29,6 @@
   padding: 0;
 }
 
-.srOnly {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
-}
-
 /* ----- Hero ----- */
 
 .hero {
@@ -405,13 +393,6 @@
   border-color: rgba(13, 115, 119, 0.45);
   color: var(--landing-accent);
   background: rgba(13, 115, 119, 0.06);
-}
-
-.externalGlyph {
-  width: 0.9rem;
-  height: 0.9rem;
-  flex-shrink: 0;
-  opacity: 0.75;
 }
 
 /* ----- Outro ----- */

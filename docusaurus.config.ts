@@ -9,16 +9,6 @@ import rehypeTableScope from './src/rehype/table-scope';
 
 const baseUrl = '/webpage/';
 
-/**
- * Escape hatch for static files under `static/`: same pattern as Markdown `pathname:///pdf/...`.
- * Link strips `pathname://` and prepends `baseUrl` so the browser loads `/webpage/...`, not `/...`
- * (otherwise `docusaurus serve` redirects `/doxygen/...` → `/webpage/`).
- */
-function pathnameForStaticAsset(pathFromStaticRoot: string): string {
-  const relative = pathFromStaticRoot.replace(/^\/+/, '');
-  return `pathname:///${relative}`;
-}
-
 const config: Config = {
   title: 'Phynexis',
   tagline: 'A universal particle engine integrating NetDEM, CFDDEM, and computational mechanics modules',
@@ -201,12 +191,6 @@ const config: Config = {
               label: 'Python API',
             },
             {
-              href: pathnameForStaticAsset('doxygen/html/'),
-              label: 'C++ (Doxygen)',
-              target: '_blank',
-              rel: 'noopener noreferrer',
-            },
-            {
               to: '/docs/showcase/',
               label: 'Examples & Gallery',
             },
@@ -274,12 +258,6 @@ const config: Config = {
           title: 'API',
           items: [
             {label: 'Python API', to: '/docs/python-api/'},
-            {
-              label: 'C++ (Doxygen)',
-              href: pathnameForStaticAsset('doxygen/html/'),
-              target: '_blank',
-              rel: 'noopener noreferrer',
-            },
           ],
         },
         {

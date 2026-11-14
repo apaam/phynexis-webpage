@@ -5,7 +5,7 @@ description: 荷算指南、安装、算例与 API 参考的入口。
 sidebar_position: 0
 ---
 
-使用侧栏浏览所有指南——在 **入门** 下，**荷算概览** 首先提供产品概述；**从这里开始**（本页）是手册中枢，包含安装表格以及通往其他所有内容的链接，随后是安装、用法与可视化。页头的 **API** 菜单可直接跳转到 Python 或 C++ 参考页面。
+使用侧栏浏览所有指南——在 **入门** 下，**荷算概览** 首先提供产品概述；**从这里开始**（本页）是手册中枢，包含安装表格以及通往其他所有内容的链接，随后是安装、用法与可视化。页头的 **Docs** 菜单打开手册与 Python API 参考。
 
 ## 安装配置
 
@@ -33,7 +33,7 @@ sidebar_position: 0
 
 ## 开发者指南
 
-面向扩展 C++ 核心或绑定的读者：请先阅读 **[架构与开发](developer-manual.md)**（性能剖析、pybind 规则、Doxygen）。构建或在集群上运行的环境与工具也归在下方。
+面向扩展 C++ 核心或绑定的读者：请先阅读 **[架构与开发](developer-manual.md)**（性能剖析、pybind 规则）。构建或在集群上运行的环境与工具也归在下方。
 
 | 页面 | 内容 |
 |------|------|
@@ -54,12 +54,11 @@ sidebar_position: 0
 
 ## API 参考
 
-Python 参考页面使用**自己的左侧栏**（仅模块树）。打开 **API → Python** 或 [Python API 概览](../python-api/index.md) 进行切换。
+Python 参考页面使用**自己的左侧栏**（仅模块树）。打开 **Docs → Python API** 或 [Python API 概览](../python-api/index.md) 进行切换。
 
 | 资源 | 打开方式 |
 |------|----------|
-| Python | 页头 **API → Python**，或 [Python API 概览](../python-api/index.md) |
-| C++ | 页头 **API → C++ (Doxygen)**（新标签页），或 [Doxygen HTML](pathname:///doxygen/html/) |
+| Python | 页头 **Docs → Python API**，或 [Python API 概览](../python-api/index.md) |
 
 ## 本手册之外
 

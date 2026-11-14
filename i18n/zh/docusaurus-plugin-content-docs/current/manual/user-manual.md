@@ -29,10 +29,6 @@ title: "荷算概览"
 
 **Docs**（页头）打开[手册首页](index.md)。使用侧栏进行完整导航；[安装](installation.md)通常是你下一步进行环境配置的入口。
 
-**使用荷算** — 安装完成后：[基础用法](basic-usage.md)、[荷视（Phynexis Viewer）](viewer.md)、[ParaView](paraview-rendering.md)、[CFD–DEM 耦合](cfddem-simulation.md)、[重启动与检查点](tips/read-restart.md)，以及 [Python API](../python-api/index.md)（也可通过页头的 **API → Python** 进入）。
+**使用荷算** — 安装完成后：[基础用法](basic-usage.md)、[荷视（Phynexis Viewer）](viewer.md)、[ParaView](paraview-rendering.md)、[CFD–DEM 耦合](cfddem-simulation.md)、[重启动与检查点](tips/read-restart.md)，以及 [Python API](../python-api/index.md)（也可通过页头的 **Docs → Python API** 进入）。
 
 **扩展荷算** — [架构与代码设计](developer-manual.md)、[Pybind11 绑定约定](dev-pybind-styles.md)、[理论背景](dem-wiki.md)、侧栏中的颗粒模型与均匀化，以及 [HPC 与容器](docker-hpc.md)。
-
-### C++ API 参考
-
-C++ API 使用 Doxygen 生成文档。使用站点页头的 **API → C++ (Doxygen)**。

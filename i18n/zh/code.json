@@ -95,12 +95,6 @@
   "homepage.paths.gallery": {
     "message": "图库"
   },
-  "homepage.paths.cppReference": {
-    "message": "C++ 参考"
-  },
-  "homepage.paths.opensInNewTab": {
-    "message": "（在新标签页中打开）"
-  },
   "homepage.outro.title": {
     "message": "APAAM Lab"
   },

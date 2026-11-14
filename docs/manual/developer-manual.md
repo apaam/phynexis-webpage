@@ -60,7 +60,7 @@ We follow the [Google C++ Style Guide](https://google.github.io/styleguide/cppgu
 
 #### Comments and Documentation
 
-- Use Doxygen for API documentation generation.
+- Keep public C++ classes documented in the headers; the C++ API reference is not published on this site.
 - Block documentation for classes:
   ```cpp
   /** Brief description of the class. */
@@ -131,4 +131,4 @@ All new code must compile without warnings under `-Wall -Wextra` and pass the ex
 - [Pybind11 binding conventions](dev-pybind-styles.md) — how to expose new types to Python
 - [Docker and HPC](docker-hpc.md) — containers and clusters
 - [Developer tools](computer-tips.md) — GitHub CLI, proxies, workstation setup
-- C++ class reference: site header **API → C++ (Doxygen)**
+- C++ class reference: read the licensed source tree headers; the site publishes the Python API only.

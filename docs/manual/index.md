@@ -5,7 +5,7 @@ description: Entry point for Phynexis guides, installation, examples, and API re
 sidebar_position: 0
 ---
 
-Use the sidebar to browse every guide—under **Getting Started**, **Phynexis Overview** comes first for the product summary; **Start here** (this page) is the manual hub with setup tables and links to everything else, then installation, usage, and visualization. The header **API** menu jumps straight to Python or C++ reference pages.
+Use the sidebar to browse every guide—under **Getting Started**, **Phynexis Overview** comes first for the product summary; **Start here** (this page) is the manual hub with setup tables and links to everything else, then installation, usage, and visualization. The header **Docs** menu opens the manual and the Python API reference.
 
 ## Setup
 
@@ -33,7 +33,7 @@ Use the sidebar to browse every guide—under **Getting Started**, **Phynexis Ov
 
 ## Developer guide
 
-For anyone extending the C++ core or bindings: read **[Architecture & development](developer-manual.md)** first (profiling, pybind rules, Doxygen). Environment and tooling for building or running on clusters are grouped here too.
+For anyone extending the C++ core or bindings: read **[Architecture & development](developer-manual.md)** first (profiling, pybind rules). Environment and tooling for building or running on clusters are grouped here too.
 
 | Page | What it covers |
 |------|----------------|
@@ -54,12 +54,11 @@ For anyone extending the C++ core or bindings: read **[Architecture & developmen
 
 ## API reference
 
-Python reference pages use their **own left sidebar** (module tree only). Open **API → Python** or the [Python API overview](../python-api/index.md) to switch.
+Python reference pages use their **own left sidebar** (module tree only). Open **Docs → Python API** or the [Python API overview](../python-api/index.md) to switch.
 
 | Resource | How to open |
 |----------|-------------|
-| Python | Header **API → Python**, or [Python API overview](../python-api/index.md) |
-| C++ | Header **API → C++ (Doxygen)** (new tab), or [Doxygen HTML](pathname:///doxygen/html/) |
+| Python | Header **Docs → Python API**, or [Python API overview](../python-api/index.md) |
 
 ## Outside this manual
 

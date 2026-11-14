@@ -29,10 +29,6 @@ Phynexis supports a comprehensive set of particle geometric representations:
 
 **Docs** (header) opens the [manual home](index.md). Use the sidebar for full navigation; [Installation](installation.md) is the usual next step for setup.
 
-**Using Phynexis** — After installation: [Basic usage](basic-usage.md), [Phynexis Viewer](viewer.md), [ParaView](paraview-rendering.md), [CFD–DEM coupling](cfddem-simulation.md), [restart and checkpoint](tips/read-restart.md), and the [Python API](../python-api/index.md) (also under **API → Python** in the header).
+**Using Phynexis** — After installation: [Basic usage](basic-usage.md), [Phynexis Viewer](viewer.md), [ParaView](paraview-rendering.md), [CFD–DEM coupling](cfddem-simulation.md), [restart and checkpoint](tips/read-restart.md), and the [Python API](../python-api/index.md) (also under **Docs → Python API** in the header).
 
 **Extending Phynexis** — [Architecture and code design](developer-manual.md), [Pybind11 binding conventions](dev-pybind-styles.md), [theory background](dem-wiki.md), particle models and homogenization in the sidebar, plus [HPC and containers](docker-hpc.md).
-
-### C++ API reference
-
-The C++ API is documented with Doxygen. Use **API → C++ (Doxygen)** in the site header.

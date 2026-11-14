@@ -1,6 +1,6 @@
 # Phynexis webpage
 
-Source for the **Phynexis documentation site**, published at <https://apaam.github.io/webpage/>. Built with [Docusaurus](https://docusaurus.io/). The C++ API reference is generated with [Doxygen](https://www.doxygen.nl/) and styled with [doxygen-awesome-css](https://github.com/jothepro/doxygen-awesome-css).
+Source for the **Phynexis documentation site**, published at <https://apaam.github.io/webpage/>. Built with [Docusaurus](https://docusaurus.io/).
 
 **Site languages:** English and Chinese. Every page under `docs/` has an English source and a Chinese mirror under `i18n/zh/docusaurus-plugin-content-docs/current/`; the Docusaurus UI, navigation, product status, and release pages are bilingual.
 
@@ -11,7 +11,7 @@ Source for the **Phynexis documentation site**, published at <https://apaam.gith
 ## License and what is public (read this first)
 
 - **The Phynexis simulation core and full product source code are not released as open-source software.** Distribution is typically under a research license (or similar) to academic and industrial collaborators. For binaries, source access, or licensing, use [About](https://apaam.github.io/webpage/docs/about/) on the site.
-- **What we primarily expose for external use is the Python interface:** this site publishes user guides, examples, and **Python API** reference (in-docs pages plus a downloadable API PDF). If you use Phynexis through the Python library, treat this site and the documentation shipped with your distribution as authoritative.
+- **What we primarily expose for external use is the Python interface:** this site publishes user guides, examples, and **Python API** reference (in-docs pages plus a downloadable API PDF). If you use Phynexis through the Python library, treat this site and the documentation shipped with your distribution as authoritative. **The C++ API reference is not published on this site.**
 - **This repository contains only the documentation website and related static-generation tooling**, not the Phynexis engine sources. Contributions that improve docs or the site are welcome; that **does not** mean the Phynexis core is open source.
 
 If you only want to **use Phynexis (Python)**, open **[Manual home](https://apaam.github.io/webpage/docs/manual/)** (header **Docs**), then [Installation](https://apaam.github.io/webpage/docs/manual/installation/), and [Software & Tools](https://apaam.github.io/webpage/docs/download/) for the API PDF and other assets.
@@ -28,7 +28,7 @@ If you only want to **use Phynexis (Python)**, open **[Manual home](https://apaa
 | Distribution overview, PDFs, software tables | [Software & Tools](https://apaam.github.io/webpage/docs/download/) |
 | Use the site or a shipped skill from an agent | [For agents](https://apaam.github.io/webpage/agents/), [Shipped skills](https://apaam.github.io/webpage/skills/) |
 | Contact, collaboration, licensing | [About](https://apaam.github.io/webpage/docs/about/) (also linked from Download where relevant) |
-| Python API lookup | **API → Python** on the site, plus **phynexis-python-api.pdf** on the download page |
+| Python API lookup | **Docs → Python API** on the site, plus **phynexis-python-api.pdf** on the download page |
 
 New or updated material under `docs/` should stay in **English**, with the matching Chinese mirror under `i18n/zh/docusaurus-plugin-content-docs/current/` updated in the same change. The sections below describe how to build and maintain the site.
 
@@ -39,17 +39,14 @@ New or updated material under `docs/` should stay in **English**, with the match
 ### Prerequisites
 
 - Node.js ≥ 18 (latest LTS recommended)
-- `doxygen` (only when regenerating the C++ API static pages)
 
 ### Setup
 
 ```bash
-git clone --recurse-submodules https://github.com/apaam/webpage.git
+git clone https://github.com/apaam/webpage.git
 cd webpage
 make install   # same as npm install
 ```
-
-If you cloned without submodules, run `git submodule update --init` (required for the `doxygen-awesome-css` theme).
 
 ### GitHub access via local proxy (FastGithub)
 
@@ -85,7 +82,6 @@ git_proxy_unset() { unset http_proxy https_proxy HTTP_PROXY HTTPS_PROXY; }
 | Local dev server (hot reload) | `make dev` |
 | Production build (`./build/`) | `make build` |
 | Preview the production build | `make serve` |
-| Regenerate Doxygen under `static/doxygen/` | `make doxygen` |
 | Sync product status and release notes | `make sync-products` |
 | Refresh vendored KaTeX CSS/fonts | `make sync-katex` |
 | Validate committed product data | `make check` |
@@ -124,16 +120,6 @@ only reads the committed JSON. See `CONTRIBUTING.md` for the full workflow.
 - Static assets go under `static/` (e.g. `static/img/foo.png` → `/img/foo.png` in Markdown).
 - Landing page: `src/pages/index.tsx`.
 - Math: KaTeX via `remark-math` + `rehype-katex` — `$inline$` and `$$display$$`. The KaTeX stylesheet and fonts are vendored under `static/assets/katex/`; refresh them with `make sync-katex` after changing the `katex` dependency.
-
-### Doxygen (C++ API reference)
-
-`Doxyfile` writes to `static/doxygen/` so Docusaurus serves it as static files. The navbar entry **API → C++ (Doxygen)** opens `/webpage/doxygen/html/index.html` in a **new tab** (`target="_blank"`) because Doxygen uses separate styling from the Docusaurus site.
-
-```bash
-make doxygen   # writes static/doxygen/html/...
-```
-
-The `INPUT` paths in `Doxyfile` expect a Phynexis source tree on your machine (e.g. `../phynexis/src`). **Regenerating Doxygen requires access to the corresponding licensed sources.** `static/doxygen/` is usually `.gitignore`d — generate in a trusted environment before deploy when needed.
 
 ### File / folder naming
 

@@ -14,25 +14,8 @@ import styles from './index.module.css';
 
 const products = (statusJson as unknown as StatusData).products;
 
-function ExternalIcon(): ReactNode {
-  return (
-    <svg
-      className={styles.externalGlyph}
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="1.5"
-      aria-hidden>
-      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
-      <polyline points="15 3 21 3 21 9" />
-      <line x1="10" y1="14" x2="21" y2="3" />
-    </svg>
-  );
-}
-
 export default function Home(): ReactNode {
   const {siteConfig} = useDocusaurusContext();
-  const doxygenHref = useBaseUrl('/doxygen/html/');
   const heroBg = useBaseUrl('/img/hero-bg.png');
   const heroBgWebp = useBaseUrl('/img/hero-bg.webp');
 
@@ -258,17 +241,6 @@ export default function Home(): ReactNode {
               <Link to="/agents/" className={styles.pathChip}>
                 <Translate id="homepage.paths.agents">For agents</Translate>
               </Link>
-              <a
-                href={doxygenHref}
-                className={styles.pathChip}
-                target="_blank"
-                rel="noopener noreferrer">
-                <Translate id="homepage.paths.cppReference">C++ reference</Translate>
-                <ExternalIcon />
-                <span className={styles.srOnly}>
-                  <Translate id="homepage.paths.opensInNewTab"> (opens in new tab)</Translate>
-                </span>
-              </a>
             </div>
           </div>
         </section>

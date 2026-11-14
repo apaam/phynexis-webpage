@@ -1,4 +1,4 @@
-.PHONY: dev build serve doxygen pdf install clean check-python-api-md-tables typecheck sync-products check-products check-changelog check-docs-i18n check ci sync-katex
+.PHONY: dev build serve pdf install clean check-python-api-md-tables typecheck sync-products check-products check-changelog check-docs-i18n check ci sync-katex
 
 PY ?= $(shell test -x .venv/bin/python && echo .venv/bin/python || echo python3)
 
@@ -42,10 +42,6 @@ sync-katex:
 	rm -rf static/assets/katex/fonts
 	cp -R node_modules/katex/dist/fonts static/assets/katex/fonts
 
-doxygen:
-	rm -rf static/doxygen
-	doxygen Doxyfile
-
 pdf:
 	python3 scripts/export-docs-pdf.py
 	python3 scripts/export-python-api-pdf.py
@@ -54,4 +50,4 @@ check-python-api-md-tables:
 	python3 scripts/check-python-api-md-tables.py
 
 clean:
-	rm -rf .docusaurus build node_modules static/doxygen
+	rm -rf .docusaurus build node_modules

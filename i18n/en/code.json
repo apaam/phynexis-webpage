@@ -98,12 +98,6 @@
   "homepage.paths.gallery": {
     "message": "Gallery"
   },
-  "homepage.paths.cppReference": {
-    "message": "C++ reference"
-  },
-  "homepage.paths.opensInNewTab": {
-    "message": " (opens in new tab)"
-  },
   "homepage.outro.title": {
     "message": "APAAM Lab"
   },

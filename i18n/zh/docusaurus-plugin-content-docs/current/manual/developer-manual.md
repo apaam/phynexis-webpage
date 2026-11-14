@@ -60,7 +60,7 @@ title: "架构与开发"
 
 #### 注释与文档
 
-- 使用 Doxygen 生成 API 文档。
+- 在头文件中为公开 C++ 类写文档；本站不发布 C++ API 参考。
 - 类的块注释：
   ```cpp
   /** Brief description of the class. */
@@ -131,4 +131,4 @@ FlameGraph/flamegraph.pl out.folded > out.svg
 - [Pybind11 绑定约定](dev-pybind-styles.md) —— 如何把新类型暴露给 Python
 - [Docker 与 HPC](docker-hpc.md) —— 容器与集群
 - [开发者工具](computer-tips.md) —— GitHub CLI、代理、工作站配置
-- C++ 类参考：站点页眉 **API → C++ (Doxygen)**
+- C++ 类参考：请阅读授权源码树的头文件；本站只发布 Python API。

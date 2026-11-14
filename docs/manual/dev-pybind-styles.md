@@ -37,4 +37,4 @@ pybind11::class_<Particle>(m, "Particle")
 
 Align bindings with the Python layout in the [Python API overview](../python-api/index.md): group related C++ types into `phynexis` submodules (`utils`, `fields`, `parsim`, `netdem`, `netfem`, `cfddem`, `ml`, `peridigm`, `workflow`, …). Prefer one translation unit per area (e.g. `py_scene.cpp`, `py_shape.cpp`) registered from the main module initializer so lazy submodule loading stays predictable.
 
-When adding types, mirror the existing namespace→submodule mapping used in Doxygen and in the shipped wheels so documentation and runtime imports stay consistent.
+When adding types, mirror the existing namespace→submodule mapping used in the shipped wheels so documentation and runtime imports stay consistent.
