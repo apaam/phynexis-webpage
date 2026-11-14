@@ -58,7 +58,7 @@ phynexis-viewer server start --detach --host <address> --root <cases>
 
 With no `--host`, the server listens on the loopback address. `--host` is any address the desktop can reach. The first start writes `~/.config/phynexis-viewer/server-key` and prints that path. Paste the key into the connect dialog once. The window remembers the host and the key; the control beside the field shows or hides the key. A later connect to a saved host uses the key stored for that host.
 
-**Open** then shows that account's files, starting at the home directory, in the same tree a local folder picker uses. A case folder or a `.viewer` file reuses a package already built for it, or starts one: a single frame first, then the rest. The server reads the case, runs the pipeline filters, and writes the package. The window draws it.
+**Open** lists the current directory, starting at the home directory. The path and Up move between directories. The places column jumps to Home or a folder opened before. A case folder or a `.viewer` file reuses a package already built for it, or starts one: a single frame first, then the rest. The server reads the case, runs the pipeline filters, and writes the package. The window draws it.
 
 ```bash
 phynexis-viewer server status
