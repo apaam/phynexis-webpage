@@ -150,8 +150,8 @@ Use **kebab-case** for files and directories (e.g. `dem-basics.md`). Keep code i
 本仓内容已面向 Phynexis（原 APAAM 项目），**计划改名为 `phynexis-webpage`，目前暂缓**。原因有二：
 
 1. **项目站地址绑定仓库名。** GitHub Pages 的项目站沿用仓库名作为路径，改名后 `https://apaam.github.io/webpage/` 会永久 404，GitHub 不会为项目站建立重定向。
-2. **发布通道绑定仓库名。** 本仓的 GitHub Actions 曾单独关闭，组织策略本身允许；Pages 的 `build_type` 为 `workflow`。`.github/workflows/deploy.yml` 与 `ci.yml` 已就绪，开启仓库级 Actions 后 `push main` 即自动构建并部署。在通道恢复前改名，新站址只会挂上旧产物，样式与资源全部 404。
+2. **发布通道绑定仓库名。** 本仓的 GitHub Actions 已开启，Pages 的 `build_type` 为 `workflow`；`.github/workflows/deploy.yml` 在 `push main` 后自动构建并部署，`.github/workflows/ci.yml` 在 PR 上跑同一套检查。改名会让旧项目站地址 404，GitHub 不会为项目站建立重定向，因此仍暂缓。
 
-待首次重新部署验证通过后，再连同 `docusaurus.config.ts` 中的 `baseUrl`、`projectName`、`editUrl` 与外部引用一并改名。
+首次重新部署已于 2026-11-14 验证通过。后续若改名，需连同 `docusaurus.config.ts` 中的 `baseUrl`、`projectName`、`editUrl` 与外部引用一并修改，并接受旧地址失效。
 
-**状态：** 线上产物停留在 2026-07-02，`main` 之后有积压。首次重新部署前请在本机跑 `npm run build && npm run serve`，确认积压内容与断链无误。
+**状态：** Actions 已开启，`main` 与线上一致；`push main` 自动部署，PR 跑 `PR checks`。
