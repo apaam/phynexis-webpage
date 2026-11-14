@@ -1,4 +1,4 @@
-.PHONY: dev build serve doxygen pdf install clean check-python-api-md-tables typecheck sync-products check-products check-changelog check ci sync-katex
+.PHONY: dev build serve doxygen pdf install clean check-python-api-md-tables typecheck sync-products check-products check-changelog check-docs-i18n check ci sync-katex
 
 PY ?= $(shell test -x .venv/bin/python && echo .venv/bin/python || echo python3)
 
@@ -30,7 +30,10 @@ check-products:
 check-changelog:
 	$(PY) scripts/check_public_changelog.py
 
-check: check-products check-changelog typecheck build
+check-docs-i18n:
+	$(PY) scripts/check_docs_i18n.py
+
+check: check-products check-changelog check-docs-i18n typecheck build
 
 ci: check
 

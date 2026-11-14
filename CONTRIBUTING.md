@@ -23,6 +23,18 @@ manage issues and pull requests, but cannot push branches. Open changes from a
 fork; `PR checks` runs on every pull request, and a maintainer merges after the
 checks pass.
 
+## Translations
+
+Every documentation page has an English source under `docs/` and a Chinese
+mirror at `i18n/zh/docusaurus-plugin-content-docs/current/<same path>`. Keep
+code blocks, commands, identifiers, paths, and link targets unchanged; translate
+prose, headings, and frontmatter title/sidebar_label/description. The full rules
+and glossary are in `scripts/translation-guide.md`.
+
+Run `make check-docs-i18n` after editing docs. It fails when a mirror is missing,
+a code fence count differs, a link target disappears, or a mirror has no Chinese
+text.
+
 ## Local checks
 
 ```bash

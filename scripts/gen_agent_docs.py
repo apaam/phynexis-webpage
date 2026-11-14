@@ -23,6 +23,7 @@ from pathlib import Path
 SITE = "https://apaam.github.io/webpage"
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
+ZH_DOCS = ROOT / "i18n" / "zh" / "docusaurus-plugin-content-docs" / "current"
 STATUS = ROOT / "src" / "data" / "generated" / "status.json"
 FEEDBACK = "https://github.com/apaam/webpage/issues/new?template=docs-skill-gap.yml"
 SKIP_PARTS = {".git", "__pycache__", ".DS_Store", ".pytest_cache"}
@@ -89,6 +90,10 @@ def route_for(path: Path) -> str:
 
 def raw_url_for(path: Path) -> str:
     return "/raw/docs/" + path.relative_to(DOCS).as_posix()
+
+
+def zh_raw_url_for(path: Path) -> str:
+    return "/raw/zh/docs/" + path.relative_to(DOCS).as_posix()
 
 
 def section_for(route: str) -> str:
@@ -158,9 +163,16 @@ def write_llms_txt(build: Path, versions: dict[str, str]) -> None:
         "",
         f"- [Agent guide]({SITE}/agents/): protocol, version checks, and skill installation.",
         f"- [Shipped skills]({SITE}/skills/): skills bundled with each product.",
-        f"- [docs-index.json]({SITE}/docs-index.json): every page with title, description, URL, and raw Markdown URL.",
-        f"- [llms-full.txt]({SITE}/llms-full.txt): full text of the documentation.",
+        f"- [docs-index.json]({SITE}/docs-index.json): every page with title, description, English and Chinese URLs.",
+        f"- [llms-full.txt]({SITE}/llms-full.txt): full English text of the documentation.",
         f"- [AGENTS.md]({SITE}/AGENTS.md): short protocol for agents.",
+        "",
+        "## Languages",
+        "",
+        f"- English documentation: {SITE}/docs/",
+        f"- Chinese documentation: {SITE}/zh/docs/",
+        "- `docs-index.json` carries `zh_url` and `zh_raw_url` when a Chinese mirror exists.",
+        "- `/raw/zh/docs/...` serves the Chinese Markdown source.",
         "",
         "## Feedback",
         "",
@@ -207,6 +219,7 @@ def main() -> int:
     versions = load_versions()
     entries: list[dict[str, str]] = []
     raw_root = build / "raw" / "docs"
+    zh_raw_root = build / "raw" / "zh" / "docs"
 
     for path in sorted(DOCS.rglob("*")):
         if path.suffix not in (".md", ".mdx") or not path.is_file():
@@ -230,6 +243,13 @@ def main() -> int:
             "version": versions.get(product, ""),
             "updated": updated_for(path),
         }
+        zh_path = ZH_DOCS / path.relative_to(DOCS)
+        if zh_path.is_file():
+            entry["zh_url"] = f"{SITE}/zh{route}"
+            entry["zh_raw_url"] = f"{SITE}{zh_raw_url_for(path)}"
+            zh_target = zh_raw_root / path.relative_to(DOCS)
+            zh_target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(zh_path, zh_target)
         entries.append(entry)
         target = raw_root / path.relative_to(DOCS)
         target.parent.mkdir(parents=True, exist_ok=True)
@@ -238,6 +258,7 @@ def main() -> int:
     index = {
         "site": SITE,
         "generated_at": now_iso(),
+        "languages": ["en", "zh"],
         "versions": versions,
         "feedback_url": FEEDBACK,
         "pages": entries,

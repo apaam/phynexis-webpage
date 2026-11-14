@@ -1,11 +1,9 @@
 ---
-title: "应力 (Stress)"
-sidebar_label: "Stress & homogenization (CN draft)"
+title: "Stress"
+sidebar_label: "Stress & homogenization"
 ---
 
-[This page is prepared in Chinese, and will be part of a book aiming at beginners of DEM.]
-
-基于连续性介质理论，材料的动量守恒方程可表示为（忽略体力及加速度项）
+Based on continuum theory, the momentum conservation equation of a material can be written as (neglecting body forces and acceleration terms)
 
 $$
 \begin{align}
@@ -13,7 +11,7 @@ $$
 \end{align}
 $$
 
-采用爱因斯坦求和约定，上式可写作
+Adopting the Einstein summation convention, the above equation can be written as
 
 $$
 \begin{align}
@@ -21,7 +19,7 @@ $$
 \end{align}
 $$
 
-利用动量守恒方程可得等式
+Using the momentum conservation equation, the following identity is obtained
 
 $$
 \begin{align}
@@ -32,7 +30,7 @@ $$
 \end{align}
 $$
 
-针对某个颗粒 $p$，其内部应力的积分可计算为
+For a particle $p$, the volume integral of its internal stress can be computed as
 
 $$
 \begin{align}
@@ -45,7 +43,7 @@ $$
 \end{align}
 $$
 
-其中，$c$ 表示该颗粒的所有接触、$f_j$ 表示接触力、 $x_k$ 表示接触位置。进而，利用颗粒在接触力作用下的静力平衡公式
+where $c$ denotes all contacts of the particle, $f_j$ denotes the contact force, and $x_k$ denotes the contact position. Furthermore, using the static equilibrium condition of the particle under contact forces
 
 $$
 \begin{align}
@@ -53,7 +51,7 @@ $$
 \end{align}
 $$
 
-可得
+we obtain
 
 $$
 \begin{align}
@@ -64,9 +62,9 @@ $$
 \end{align}
 $$
 
-其中，$x_k^p$ 为颗粒质心、$b_k$ 为由接触点指向颗粒质心的向量（branch vector）。
+where $x_k^p$ is the particle centroid and $b_k$ is the branch vector pointing from the contact point to the particle centroid.
 
-针对代表单元体，其域内的平均应力可由其内部所有颗粒内部的应力积分，再除于代表单元体体积得到，表达为
+For a representative volume element (RVE), the average stress within its domain is obtained by integrating the internal stress over all particles inside it and then dividing by the RVE volume, expressed as
 
 $$
 \begin{align}
@@ -77,11 +75,11 @@ $$
 \end{align}
 $$
 
-其中，$c$ 为代表单元体内的所有接触、$d_k$ 表示颗粒质心相对位置矢量。
- 
-## 应变 (Strain)
+where $c$ denotes all contacts within the RVE and $d_k$ denotes the relative position vector of the particle centroids.
 
-假设单元变形梯度（deformation gradient）为 $\boldsymbol{F}$，则变形后，颗粒 $p$（初始位置 $\boldsymbol{X}^p$）与 颗粒 $q$（初始位置 $(\boldsymbol{X}^q$）质心相对位置矢量 $\boldsymbol{d}$ 可计算为
+## Strain
+
+Assuming the deformation gradient of the element is $\boldsymbol{F}$, after deformation the relative position vector $\boldsymbol{d}$ between the centroids of particle $p$ (initial position $\boldsymbol{X}^p$) and particle $q$ (initial position $(\boldsymbol{X}^q$) can be computed as
 
 $$
 \begin{align}
@@ -89,7 +87,7 @@ $$
 \end{align}
 $$
 
-## 本构张量 (Constitutive tangent moduli)
+## Constitutive tangent moduli
 
 $$
 \begin{align}
@@ -105,4 +103,4 @@ $$
 \end{align}
 $$
 
-参考文献 [@Borja_Wren_1995] [@Bagi_1996] [@Wren_Borja_1997] [@Kruyt_Rothenburg_1998] [@Luding_2004]
+References [@Borja_Wren_1995] [@Bagi_1996] [@Wren_Borja_1997] [@Kruyt_Rothenburg_1998] [@Luding_2004]

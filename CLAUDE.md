@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Phynexis documentation site built with **Docusaurus v3**. Published at `https://apaam.github.io/webpage/`.
 
-- **Language**: English (site UI + most docs). Two theory pages (`manual/discrete-to-continuum.md`, `manual/particle-models.md`) are Chinese drafts; sidebar labels them as drafts.
+- **Languages**: English and Chinese. `docs/` is the English source; every page has a Chinese mirror under `i18n/zh/docusaurus-plugin-content-docs/current/`. The UI and generated product pages are bilingual.
 - **Math**: KaTeX via `remark-math` + `rehype-katex`. Use `$inline$` and `$$display$$`.
 - **Citations**: `rehype-citation` with bibliography at `static/files/refs.bib`.
 - **Static assets**: Place under `static/` (e.g. `static/img/foo.png` → `/img/foo.png` in Markdown).
@@ -96,4 +96,4 @@ Both use `pandoc → typst` with templates from `~/workspace/templates/md-to-pdf
 ## File Conventions
 
 - **Files / directories**: kebab-case (e.g. `dem-basics.md`, `blade-rendering.md`)
-- **New docs**: Write in English. Add to the appropriate sidebar in `sidebars.ts`. Do not repeat the frontmatter `title` as the first heading; the docs layout renders it as the page title.
+- **New docs**: Write the English source under `docs/`, add the Chinese mirror under `i18n/zh/docusaurus-plugin-content-docs/current/`, and run `make check-docs-i18n`. Add to the appropriate sidebar in `sidebars.ts`. Do not repeat the frontmatter `title` as the first heading; the docs layout renders it as the page title.

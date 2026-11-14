@@ -1,13 +1,11 @@
 ---
-title: "聚合超椭球（Poly-super-ellipsoid）"
-sidebar_label: "Particle models (CN draft)"
+title: "Poly-super-ellipsoid"
+sidebar_label: "Particle models"
 ---
 
-[This page is prepared in Chinese, and will be part of a book aiming at beginners of DEM.]
+## Formulation
 
-### 表达式（Formulation）
-
-超椭球的表面可表示为 [@Zhao_Zhao_2019]
+The surface of a super-ellipsoid can be expressed as [@Zhao_Zhao_2019]
 
 $$
 \begin{aligned}
@@ -18,11 +16,11 @@ $$
 \end{aligned}
 $$
 
-其中，$r_{x}$,$r_{y}$ 和 $r_{z}$ 分别为超椭球在 $x$,$y$ 和 $z$ 方向的半轴长（semi-principal axis length）；$\epsilon_{1}$ 和 $\epsilon_{2}$ 是表征超椭球球度或块度（blockness）的两个形状参数。当参数 $\epsilon_{1}$ 和 $\epsilon_{2}$ 在 (0, 2) 区间内时，超椭球为凸型；否则为非凸型。对于聚合超椭球，半轴长参数 $r_{x}$ 在负X轴象限取 $r_{x^-}$，在正X轴象限取 $r_{x^+}$；$r_{y}$ 和 $r_{z}$ 亦然。
+where $r_{x}$, $r_{y}$ and $r_{z}$ are the semi-principal axis lengths of the super-ellipsoid along the $x$, $y$ and $z$ directions, respectively; $\epsilon_{1}$ and $\epsilon_{2}$ are two shape parameters characterizing the sphericity or blockness of the super-ellipsoid. When the parameters $\epsilon_{1}$ and $\epsilon_{2}$ lie in the interval (0, 2), the super-ellipsoid is convex; otherwise it is non-convex. For a poly-super-ellipsoid, the semi-axis length parameter $r_{x}$ takes $r_{x^-}$ in the negative X-axis quadrant and $r_{x^+}$ in the positive X-axis quadrant; the same applies to $r_{y}$ and $r_{z}$.
 
-### 支撑映射（Support mapping）
+## Support mapping
 
-参考笛卡尔坐标系和球坐标系之间的坐标变换，超椭球的球坐标参数化可表示为（注，以第一象限为例,正负号已省略）
+Referring to the coordinate transformation between the Cartesian and spherical coordinate systems, the spherical coordinate parameterization of the super-ellipsoid can be expressed as (note: taking the first quadrant as an example, with signs omitted)
 
 $$
 \begin{aligned}
@@ -32,7 +30,7 @@ $$
 \end{aligned}
 $$
 
-其中，$\theta$ 和 $\varphi$ 分别为极角（polar angle）与方位角（azimuth angle）。把$x$,$y$ 和 $z$分别对$\theta$ 和 $\varphi$ 求偏导，可得超椭球表面的方向向量为
+where $\theta$ and $\varphi$ are the polar angle and the azimuth angle, respectively. Taking the partial derivatives of $x$, $y$ and $z$ with respect to $\theta$ and $\varphi$, respectively, yields the direction vectors of the super-ellipsoid surface as
 
 $$
 \begin{aligned}
@@ -44,7 +42,7 @@ $$
 \end{aligned}
 $$
 
-以及
+and
 
 $$
 \begin{aligned}
@@ -56,7 +54,7 @@ $$
 \end{aligned}
 $$
 
-求两个方向向量的叉乘,并化简，可得到超椭球表面的法方向为（注，法方向各分量同时除于了 $\epsilon_1 \epsilon_2 r_x r_y r_z (\sin\theta)^{2\epsilon_2-1} (\cos\theta)^{\epsilon_2-1} (\sin\varphi)^{\epsilon_1-1} (\cos\varphi)^{\epsilon_1-1}$ ）
+Taking the cross product of the two direction vectors and simplifying, the normal direction of the super-ellipsoid surface is obtained as (note: each component of the normal direction has been divided simultaneously by $\epsilon_1 \epsilon_2 r_x r_y r_z (\sin\theta)^{2\epsilon_2-1} (\cos\theta)^{\epsilon_2-1} (\sin\varphi)^{\epsilon_1-1} (\cos\varphi)^{\epsilon_1-1}$)
 
 $$
 \begin{aligned}
@@ -66,7 +64,7 @@ $$
 \end{aligned}
 $$
 
-其中，$n_x$,$n_y$ 和 $n_z$ 为法方向在X,Y,Z三个方向的分量；$k$ 为一缩放系数使得($n_x$,$n_y$ 和 $n_z$)为单位向量。若给定某点的法方向，则该点的球坐标参数 $\theta$ 和 $\varphi$ 可由下式计算：
+where $n_x$, $n_y$ and $n_z$ are the components of the normal direction along the X, Y and Z axes; $k$ is a scaling factor that makes ($n_x$, $n_y$ and $n_z$) a unit vector. Given the normal direction at a point, the spherical coordinate parameters $\theta$ and $\varphi$ of that point can be computed as
 
 $$
 \begin{aligned}
@@ -88,9 +86,9 @@ $$
 \end{aligned}
 $$
 
-### 有向距离场（Signed distance field）
+## Signed distance field
 
-给定查询节点 $P$，该点在聚合超椭球表面的投影定义为
+Given a query point $P$, its projection onto the surface of the poly-super-ellipsoid is defined as
 
 $$
 \begin{aligned}
@@ -98,7 +96,7 @@ $$
 \end{aligned}
 $$
 
-其中，$x$,$y$ 和 $z$ 表示点在X,Y,Z三个方向的坐标；下标 $P$ and $Q$ 表示点 $P$ 和 $Q$；参数 $c$ 为缩放系数使得点 $Q$ 在聚合超椭球上，即满足方程 $(1)$。 将点 $Q$ 带入方程 $(1)$ 可求得参数 $c$，为
+where $x$, $y$ and $z$ denote the coordinates of the point along the X, Y and Z axes; the subscripts $P$ and $Q$ denote points $P$ and $Q$; the parameter $c$ is a scaling factor such that point $Q$ lies on the poly-super-ellipsoid, i.e., satisfies Eq. $(1)$. Substituting point $Q$ into Eq. $(1)$ yields the parameter $c$ as
 
 $$
 \begin{aligned}
@@ -106,7 +104,7 @@ $$
 \end{aligned}
 $$
 
-有向距离场可定义为点 $P$ 和 $Q$ 之间的距离，为
+The signed distance field can be defined as the distance between points $P$ and $Q$, as
 
 $$
 \begin{aligned}
@@ -114,15 +112,15 @@ $$
 \end{aligned}
 $$
 
-其中，$||\vec{x}_P||$ 表示向量 $\vec{x}_P$ 的欧拉长度，即二阶范数。
+where $||\vec{x}_P||$ is the Euclidean length of vector $\vec{x}_P$, i.e., its second-order norm.
 
 -------
 
-## 聚合超二次曲面（Poly-super-quadrics)
+## Poly-super-quadrics
 
-### 表达式（Formulation）
+### Formulation
 
-超二次曲面可表示为
+The surface of a super-quadric can be expressed as
 
 $$
 \begin{aligned}
@@ -133,11 +131,11 @@ $$
 \end{aligned}
 $$
 
-其中，$r_{x}$,$r_{y}$ 和 $r_{z}$ 分别为超二次曲面在 $x$,$y$ 和 $z$ 方向的半轴长（semi-principal axis length）；$\epsilon_{x}$,$\epsilon_{y}$ 和 $\epsilon_{z}$ 是表征超二次曲面球度或块度（blockness）的三个形状参数。当参数 $\epsilon_{x}$,$\epsilon_{y}$ 和 $\epsilon_{z}$ 在 (0, 2) 区间内时，超二次曲面为凸型；否则为非凸型。对于聚合超二次曲面，半轴长参数 $r_{x}$ 在负X轴象限取 $r_{x^-}$，在正X轴象限取 $r_{x^+}$；形状参数 $\epsilon_{x}$ 在负X轴象限取 $\epsilon_{x^-}$，在正X轴象限取 $\epsilon_{x^+}$；$r_{y}$,$r_{z}$,$\epsilon_{y}$ 和 $\epsilon_{z}$ 亦然。
+where $r_{x}$, $r_{y}$ and $r_{z}$ are the semi-principal axis lengths of the super-quadric along the $x$, $y$ and $z$ directions, respectively; $\epsilon_{x}$, $\epsilon_{y}$ and $\epsilon_{z}$ are three shape parameters characterizing the sphericity or blockness of the super-quadric. When the parameters $\epsilon_{x}$, $\epsilon_{y}$ and $\epsilon_{z}$ lie in the interval (0, 2), the super-quadric is convex; otherwise it is non-convex. For a poly-super-quadric, the semi-axis length parameter $r_{x}$ takes $r_{x^-}$ in the negative X-axis quadrant and $r_{x^+}$ in the positive X-axis quadrant; the shape parameter $\epsilon_{x}$ takes $\epsilon_{x^-}$ in the negative X-axis quadrant and $\epsilon_{x^+}$ in the positive X-axis quadrant; the same applies to $r_{y}$, $r_{z}$, $\epsilon_{y}$ and $\epsilon_{z}$.
 
-### 支撑映射（Support mapping）
+### Support mapping
 
-参考笛卡尔坐标系和球坐标系之间的坐标变换，超椭球的球坐标参数化可表示为
+Referring to the coordinate transformation between the Cartesian and spherical coordinate systems, the spherical coordinate parameterization of the super-ellipsoid can be expressed as
 
 $$
 \begin{aligned}
@@ -147,7 +145,7 @@ $$
 \end{aligned}
 $$
 
-其中，$\theta$ 和 $\varphi$ 分别为极角（polar angle）与方位角（azimuth angle）。把$x$,$y$ 和 $z$分别对$\theta$ 和 $\varphi$ 求偏导，可得超椭球表面的方向向量为
+where $\theta$ and $\varphi$ are the polar angle and the azimuth angle, respectively. Taking the partial derivatives of $x$, $y$ and $z$ with respect to $\theta$ and $\varphi$, respectively, yields the direction vectors of the super-ellipsoid surface as
 
 $$
 \begin{aligned}
@@ -159,7 +157,7 @@ $$
 \end{aligned}
 $$
 
-以及
+and
 
 $$
 \begin{aligned}
@@ -171,7 +169,7 @@ $$
 \end{aligned}
 $$
 
-求两个方向向量的叉乘,并化简，可得到超椭球表面的法方向为（注，法方向各分量同时除于了 $\epsilon_x \epsilon_y \epsilon_z r_x r_y r_z (\sin\theta)^{\epsilon_x+\epsilon_y-1} (\cos\theta)^{\epsilon_z-1} (\sin\varphi)^{\epsilon_y-1} (\cos\varphi)^{\epsilon_x-1}$ ）
+Taking the cross product of the two direction vectors and simplifying, the normal direction of the super-ellipsoid surface is obtained as (note: each component of the normal direction has been divided simultaneously by $\epsilon_x \epsilon_y \epsilon_z r_x r_y r_z (\sin\theta)^{\epsilon_x+\epsilon_y-1} (\cos\theta)^{\epsilon_z-1} (\sin\varphi)^{\epsilon_y-1} (\cos\varphi)^{\epsilon_x-1}$)
 
 $$
 \begin{aligned}
@@ -184,7 +182,7 @@ $$
 \end{aligned}
 $$
 
-其中，$n_x$,$n_y$ 和 $n_z$ 为法方向在X,Y,Z三个方向的分量；$k$ 为一缩放系数使得($n_x$,$n_y$ 和 $n_z$)为单位向量。若给定某点的法方向，则该点的笛卡尔坐标可由下式计算：
+where $n_x$, $n_y$ and $n_z$ are the components of the normal direction along the X, Y and Z axes; $k$ is a scaling factor that makes ($n_x$, $n_y$ and $n_z$) a unit vector. Given the normal direction at a point, the Cartesian coordinates of that point can be computed as
 
 $$
 \begin{aligned}
@@ -194,4 +192,4 @@ $$
 \end{aligned}
 $$
 
-将上式带入公式 $(2)$ 可求得系数 $k$，进而得到该点的坐标 $x$,$y$ 和 $z$。
+Substituting the above expressions into Eq. $(2)$ yields the coefficient $k$, and hence the coordinates $x$, $y$ and $z$ of the point.

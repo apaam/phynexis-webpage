@@ -119,7 +119,7 @@ const START: Record<'en' | 'zh', Copy> = {
       ],
     ],
     languageNote:
-      'The interface and product status pages are available in Chinese and English. Curated release notes are translated; auto-generated entries remain English. Documentation pages are English-first; two theory pages are Chinese drafts.',
+      'The interface, documentation, product status, and release pages are available in English and Chinese. Automatically generated release entries remain English.',
     backLinks: [
       {label: 'Product overview', to: '/products/'},
       {label: 'Manual', to: '/docs/manual/'},
@@ -203,7 +203,7 @@ const START: Record<'en' | 'zh', Copy> = {
       ['智能体入口', '阅读顺序、版本对齐、随包技能', '用智能体工作时'],
     ],
     languageNote:
-      '界面与产品状态页提供中英文；发布记录中人工整理的部分为中文，自动生成部分为英文；文档正文以英文为主，两篇理论草稿为中文。',
+      '界面、文档、产品状态与发布页均提供中英文；自动生成的发布条目暂以英文展示。',
     backLinks: [
       {label: '产品总览', to: '/products/'},
       {label: '使用手册', to: '/docs/manual/'},

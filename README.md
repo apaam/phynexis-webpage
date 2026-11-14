@@ -2,7 +2,7 @@
 
 Source for the **Phynexis documentation site**, published at <https://apaam.github.io/webpage/>. Built with [Docusaurus](https://docusaurus.io/). The C++ API reference is generated with [Doxygen](https://www.doxygen.nl/) and styled with [doxygen-awesome-css](https://github.com/jothepro/doxygen-awesome-css).
 
-**Site language:** Most guides, examples, API reference pages, and the landing copy are **English**. Two theory-topic pages (`manual/discrete-to-continuum.md`, `manual/particle-models.md`) are **Chinese drafts**; the sidebar shows English labels marking them as drafts. The Docusaurus UI is English (`en`) only.
+**Site languages:** English and Chinese. Every page under `docs/` has an English source and a Chinese mirror under `i18n/zh/docusaurus-plugin-content-docs/current/`; the Docusaurus UI, navigation, product status, and release pages are bilingual.
 
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/apaam/webpage)
 
@@ -30,7 +30,7 @@ If you only want to **use Phynexis (Python)**, open **[Manual home](https://apaa
 | Contact, collaboration, licensing | [About](https://apaam.github.io/webpage/docs/about/) (also linked from Download where relevant) |
 | Python API lookup | **API → Python** on the site, plus **phynexis-python-api.pdf** on the download page |
 
-New or updated material under `docs/` should stay in **English** so it matches the live site. The sections below describe how to build and maintain the site.
+New or updated material under `docs/` should stay in **English**, with the matching Chinese mirror under `i18n/zh/docusaurus-plugin-content-docs/current/` updated in the same change. The sections below describe how to build and maintain the site.
 
 ---
 
@@ -118,7 +118,7 @@ only reads the committed JSON. See `CONTRIBUTING.md` for the full workflow.
 
 ### Authoring
 
-- **Language:** Write documentation in **English** (same as the deployed site).
+- **Language:** Write the source in **English** and add the Chinese mirror under `i18n/zh/docusaurus-plugin-content-docs/current/`. `make check-docs-i18n` checks that mirrors exist and preserve code blocks and links.
 - Do not repeat the frontmatter `title` as the first `#` or `##` heading; the docs layout already renders the title as the page heading.
 - Markdown lives in `docs/`; sidebars in `sidebars.ts`. The Examples & Gallery index is MDX backed by `src/data/showcase.ts` and `src/components/ShowcaseGrid.tsx`; cases and gallery pages live under `docs/showcase/`. Narrative guides sit under **`docs/manual/`** (`userGuideSidebar`). Python API pages under **`docs/python-api/`** use a separate **`pythonApiSidebar`** (module tree + link back to the manual) so the manual nav is not cluttered with API entries.
 - Static assets go under `static/` (e.g. `static/img/foo.png` → `/img/foo.png` in Markdown).

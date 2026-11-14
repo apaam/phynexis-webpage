@@ -14,8 +14,9 @@ Heshi viewer. Read the machine-readable index before fetching individual pages.
 ## Ground truth
 
 - Current versions: `/status/` and `docs-index.json.versions`.
-- Docs are English-first. Curated release notes and the product status pages
-  have Chinese fields; `/zh/` serves the Chinese interface.
+- Documentation is available in English (`/docs/`) and Chinese (`/zh/docs/`).
+  `docs-index.json` carries `zh_url` and `zh_raw_url` when a Chinese mirror
+  exists. Automatically generated release notes remain English.
 - Run `phynexis-v1 --version`, `phynexis-graph --version`, or
   `phynexis-viewer --version` on the target machine and compare with the site
   version before following command examples.
