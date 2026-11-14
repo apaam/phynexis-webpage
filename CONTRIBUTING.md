@@ -16,6 +16,13 @@ commit as visible to users outside the team.
 
 Do not copy product status by hand into this repository. It is generated.
 
+## Access model
+
+Org teams attached to this repository have **triage** permission: they can
+manage issues and pull requests, but cannot push branches. Open changes from a
+fork; `PR checks` runs on every pull request, and a maintainer merges after the
+checks pass.
+
 ## Local checks
 
 ```bash
