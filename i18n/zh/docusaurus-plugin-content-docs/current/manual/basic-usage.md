@@ -4,7 +4,7 @@ title: "基础用法"
 
 本指南介绍使用荷算（Phynexis）Python API 时的常见任务。
 
-示例在包作用域直接暴露符号时使用简短的 `phynexis.<Class>` 名称。规范布局使用惰性加载的子模块（`phynexis.netdem`、`phynexis.workflow` 等）；参见 [Python API 概览](../python-api/index.md)，若你的构建不同请相应调整导入。
+示例在包作用域直接暴露符号时使用简短的 `phynexis.<Class>` 名称。规范布局使用惰性加载的子模块（`phynexis.netdem`、`phynexis.utils` 等）；参见 [Python API 概览](../python-api/index.md)，若你的构建不同请相应调整导入。
 
 ### 运行模拟
 

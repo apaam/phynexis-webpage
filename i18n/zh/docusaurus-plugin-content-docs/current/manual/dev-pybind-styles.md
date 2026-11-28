@@ -35,6 +35,6 @@ pybind11::class_<Particle>(m, "Particle")
 
 ### 模块组织
 
-让绑定与 [Python API 概览](../python-api/index.md) 中的 Python 布局保持一致：把相关的 C++ 类型归入 `phynexis` 子模块（`utils`、`fields`、`parsim`、`netdem`、`netfem`、`cfddem`、`ml`、`peridigm`、`workflow` 等）。每个领域尽量使用一个翻译单元（例如 `py_scene.cpp`、`py_shape.cpp`），由主模块初始化器注册，从而使子模块的惰性加载保持可预测。
+让绑定与 [Python API 概览](../python-api/index.md) 中的 Python 布局保持一致：把相关的 C++ 类型归入 `phynexis` 子模块（`utils`、`fields`、`parsim`、`netdem`、`netfem`、`cfddem`、`ml`、`peridigm` 等）。每个领域尽量使用一个翻译单元（例如 `py_scene.cpp`、`py_shape.cpp`），由主模块初始化器注册，从而使子模块的惰性加载保持可预测。
 
 新增类型时，请沿用随包发布的 wheel 中现有的命名空间到子模块映射，以确保文档与运行时导入保持一致。

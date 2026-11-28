@@ -67,10 +67,6 @@
     "message": "peridigm",
     "description": "The label for category 'peridigm' in sidebar 'pythonApiSidebar'"
   },
-  "sidebar.pythonApiSidebar.category.workflow": {
-    "message": "workflow",
-    "description": "The label for category 'workflow' in sidebar 'pythonApiSidebar'"
-  },
   "sidebar.pythonApiSidebar.category.Deprecated": {
     "message": "已弃用",
     "description": "The label for category 'Deprecated' in sidebar 'pythonApiSidebar'"

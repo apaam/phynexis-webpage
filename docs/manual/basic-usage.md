@@ -4,7 +4,7 @@ title: "Basic Usage"
 
 This guide covers common tasks when working with the Phynexis Python API.
 
-The examples use short `phynexis.<Class>` names where symbols are exposed at package scope for convenience. The canonical layout uses lazily loaded submodules (`phynexis.netdem`, `phynexis.workflow`, …); see the [Python API overview](../python-api/index.md) and adjust imports if your build differs.
+The examples use short `phynexis.<Class>` names where symbols are exposed at package scope for convenience. The canonical layout uses lazily loaded submodules (`phynexis.netdem`, `phynexis.utils`, …); see the [Python API overview](../python-api/index.md) and adjust imports if your build differs.
 
 ### Run a Simulation
 
