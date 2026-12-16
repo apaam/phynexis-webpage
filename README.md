@@ -1,6 +1,6 @@
-# Phynexis webpage
+# Phynexis documentation site
 
-Source for the **Phynexis documentation site**, published at <https://apaam.github.io/webpage/>. Built with [Docusaurus](https://docusaurus.io/).
+Source for the **Phynexis documentation site**, published at <https://apaam.github.io/webpage/>. Built with [Docusaurus](https://docusaurus.io/). The repository name `webpage` is historical and stays unchanged so the `/webpage/` project-site URL keeps working. Group website: <https://apaam.github.io/>.
 
 **Site languages:** English and Chinese. Every page under `docs/` has an English source and a Chinese mirror under `i18n/zh/docusaurus-plugin-content-docs/current/`; the Docusaurus UI, navigation, product status, and release pages are bilingual.
 
@@ -48,30 +48,9 @@ cd webpage
 make install   # same as npm install
 ```
 
-### GitHub access via local proxy (FastGithub)
+### GitHub access on restricted networks
 
-If GitHub is unreachable or Git fails (`git clone` / `pull` / `push` timeouts, **HTTP/2 framing** errors, etc.), run a local accelerator such as **[FastGithub](https://github.com/dotnetcore/fastgithub)** and route Git through its HTTP proxy.
-
-1. **Start FastGithub** on your machine. The default HTTP proxy is **`http://127.0.0.1:38457`** (confirm in the app logs or upstream docs for your OS).
-2. **One terminal session** — export proxy variables, then use Git as usual:
-
-   ```bash
-   export http_proxy=http://127.0.0.1:38457 https_proxy=http://127.0.0.1:38457
-   export HTTP_PROXY=http://127.0.0.1:38457 HTTPS_PROXY=http://127.0.0.1:38457
-   ```
-
-3. **TLS / certificate warnings** — FastGithub may MITM HTTPS; trust its CA per upstream instructions (`cacert/fastgithub.cer`), or only if you accept the risk use per-command `git -c http.sslVerify=false` for GitHub.
-4. **HTTP/2 issues** — try `git -c http.version=HTTP/1.1 …` on top of the proxy.
-
-Optional shell helpers (e.g. in `~/.zshrc`):
-
-```bash
-git_proxy_set_fastgithub() {
-  export http_proxy=http://127.0.0.1:38457 https_proxy=http://127.0.0.1:38457
-  export HTTP_PROXY=http://127.0.0.1:38457 HTTPS_PROXY=http://127.0.0.1:38457
-}
-git_proxy_unset() { unset http_proxy https_proxy HTTP_PROXY HTTPS_PROXY; }
-```
+If Git fails against GitHub (`clone` / `pull` / `push` timeouts, HTTP/2 framing errors), route it through a local HTTP accelerator (for example FastGithub on `http://127.0.0.1:38457`) for that terminal session, and retry with `git -c http.version=HTTP/1.1` when HTTP/2 fails.
 
 **Protected `main`:** if force-push to **`main`** is disabled on GitHub, push a **feature branch** and open a **pull request** instead.
 
@@ -131,13 +110,6 @@ Use **kebab-case** for files and directories (e.g. `dem-basics.md`). Keep code i
 
 ---
 
-## 关于仓库命名
+## Repository name
 
-本仓内容已面向 Phynexis（原 APAAM 项目），**计划改名为 `phynexis-webpage`，目前暂缓**。原因有二：
-
-1. **项目站地址绑定仓库名。** GitHub Pages 的项目站沿用仓库名作为路径，改名后 `https://apaam.github.io/webpage/` 会永久 404，GitHub 不会为项目站建立重定向。
-2. **发布通道绑定仓库名。** 本仓的 GitHub Actions 已开启，Pages 的 `build_type` 为 `workflow`；`.github/workflows/deploy.yml` 在 `push main` 后自动构建并部署，`.github/workflows/ci.yml` 在 PR 上跑同一套检查。改名会让旧项目站地址 404，GitHub 不会为项目站建立重定向，因此仍暂缓。
-
-首次重新部署已于 2026-11-14 验证通过。后续若改名，需连同 `docusaurus.config.ts` 中的 `baseUrl`、`projectName`、`editUrl` 与外部引用一并修改，并接受旧地址失效。
-
-**状态：** Actions 已开启，`main` 与线上一致；`push main` 自动部署，PR 跑 `PR checks`。
+The repository is named `webpage` for historical reasons. It stays unchanged because the GitHub Pages project-site URL <https://apaam.github.io/webpage/> is tied to the repository name (a rename is not redirected), and the deploy workflow is bound to this repository. The site content covers Phynexis.
