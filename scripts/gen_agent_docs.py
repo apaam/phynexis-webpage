@@ -20,12 +20,12 @@ import subprocess
 from datetime import datetime, timezone
 from pathlib import Path
 
-SITE = "https://apaam.github.io/webpage"
+SITE = "https://apaam.github.io/phynexis-webpage"
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
 ZH_DOCS = ROOT / "i18n" / "zh" / "docusaurus-plugin-content-docs" / "current"
 STATUS = ROOT / "src" / "data" / "generated" / "status.json"
-FEEDBACK = "https://github.com/apaam/webpage/issues/new?template=docs-skill-gap.yml"
+FEEDBACK = "https://github.com/apaam/phynexis-webpage/issues/new?template=docs-skill-gap.yml"
 SKIP_PARTS = {".git", "__pycache__", ".DS_Store", ".pytest_cache"}
 
 

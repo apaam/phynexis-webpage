@@ -32,7 +32,7 @@ body:
     attributes:
       label: Page URL
       description: The page that is wrong or missing.
-      placeholder: https://apaam.github.io/webpage/docs/...
+      placeholder: https://apaam.github.io/phynexis-webpage/docs/...
   - type: textarea
     id: tried
     attributes:

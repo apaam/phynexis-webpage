@@ -70,7 +70,7 @@ export default function Skills(): ReactNode {
   const {locale} = useUi();
   const copy = COPY[locale];
   const feedback =
-    'https://github.com/apaam/webpage/issues/new?template=docs-skill-gap.yml';
+    'https://github.com/apaam/phynexis-webpage/issues/new?template=docs-skill-gap.yml';
 
   return (
     <Layout title={copy.title} description={copy.lead}>

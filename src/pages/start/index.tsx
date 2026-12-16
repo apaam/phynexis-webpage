@@ -77,12 +77,12 @@ const START: Record<'en' | 'zh', Copy> = {
           {label: 'Development status', to: '/status/'},
           {
             label: 'Contributing',
-            to: 'https://github.com/apaam/webpage/blob/main/CONTRIBUTING.md',
+            to: 'https://github.com/apaam/phynexis-webpage/blob/main/CONTRIBUTING.md',
           },
         ],
         cta: {
           label: 'Read the contribution guide',
-          to: 'https://github.com/apaam/webpage/blob/main/CONTRIBUTING.md',
+          to: 'https://github.com/apaam/phynexis-webpage/blob/main/CONTRIBUTING.md',
         },
       },
       {
@@ -169,12 +169,12 @@ const START: Record<'en' | 'zh', Copy> = {
           {label: '研发状态', to: '/status/'},
           {
             label: '参与贡献',
-            to: 'https://github.com/apaam/webpage/blob/main/CONTRIBUTING.md',
+            to: 'https://github.com/apaam/phynexis-webpage/blob/main/CONTRIBUTING.md',
           },
         ],
         cta: {
           label: '阅读贡献指南',
-          to: 'https://github.com/apaam/webpage/blob/main/CONTRIBUTING.md',
+          to: 'https://github.com/apaam/phynexis-webpage/blob/main/CONTRIBUTING.md',
         },
       },
       {

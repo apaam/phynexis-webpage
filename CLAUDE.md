@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-Phynexis documentation site built with **Docusaurus v3**. Published at `https://apaam.github.io/webpage/`.
+Phynexis documentation site built with **Docusaurus v3**. Published at `https://apaam.github.io/phynexis-webpage/`.
 
 - **Languages**: English and Chinese. `docs/` is the English source; every page has a Chinese mirror under `i18n/zh/docusaurus-plugin-content-docs/current/`. The UI and generated product pages are bilingual.
 - **Math**: KaTeX via `remark-math` + `rehype-katex`. Use `$inline$` and `$$display$$`.
@@ -81,7 +81,7 @@ Both use `pandoc → typst` with templates from `~/workspace/templates/md-to-pdf
 
 ### Key Config Files
 
-- `docusaurus.config.ts` — Docusaurus config. `baseUrl: '/webpage/'`, `future.v4: true`, `trailingSlash: true`
+- `docusaurus.config.ts` — Docusaurus config. `baseUrl: '/phynexis-webpage/'`, `future.v4: true`, `trailingSlash: true`
 - `sidebars.ts` — Sidebar definitions
 - `tsconfig.json` — TypeScript config (extends `@docusaurus/tsconfig`)
 

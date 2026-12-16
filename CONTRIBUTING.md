@@ -1,18 +1,18 @@
 # Contributing
 
 This repository publishes the Phynexis technical site at
-<https://apaam.github.io/webpage/>. It is a public site: treat everything you
+<https://apaam.github.io/phynexis-webpage/>. It is a public site: treat everything you
 commit as visible to users outside the team.
 
 ## Where content lives
 
 | What you want to change | Edit here | How it reaches the site |
 |---|---|---|
-| Manual, examples, tutorials, gallery prose | `docs/` in this repository | Pull request to `apaam/webpage` |
+| Manual, examples, tutorials, gallery prose | `docs/` in this repository | Pull request to `apaam/phynexis-webpage` |
 | Product version, stage, feature matrix, milestone, known issues | `<product-repo>/docs/status.yaml` | Pull request to the product repository, then sync |
 | Release history | Git tags and conventional commit subjects, or `release_notes` in `status.yaml` | Generated during sync |
-| Pages, navigation, styles | `src/`, `docusaurus.config.ts` | Pull request to `apaam/webpage` |
-| Chinese UI strings | `i18n/zh/` | Pull request to `apaam/webpage` |
+| Pages, navigation, styles | `src/`, `docusaurus.config.ts` | Pull request to `apaam/phynexis-webpage` |
+| Chinese UI strings | `i18n/zh/` | Pull request to `apaam/phynexis-webpage` |
 
 Do not copy product status by hand into this repository. It is generated.
 
@@ -72,7 +72,7 @@ Start with the three public products: `phynexis`, `phynexis-viewer`, and
 - Write documentation in English, matching the deployed site.
 - Use kebab-case for files and directories.
 - Put static assets under `static/` and resolve them with `useBaseUrl` so the
-  `/webpage/` base path keeps working.
+  `/phynexis-webpage/` base path keeps working.
 - Never include internal hostnames, IP addresses, absolute paths, tokens,
   license internals, or private deployment details.
 - Generated pages are English-only by design; do not create stale Chinese

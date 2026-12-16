@@ -5,7 +5,7 @@ Check (or fix) Markdown so bold section labels are separated from tables.
 MDX / CommonMark table blocks should not immediately follow a line like
 ``**Parameters:**`` — insert a blank line in between.
 
-Usage (from webpage repo root)::
+Usage (from phynexis-webpage repo root)::
 
     python3 scripts/check-python-api-md-tables.py           # check; exit 1 if issues
     python3 scripts/check-python-api-md-tables.py --fix     # rewrite files

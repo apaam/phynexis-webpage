@@ -111,7 +111,7 @@ def parse_skill(skill_dir: Path) -> dict[str, object]:
         "troubleshooting": ("troubleshoot" in lower)
         or ("排错" in text)
         or ("故障" in text),
-        "docs": ("apaam.github.io/webpage" in text) or ("llms.txt" in text),
+        "docs": ("apaam.github.io/phynexis-webpage" in text) or ("llms.txt" in text),
         "feedback": ("issues/new" in text)
         or ("反馈" in text)
         or ("feedback" in lower),

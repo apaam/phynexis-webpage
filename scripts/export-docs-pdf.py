@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """
-Export apaam-webpage docs (excluding python-api) to a single PDF.
+Export phynexis-webpage docs (excluding python-api) to a single PDF.
 
 Usage:
-    cd webpage && python scripts/export-docs-pdf.py
-    cd webpage && python scripts/export-docs-pdf.py --title "Custom Title"
-    cd webpage && python scripts/export-docs-pdf.py -o static/pdf/phynexis-docs.pdf
+    cd phynexis-webpage && python scripts/export-docs-pdf.py
+    cd phynexis-webpage && python scripts/export-docs-pdf.py --title "Custom Title"
+    cd phynexis-webpage && python scripts/export-docs-pdf.py -o static/pdf/phynexis-docs.pdf
 
 Requirements:
     - mytoolkit templates at ~/workspace/templates/md-to-pdf/
@@ -36,7 +36,7 @@ import pdf_doc_order  # noqa: E402
 
 
 def get_project_root() -> Path:
-    """Return the webpage project root."""
+    """Return the phynexis-webpage project root."""
     return Path(__file__).resolve().parent.parent
 
 
@@ -181,7 +181,7 @@ def build_pdf(
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Export apaam-webpage docs to PDF")
+    parser = argparse.ArgumentParser(description="Export phynexis-webpage docs to PDF")
     parser.add_argument(
         "--output", "-o",
         default="static/pdf/phynexis-docs.pdf",

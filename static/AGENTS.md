@@ -42,7 +42,7 @@ shipped skills and versions.
 
 If a page is wrong, missing, or does not match the installed version, open:
 
-https://github.com/apaam/webpage/issues/new?template=docs-skill-gap.yml
+https://github.com/apaam/phynexis-webpage/issues/new?template=docs-skill-gap.yml
 
 Include the product, version, skill (if any), page URL, what you tried, and what
 happened.

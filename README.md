@@ -1,6 +1,6 @@
 # Phynexis documentation site
 
-Source for the **Phynexis documentation site**, published at <https://apaam.github.io/webpage/>. Built with [Docusaurus](https://docusaurus.io/). The repository name `webpage` is historical and stays unchanged so the `/webpage/` project-site URL keeps working. Group website: <https://apaam.github.io/>.
+Source for the **Phynexis documentation site**, published at <https://apaam.github.io/phynexis-webpage/>. Built with [Docusaurus](https://docusaurus.io/). The repository is named `phynexis-webpage` so the repository name matches the `/phynexis-webpage/` project-site path. Group website: <https://apaam.github.io/>.
 
 **Site languages:** English and Chinese. Every page under `docs/` has an English source and a Chinese mirror under `i18n/zh/docusaurus-plugin-content-docs/current/`; the Docusaurus UI, navigation, product status, and release pages are bilingual.
 
@@ -10,11 +10,11 @@ Source for the **Phynexis documentation site**, published at <https://apaam.gith
 
 ## License and what is public (read this first)
 
-- **The Phynexis simulation core and full product source code are not released as open-source software.** Distribution is typically under a research license (or similar) to academic and industrial collaborators. For binaries, source access, or licensing, use [About](https://apaam.github.io/webpage/docs/about/) on the site.
+- **The Phynexis simulation core and full product source code are not released as open-source software.** Distribution is typically under a research license (or similar) to academic and industrial collaborators. For binaries, source access, or licensing, use [About](https://apaam.github.io/phynexis-webpage/docs/about/) on the site.
 - **What we primarily expose for external use is the Python interface:** this site publishes user guides, examples, and **Python API** reference (in-docs pages plus a downloadable API PDF). If you use Phynexis through the Python library, treat this site and the documentation shipped with your distribution as authoritative. **The C++ API reference is not published on this site.**
 - **This repository contains only the documentation website and related static-generation tooling**, not the Phynexis engine sources. Contributions that improve docs or the site are welcome; that **does not** mean the Phynexis core is open source.
 
-If you only want to **use Phynexis (Python)**, open **[Manual home](https://apaam.github.io/webpage/docs/manual/)** (header **Docs**), then [Installation](https://apaam.github.io/webpage/docs/manual/installation/), and [Software & Tools](https://apaam.github.io/webpage/docs/download/) for the API PDF and other assets.
+If you only want to **use Phynexis (Python)**, open **[Manual home](https://apaam.github.io/phynexis-webpage/docs/manual/)** (header **Docs**), then [Installation](https://apaam.github.io/phynexis-webpage/docs/manual/installation/), and [Software & Tools](https://apaam.github.io/phynexis-webpage/docs/download/) for the API PDF and other assets.
 
 ---
 
@@ -22,12 +22,12 @@ If you only want to **use Phynexis (Python)**, open **[Manual home](https://apaa
 
 | Goal | Where to go |
 |------|-------------|
-| New here, or unsure where to begin | [Start here](https://apaam.github.io/webpage/start/) |
-| Daily check: what works, what changed | [Development status](https://apaam.github.io/webpage/status/), [Release notes](https://apaam.github.io/webpage/releases/) |
-| Install, get started, examples | [Manual home](https://apaam.github.io/webpage/docs/manual/) (**Docs**), [Installation](https://apaam.github.io/webpage/docs/manual/installation/), [Examples & Gallery](https://apaam.github.io/webpage/docs/showcase/) |
-| Distribution overview, PDFs, software tables | [Software & Tools](https://apaam.github.io/webpage/docs/download/) |
-| Use the site or a shipped skill from an agent | [For agents](https://apaam.github.io/webpage/agents/), [Shipped skills](https://apaam.github.io/webpage/skills/) |
-| Contact, collaboration, licensing | [About](https://apaam.github.io/webpage/docs/about/) (also linked from Download where relevant) |
+| New here, or unsure where to begin | [Start here](https://apaam.github.io/phynexis-webpage/start/) |
+| Daily check: what works, what changed | [Development status](https://apaam.github.io/phynexis-webpage/status/), [Release notes](https://apaam.github.io/phynexis-webpage/releases/) |
+| Install, get started, examples | [Manual home](https://apaam.github.io/phynexis-webpage/docs/manual/) (**Docs**), [Installation](https://apaam.github.io/phynexis-webpage/docs/manual/installation/), [Examples & Gallery](https://apaam.github.io/phynexis-webpage/docs/showcase/) |
+| Distribution overview, PDFs, software tables | [Software & Tools](https://apaam.github.io/phynexis-webpage/docs/download/) |
+| Use the site or a shipped skill from an agent | [For agents](https://apaam.github.io/phynexis-webpage/agents/), [Shipped skills](https://apaam.github.io/phynexis-webpage/skills/) |
+| Contact, collaboration, licensing | [About](https://apaam.github.io/phynexis-webpage/docs/about/) (also linked from Download where relevant) |
 | Python API lookup | **Docs → Python API** on the site, plus **phynexis-python-api.pdf** on the download page |
 
 New or updated material under `docs/` should stay in **English**, with the matching Chinese mirror under `i18n/zh/docusaurus-plugin-content-docs/current/` updated in the same change. The sections below describe how to build and maintain the site.
@@ -43,8 +43,8 @@ New or updated material under `docs/` should stay in **English**, with the match
 ### Setup
 
 ```bash
-git clone https://github.com/apaam/webpage.git
-cd webpage
+git clone https://github.com/apaam/phynexis-webpage.git
+cd phynexis-webpage
 make install   # same as npm install
 ```
 
@@ -66,7 +66,7 @@ If Git fails against GitHub (`clone` / `pull` / `push` timeouts, HTTP/2 framing 
 | Validate committed product data | `make check` |
 | Remove build artifacts | `make clean` |
 
-Local dev URL (see `package.json` / `Makefile` for the port): <http://localhost:3001/webpage/>.
+Local dev URL (see `package.json` / `Makefile` for the port): <http://localhost:3001/phynexis-webpage/>.
 
 ### Product status and release notes
 
@@ -112,4 +112,4 @@ Use **kebab-case** for files and directories (e.g. `dem-basics.md`). Keep code i
 
 ## Repository name
 
-The repository is named `webpage` for historical reasons. It stays unchanged because the GitHub Pages project-site URL <https://apaam.github.io/webpage/> is tied to the repository name (a rename is not redirected), and the deploy workflow is bound to this repository. The site content covers Phynexis.
+The repository is named `phynexis-webpage`, matching the GitHub Pages project-site path <https://apaam.github.io/phynexis-webpage/>. The site content covers Phynexis.

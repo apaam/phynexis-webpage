@@ -104,7 +104,7 @@ export default function Agents(): ReactNode {
     '/skills/',
   ];
   const feedback =
-    'https://github.com/apaam/webpage/issues/new?template=docs-skill-gap.yml';
+    'https://github.com/apaam/phynexis-webpage/issues/new?template=docs-skill-gap.yml';
 
   return (
     <Layout title={copy.title} description={copy.lead}>

@@ -3,9 +3,9 @@
 Export phynexis Python API docs to a single PDF.
 
 Usage:
-    cd webpage && python scripts/export-python-api-pdf.py
-    cd webpage && python scripts/export-python-api-pdf.py --title "Custom Title"
-    cd webpage && python scripts/export-python-api-pdf.py -o phynexis-python-api.pdf
+    cd phynexis-webpage && python scripts/export-python-api-pdf.py
+    cd phynexis-webpage && python scripts/export-python-api-pdf.py --title "Custom Title"
+    cd phynexis-webpage && python scripts/export-python-api-pdf.py -o phynexis-python-api.pdf
 
 Requirements:
     - mytoolkit templates at ~/workspace/templates/md-to-pdf/
@@ -34,7 +34,7 @@ import pdf_doc_order  # noqa: E402
 
 
 def get_project_root() -> Path:
-    """Return the webpage project root (where this script lives in scripts/)."""
+    """Return the phynexis-webpage project root (where this script lives in scripts/)."""
     return Path(__file__).resolve().parent.parent
 
 

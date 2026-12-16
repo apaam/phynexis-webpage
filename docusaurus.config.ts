@@ -7,7 +7,7 @@ import rehypeCitation from 'rehype-citation';
 import remarkImageAttributes from './src/remark/image-attributes';
 import rehypeTableScope from './src/rehype/table-scope';
 
-const baseUrl = '/webpage/';
+const baseUrl = '/phynexis-webpage/';
 
 const config: Config = {
   title: 'Phynexis',
@@ -23,7 +23,7 @@ const config: Config = {
   trailingSlash: true,
 
   organizationName: 'apaam',
-  projectName: 'webpage',
+  projectName: 'phynexis-webpage',
 
   onBrokenLinks: 'throw',
   onBrokenAnchors: 'throw',
@@ -55,7 +55,7 @@ const config: Config = {
           path: 'docs',
           routeBasePath: 'docs',
           sidebarPath: './sidebars.ts',
-          editUrl: 'https://github.com/apaam/webpage/edit/main/',
+          editUrl: 'https://github.com/apaam/phynexis-webpage/edit/main/',
           showLastUpdateTime: true,
           showLastUpdateAuthor: false,
           remarkPlugins: [remarkMath, remarkImageAttributes],
@@ -275,7 +275,7 @@ const config: Config = {
             {label: 'About', to: '/docs/about/'},
             {
               label: 'Contribute',
-              href: 'https://github.com/apaam/webpage/blob/main/CONTRIBUTING.md',
+              href: 'https://github.com/apaam/phynexis-webpage/blob/main/CONTRIBUTING.md',
             },
             {
               label: 'APAAM lab site',
