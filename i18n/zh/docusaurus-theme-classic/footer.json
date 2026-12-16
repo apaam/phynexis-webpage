@@ -57,7 +57,7 @@
   },
   "link.item.label.APAAM lab site": {
     "message": "APAAM 实验室主页",
-    "description": "The label of footer link with label=APAAM lab site linking to https://lzhshou.github.io/docs/publications/papers/"
+    "description": "The label of footer link with label=APAAM lab site linking to https://apaam.github.io/docs/publications/papers/"
   },
   "copyright": {
     "message": "© 2026 Phynexis · APAAM Lab",

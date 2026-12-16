@@ -51,4 +51,4 @@ phynexis Python API 的完整 PDF 参考（由文档自动生成）：
 | [ParaView](https://www.paraview.org) | VTK 可视化 | BSD |
 | [Blender](https://www.blender.org) | 离线渲染 | GPL |
 
-论文引用与文献目录列于 [APAAM 实验室网站](https://lzhshou.github.io/docs/publications/papers/)，不在本下载章节中。
+论文引用与文献目录列于 [APAAM 实验室网站](https://apaam.github.io/docs/publications/papers/)，不在本下载章节中。

@@ -279,7 +279,7 @@ const config: Config = {
             },
             {
               label: 'APAAM lab site',
-              href: 'https://lzhshou.github.io/docs/publications/papers/',
+              href: 'https://apaam.github.io/docs/publications/papers/',
             },
           ],
         },
