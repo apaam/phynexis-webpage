@@ -268,6 +268,12 @@ def main() -> int:
     )
     write_llms_txt(build, versions)
     write_full(build, entries)
+    # The Chinese /zh/agent pages link to these endpoints under the locale path;
+    # serve the same English artifacts there so the links resolve.
+    zh_build = build / "zh"
+    if zh_build.is_dir():
+        for name in ("llms.txt", "llms-full.txt", "docs-index.json"):
+            shutil.copy2(build / name, zh_build / name)
     print(
         f"[agent-docs] {len(entries)} pages; "
         f"llms.txt, llms-full.txt, docs-index.json, raw/docs/"

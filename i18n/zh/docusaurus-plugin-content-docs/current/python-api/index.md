@@ -6,7 +6,7 @@ sidebar_position: 0
 
 顶部 **Docs** 菜单项指向[手册 / 指南](../manual/index.md)。在 API 页面上，左侧边栏**仅**显示这棵 Python 参考树（不含手册大纲）。
 
-荷算通过 pybind11 绑定对外暴露其 C++ 核心。下表列出典型构建中的**八个惰性加载的 Python 子模块**。**在本文档站点上**，详细参考页面主要维护在 **`utils`** 与 **`fields`** 之下（另有一些历史说明位于 **`deprecated`**）。其余各行描述随包分发的模块；页面级覆盖可能仍然较薄——请使用**[覆盖跟踪器](pathname:///logs/python-api-meta/progress.json)**与 **[PDF 导出](#pdf-export)** 获取最全面的自动化快照。
+荷算通过 pybind11 绑定对外暴露其 C++ 核心。下表列出典型构建中的**八个惰性加载的 Python 子模块**。**在本文档站点上**，详细参考页面主要维护在 **`utils`** 与 **`fields`** 之下（另有一些历史说明位于 **`deprecated`**）。其余各行描述随包分发的模块；页面级覆盖可能仍然较薄——请使用 **[PDF 导出](#pdf-export)** 获取最全面的自动化快照。
 
 | 模块 | Python 导入 | C++ 命名空间 | 说明 |
 |--------|--------------|---------------|-------------|
@@ -28,10 +28,6 @@ import phynexis
 scene = phynexis.netdem.Scene()
 mesh = phynexis.netfem.TetMesh()
 ```
-
-## 覆盖状态
-
-按模块查看当前文档覆盖情况，请参阅[进度跟踪器](pathname:///logs/python-api-meta/progress.json)。
 
 ## PDF 导出 {#pdf-export}
 
