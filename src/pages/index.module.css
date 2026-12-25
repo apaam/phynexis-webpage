@@ -80,7 +80,7 @@
 }
 
 html[lang^='zh'] .heroTitle {
-  max-width: 10em;
+  max-width: 12em;
   line-height: 1.27;
   letter-spacing: 0;
 }
@@ -267,6 +267,7 @@ html[lang^='zh'] .heroTitle {
 }
 
 .benchCard {
+  height: 100%;
   display: flex;
   flex-direction: column;
   gap: 0.55rem;
@@ -279,13 +280,13 @@ html[lang^='zh'] .heroTitle {
     box-shadow 160ms ease;
 }
 
-.benchCard:hover {
+.benchCard:is(:hover, :focus-visible) {
   border-color: var(--accent);
   box-shadow: var(--ifm-shadow-sm);
   text-decoration: none;
 }
 
-.benchTag {
+.benchTag, .benchPending {
   align-self: flex-start;
   font: 600 0.72rem/1 var(--ifm-font-family-monospace);
   letter-spacing: 0.08em;
@@ -294,6 +295,15 @@ html[lang^='zh'] .heroTitle {
   border: 1px solid var(--line);
   border-radius: 100px;
   padding: 0.32rem 0.6rem;
+}
+
+.benchTag {
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
+}
+
+.benchPending {
+  color: var(--muted);
+  border-style: dashed;
 }
 
 .benchTitle {
@@ -309,7 +319,7 @@ html[lang^='zh'] .heroTitle {
   text-wrap: pretty;
 }
 
-.benchCard:hover .benchTitle { color: var(--accent); }
+.benchCard:is(:hover, :focus-visible) .benchTitle { color: var(--accent); }
 
 .benchMore {
   margin: 1.4rem 0 0;

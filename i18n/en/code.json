@@ -9,13 +9,13 @@
     "message": "Particle simulation for granular media and fluid–solid systems"
   },
   "homepage.hero.lead": {
-    "message": "A unified engine for discrete elements, CFD–DEM coupling, and solid mechanics—physics-first, benchmarked against standard validation cases, scaled from laptops to clusters."
+    "message": "Use Python to model grain contacts, fluid flow and solid deformation. Run a case on your computer or scale it up on a cluster."
   },
   "homepage.hero.install": {
     "message": "Install"
   },
   "homepage.hero.start": {
-    "message": "Start here",
+    "message": "Getting started",
     "description": "Start here link in the hero"
   },
   "homepage.hero.manual": {
@@ -28,40 +28,43 @@
     "message": "About"
   },
   "homepage.scope.heading": {
-    "message": "What this site is for"
+    "message": "Interface and licensing"
+  },
+  "homepage.scope.python": {
+    "message": "Python interface"
   },
   "homepage.scope.text": {
-    "message": "Guides, examples, and reference material for using Phynexis—especially through its {pythonInterface}, which is the main integration path we document here. The high-performance C++ core is distributed under research licensing; see {aboutLink} for contact and acknowledgements."
+    "message": "The guides and examples focus on the {pythonInterface}. The C++ core is distributed under a research license. See {aboutLink} for contact details."
   },
   "homepage.pillars.heading": {
     "message": "Capabilities"
   },
   "homepage.pillars.subtitle": {
-    "message": "DEM contacts, coupled flows, heterogeneous shapes, and parallel execution."
+    "message": "From individual grain contacts to the collective motion of particles in a fluid."
   },
   "homepage.pillars.card1.title": {
     "message": "Discrete elements"
   },
   "homepage.pillars.card1.desc": {
-    "message": "Robust contact for spheres, meshes, level sets, and learned shape fields—with solvers exercised on real packing and mixing assemblies, not just toy demos."
+    "message": "Represent grains with spheres, triangular meshes or level sets. Compute contact forces as particles settle or mix."
   },
   "homepage.pillars.card2.title": {
     "message": "Fluid–particle coupling"
   },
   "homepage.pillars.card2.desc": {
-    "message": "Multiple CFD–DEM formulations for resolved and hybrid regimes, covering the flow regimes that matter in real granular processing."
+    "message": "Couple fluid flow with discrete particles using CFD–DEM. Choose a resolved or hybrid formulation to match the spatial detail you need."
   },
   "homepage.pillars.card3.title": {
-    "message": "Mechanics & scale-out"
+    "message": "Parallel computing"
   },
   "homepage.pillars.card3.desc": {
-    "message": "Continuum and multiphysics hooks alongside hybrid OpenMP/MPI runs—the same physics follows the problem from a laptop prototype to real-scale HPC batches."
+    "message": "Use OpenMP to run on multiple cores, or combine it with MPI to distribute work across cluster nodes."
   },
   "homepage.pillars.card4.title": {
-    "message": "ML where it helps"
+    "message": "Machine learning"
   },
   "homepage.pillars.card4.desc": {
-    "message": "Optional GPU-aware workflows (e.g. PyTorch) for surrogate contacts and geometric representations—an assistive layer on top of validated physics, not a substitute for it."
+    "message": "Use optional PyTorch models to represent irregular shapes or estimate contact responses."
   },
   "homepage.paths.heading": {
     "message": "Explore the docs"
@@ -99,40 +102,40 @@
     "message": "Gallery"
   },
   "homepage.outro.title": {
-    "message": "APAAM Lab"
+    "message": "Contact the team"
   },
   "homepage.outro.text": {
-    "message": "Collaboration, licensing, and acknowledgements: {aboutLink}. Or reach us directly:"
+    "message": "Email us for support or collaboration. The {aboutLink} page lists the details to include in a bug report."
   },
   "homepage.bench.heading": {
-    "message": "Checked against benchmarks"
+    "message": "Particle simulation examples"
   },
   "homepage.bench.subtitle": {
-    "message": "Standard granular cases, runnable from the site and inspectable step by step."
+    "message": "Copy the Python script from a case page, place the STL files at the paths used in the script, then run it in your Phynexis environment."
   },
   "homepage.bench.tag.runnable": {
-    "message": "Runnable case"
+    "message": "Python script"
   },
   "homepage.bench.tag.planned": {
-    "message": "Case under development"
+    "message": "Script forthcoming"
   },
   "homepage.bench.card1.title": {
     "message": "Random packing"
   },
   "homepage.bench.card1.desc": {
-    "message": "Rain-fall deposition of irregular particles into a dense packing—the basic check for contact and deposition physics."
+    "message": "Drop irregular grains into a container under gravity and observe how they settle into a dense packing."
   },
   "homepage.bench.card2.title": {
     "message": "Blade mixing"
   },
   "homepage.bench.card2.desc": {
-    "message": "A rotating blade mixer with STL-imported geometry—a workflow-scale check against real equipment setups."
+    "message": "Import the cylinder and blade geometry from STL files and simulate how a rotating blade mixes spherical particles."
   },
   "homepage.bench.card3.title": {
     "message": "Triaxial compression"
   },
   "homepage.bench.card3.desc": {
-    "message": "A conventional triaxial test on irregular particles—the standard geotechnical validation path, documented as planned while the script is finalized."
+    "message": "Review the test setup for specimen preparation, confining pressure and axial loading."
   },
   "homepage.bench.more": {
     "message": "All cases and the animation gallery"

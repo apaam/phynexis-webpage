@@ -6,16 +6,16 @@
     "message": "Phynexis"
   },
   "homepage.hero.title": {
-    "message": "颗粒介质与流固系统的粒子模拟"
+    "message": "颗粒材料与流固耦合模拟"
   },
   "homepage.hero.lead": {
-    "message": "集离散元、CFD-DEM 耦合与固体力学于一体的统一引擎——物理保真，经标准验证算例检验，从笔记本到集群均可扩展。"
+    "message": "用 Python 设置颗粒接触、流体运动和固体变形，在本机运行算例，或将计算任务提交到集群。"
   },
   "homepage.hero.install": {
     "message": "安装"
   },
   "homepage.hero.start": {
-    "message": "从这里开始"
+    "message": "入门指南"
   },
   "homepage.hero.manual": {
     "message": "手册"
@@ -27,40 +27,43 @@
     "message": "关于"
   },
   "homepage.scope.heading": {
-    "message": "本站定位"
+    "message": "接口与许可"
+  },
+  "homepage.scope.python": {
+    "message": "Python 接口"
   },
   "homepage.scope.text": {
-    "message": "Phynexis 的使用指南、示例与参考资料——特别是通过其 {pythonInterface} 的集成方式，这是我们文档化的主要路径。高性能 C++ 核心以研究许可分发，联系与致谢请见 {aboutLink}。"
+    "message": "手册与算例主要介绍如何使用 {pythonInterface}。高性能 C++ 内核按研究许可分发。联系方式见{aboutLink}。"
   },
   "homepage.pillars.heading": {
     "message": "核心功能"
   },
   "homepage.pillars.subtitle": {
-    "message": "DEM 接触、耦合流动、非均质形状与并行计算。"
+    "message": "从单个颗粒的接触计算到颗粒群与流体的耦合模拟。"
   },
   "homepage.pillars.card1.title": {
     "message": "离散元"
   },
   "homepage.pillars.card1.desc": {
-    "message": "对球体、网格、水平集与学习型形状场的稳健接触处理——求解器经真实堆积与混合算例检验，而非仅通过玩具算例。"
+    "message": "用球体、三角网格或水平集描述颗粒形状，计算颗粒在堆积和混合过程中的接触力。"
   },
   "homepage.pillars.card2.title": {
     "message": "流固耦合"
   },
   "homepage.pillars.card2.desc": {
-    "message": "多种 CFD-DEM 公式适用于解析与混合模式，覆盖真实颗粒工艺中关键的流动形态。"
+    "message": "结合计算流体力学与离散元法，模拟流体与颗粒的相互作用。可根据所需的分辨率选择解析或混合方案。"
   },
   "homepage.pillars.card3.title": {
-    "message": "力学与扩展"
+    "message": "并行计算"
   },
   "homepage.pillars.card3.desc": {
-    "message": "连续介质与多物理场接口，支持混合 OpenMP/MPI 运行——同一套物理从笔记本原型延伸到真实规模的 HPC 批作业。"
+    "message": "用 OpenMP 在单机上并行计算，或结合 MPI 将任务分配到集群的多个节点。"
   },
   "homepage.pillars.card4.title": {
-    "message": "智能辅助"
+    "message": "机器学习辅助计算"
   },
   "homepage.pillars.card4.desc": {
-    "message": "可选的 GPU 感知工作流（如 PyTorch），用于替代接触与几何表示——是经检验物理之上的辅助层，而非其替代品。"
+    "message": "可选用 PyTorch 表征复杂颗粒形状，或用训练好的模型估算接触响应。"
   },
   "homepage.paths.heading": {
     "message": "探索文档"
@@ -96,10 +99,10 @@
     "message": "图库"
   },
   "homepage.outro.title": {
-    "message": "APAAM Lab"
+    "message": "联系开发团队"
   },
   "homepage.outro.text": {
-    "message": "合作、许可与致谢：{aboutLink}。或直接联系我们："
+    "message": "技术支持与合作请发邮件。提交问题前，可查看{aboutLink}页的说明。"
   },
   "homepage.products.heading": {
     "message": "产品矩阵"
@@ -435,34 +438,34 @@
     "description": "The title of the tag list page"
   },
   "homepage.bench.heading": {
-    "message": "与标准算例对照"
+    "message": "颗粒模拟算例"
   },
   "homepage.bench.subtitle": {
-    "message": "标准颗粒算例可在站内直接运行，并逐步检查计算过程。"
+    "message": "在算例页复制 Python 脚本，按脚本中的路径放好 STL 文件，再在已安装 Phynexis 的环境中运行。"
   },
   "homepage.bench.tag.runnable": {
-    "message": "可运行算例"
+    "message": "附 Python 脚本"
   },
   "homepage.bench.tag.planned": {
-    "message": "算例建设中"
+    "message": "脚本待发布"
   },
   "homepage.bench.card1.title": {
     "message": "随机堆积"
   },
   "homepage.bench.card1.desc": {
-    "message": "不规则颗粒降雨式沉积形成致密堆积——检验接触与沉积物理的基础算例。"
+    "message": "让不规则颗粒在重力作用下落入容器，观察颗粒的沉积与堆积过程。"
   },
   "homepage.bench.card2.title": {
     "message": "叶片混合"
   },
   "homepage.bench.card2.desc": {
-    "message": "带 STL 导入几何的旋转叶片混合器——面向真实设备流程的检验算例。"
+    "message": "从 STL 文件导入筒壁和叶片，模拟旋转叶片搅拌球形颗粒的过程。"
   },
   "homepage.bench.card3.title": {
     "message": "三轴压缩"
   },
   "homepage.bench.card3.desc": {
-    "message": "不规则颗粒的常规三轴试验——岩土工程标准验证路径；脚本定稿前按 planned 标注。"
+    "message": "了解不规则颗粒试样的制备、围压施加和轴向加载步骤。"
   },
   "homepage.bench.more": {
     "message": "全部算例与动画图库"
