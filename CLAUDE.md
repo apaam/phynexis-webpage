@@ -89,3 +89,12 @@ Both use `pandoc → typst` with templates from `~/workspace/templates/md-to-pdf
 
 - **Files / directories**: kebab-case (e.g. `dem-basics.md`, `blade-rendering.md`)
 - **New docs**: Write the English source under `docs/`, add the Chinese mirror under `i18n/zh/docusaurus-plugin-content-docs/current/`, and run `make check-docs-i18n`. Add to the appropriate sidebar in `sidebars.ts`. Do not repeat the frontmatter `title` as the first heading; the docs layout renders it as the page title.
+
+## Positioning (sim2real, since 2026-12)
+
+The site family shares one brand line, "From Simulation to Reality" (Sim2Real). This site's split line: **"Physics-first simulation for real engineering"** — Phynexis is positioned as a physics-fidelity particle engine whose credibility comes from validated benchmarks and open formats, scaling from laptops to HPC, feeding real engineering decisions.
+
+Guardrails:
+- Honest status: research-license distribution and the beta channel are stated as-is; never imply GA or self-developed AI foundations.
+- "Real engineering" claims must point at shipped evidence (benchmark cases, showcase gallery, quantified comparisons). Planned capabilities stay labeled planned.
+- Do not name in-progress digital-twin projects on this site.
