@@ -1,6 +1,6 @@
 {
   "homepage.description": {
-    "message": "A universal particle engine integrating NetDEM, CFDDEM, and computational mechanics modules"
+    "message": "Physics-first particle simulation for real engineering"
   },
   "homepage.hero.eyebrow": {
     "message": "Phynexis"
@@ -9,7 +9,7 @@
     "message": "Particle simulation for granular media and fluid–solid systems"
   },
   "homepage.hero.lead": {
-    "message": "A unified engine for discrete elements, CFD–DEM coupling, and solid mechanics—scaled from laptops to clusters, with a Python surface for everyday workflows."
+    "message": "A unified engine for discrete elements, CFD–DEM coupling, and solid mechanics—physics-first, benchmarked against standard validation cases, scaled from laptops to clusters."
   },
   "homepage.hero.install": {
     "message": "Install"
@@ -43,25 +43,25 @@
     "message": "Discrete elements"
   },
   "homepage.pillars.card1.desc": {
-    "message": "Robust contact for spheres, meshes, level sets, and learned shape fields—with solvers suited to stiff and irregular assemblies."
+    "message": "Robust contact for spheres, meshes, level sets, and learned shape fields—with solvers exercised on real packing and mixing assemblies, not just toy demos."
   },
   "homepage.pillars.card2.title": {
     "message": "Fluid–particle coupling"
   },
   "homepage.pillars.card2.desc": {
-    "message": "Multiple CFD–DEM formulations for resolved and hybrid regimes, so you can move from dry granular packs to suspension-like flows."
+    "message": "Multiple CFD–DEM formulations for resolved and hybrid regimes, covering the flow regimes that matter in real granular processing."
   },
   "homepage.pillars.card3.title": {
     "message": "Mechanics & scale-out"
   },
   "homepage.pillars.card3.desc": {
-    "message": "Continuum and multiphysics hooks alongside hybrid OpenMP/MPI runs—one codebase from prototyping to batch jobs on HPC."
+    "message": "Continuum and multiphysics hooks alongside hybrid OpenMP/MPI runs—the same physics follows the problem from a laptop prototype to real-scale HPC batches."
   },
   "homepage.pillars.card4.title": {
     "message": "ML where it helps"
   },
   "homepage.pillars.card4.desc": {
-    "message": "Optional GPU-aware workflows (e.g. PyTorch) for surrogate contacts and geometric representations when classical models are too costly."
+    "message": "Optional GPU-aware workflows (e.g. PyTorch) for surrogate contacts and geometric representations—an assistive layer on top of validated physics, not a substitute for it."
   },
   "homepage.paths.heading": {
     "message": "Explore the docs"
@@ -103,5 +103,38 @@
   },
   "homepage.outro.text": {
     "message": "Collaboration, licensing, and acknowledgements: {aboutLink}. Or reach us directly:"
+  },
+  "homepage.bench.heading": {
+    "message": "Checked against benchmarks"
+  },
+  "homepage.bench.subtitle": {
+    "message": "Standard granular cases, runnable from the site and inspectable step by step."
+  },
+  "homepage.bench.tag.runnable": {
+    "message": "Runnable case"
+  },
+  "homepage.bench.tag.planned": {
+    "message": "Case under development"
+  },
+  "homepage.bench.card1.title": {
+    "message": "Random packing"
+  },
+  "homepage.bench.card1.desc": {
+    "message": "Rain-fall deposition of irregular particles into a dense packing—the basic check for contact and deposition physics."
+  },
+  "homepage.bench.card2.title": {
+    "message": "Blade mixing"
+  },
+  "homepage.bench.card2.desc": {
+    "message": "A rotating blade mixer with STL-imported geometry—a workflow-scale check against real equipment setups."
+  },
+  "homepage.bench.card3.title": {
+    "message": "Triaxial compression"
+  },
+  "homepage.bench.card3.desc": {
+    "message": "A conventional triaxial test on irregular particles—the standard geotechnical validation path, documented as planned while the script is finalized."
+  },
+  "homepage.bench.more": {
+    "message": "All cases and the animation gallery"
   }
 }

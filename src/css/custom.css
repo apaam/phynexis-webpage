@@ -1,7 +1,47 @@
 /**
  * APAAM Lab - Refined Academic Color System
  * Apple-inspired minimalist design with warm undertones
+ * Site accent: graphite blue (Sim2Real family line)
  */
+
+/* ============================================================================
+   Self-hosted brand fonts (SIL OFL 1.1; assets in static/fonts/)
+   Literata — display; Source Sans 3 — body. Latin subsets only;
+   CJK falls through to system fonts.
+   ============================================================================ */
+
+@font-face {
+  font-family: 'Literata';
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url('../../static/fonts/literata-var.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0100-04FF, U+1E00-1EFF, U+2000-206F,
+    U+2070-209F, U+20A0-20CF, U+2100-214F, U+2190-21FF, U+2200-22FF,
+    U+FB00-FB06;
+}
+
+@font-face {
+  font-family: 'Source Sans 3';
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url('../../static/fonts/sourcesans3-var.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0100-04FF, U+1E00-1EFF, U+2000-206F,
+    U+2070-209F, U+20A0-20CF, U+2100-214F, U+2190-21FF, U+2200-22FF,
+    U+FB00-FB06;
+}
+
+@font-face {
+  font-family: 'Source Sans 3';
+  font-style: italic;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url('../../static/fonts/sourcesans3-italic-var.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0100-04FF, U+1E00-1EFF, U+2000-206F,
+    U+2070-209F, U+20A0-20CF, U+2100-214F, U+2190-21FF, U+2200-22FF,
+    U+FB00-FB06;
+}
 
 /* ============================================================================
    CSS Variables - Light Mode (Warm Off-White)
@@ -10,14 +50,14 @@
 :root {
   color-scheme: light;
 
-  /* Primary Accent - Deep Teal */
-  --ifm-color-primary: #0d7377;
-  --ifm-color-primary-dark: #0a5c5f;
-  --ifm-color-primary-darker: #08494c;
-  --ifm-color-primary-darkest: #063638;
-  --ifm-color-primary-light: #108f94;
-  --ifm-color-primary-lighter: #14ab6f;
-  --ifm-color-primary-lightest: #18c78a;
+  /* Primary Accent - Graphite Blue */
+  --ifm-color-primary: #1f3a5f;
+  --ifm-color-primary-dark: #1a3251;
+  --ifm-color-primary-darker: #152a44;
+  --ifm-color-primary-darkest: #0f2036;
+  --ifm-color-primary-light: #2a4a78;
+  --ifm-color-primary-lighter: #355a92;
+  --ifm-color-primary-lightest: #4a70ab;
 
   /* Background Colors - 3-layer hierarchy: page → card → hover */
   --ifm-background-color: #ffffff;
@@ -32,10 +72,10 @@
   --ifm-font-color-muted: #a1a1a6;
 
   /* Interactive States */
-  --ifm-link-color: #0d7377;
-  --ifm-link-hover-color: #108f94;
-  --ifm-menu-hover-background: rgba(13, 115, 119, 0.08);
-  --ifm-menu-color-background-active: rgba(13, 115, 119, 0.12);
+  --ifm-link-color: #1f3a5f;
+  --ifm-link-hover-color: #2a4a78;
+  --ifm-menu-hover-background: rgba(31, 58, 95, 0.08);
+  --ifm-menu-color-background-active: rgba(31, 58, 95, 0.12);
 
   /* Borders - Apple-style subtle gray */
   --ifm-border-color: rgba(0, 0, 0, 0.06);
@@ -47,7 +87,7 @@
   /* Code Blocks */
   --ifm-code-background: #f2f6f7;
   --ifm-code-color: #132a32;
-  --docusaurus-highlighted-code-line-bg: rgba(13, 115, 119, 0.1);
+  --docusaurus-highlighted-code-line-bg: rgba(31, 58, 95, 0.1);
 
   /* Component-specific - Unified background system */
   --ifm-navbar-background-color: rgba(255, 255, 255, 0.92);
@@ -64,9 +104,12 @@
   --ifm-shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.08);
 
   /* Typography */
-  --ifm-font-family-base: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  --ifm-font-family-base: 'Source Sans 3', -apple-system, BlinkMacSystemFont,
+    'Segoe UI', 'Roboto', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei',
+    sans-serif;
   --ifm-font-family-monospace: 'SF Mono', 'Fira Code', 'JetBrains Mono', monospace;
-  --ifm-heading-font-family: 'Avenir Next', 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --ifm-heading-font-family: 'Literata', 'Songti SC', 'Noto Serif SC',
+    'PingFang SC', 'Microsoft YaHei', serif;
   --ifm-heading-font-weight: 600;
   --ifm-heading-line-height: 1.2;
   --ifm-h1-font-size: 2rem;
@@ -88,14 +131,14 @@
 [data-theme='dark'] {
   color-scheme: dark;
 
-  /* Primary Accent - Bright Teal for dark */
-  --ifm-color-primary: #14a3a8;
-  --ifm-color-primary-dark: #0d7377;
-  --ifm-color-primary-darker: #0a5c5f;
-  --ifm-color-primary-darkest: #08494c;
-  --ifm-color-primary-light: #1ac2c8;
-  --ifm-color-primary-lighter: #20e1e8;
-  --ifm-color-primary-lightest: #4ef0f5;
+  /* Primary Accent - Bright Graphite Blue for dark */
+  --ifm-color-primary: #7ba7dd;
+  --ifm-color-primary-dark: #5c8cc9;
+  --ifm-color-primary-darker: #45719f;
+  --ifm-color-primary-darkest: #345778;
+  --ifm-color-primary-light: #9abce6;
+  --ifm-color-primary-lighter: #b6cff0;
+  --ifm-color-primary-lightest: #d0e1f7;
 
   /* Background Colors - 3-layer hierarchy: page → card → hover */
   --ifm-background-color: #0c0c0e;
@@ -110,10 +153,10 @@
   --ifm-font-color-muted: #6e6e73;
 
   /* Interactive States */
-  --ifm-link-color: #14a3a8;
-  --ifm-link-hover-color: #1ac2c8;
-  --ifm-menu-hover-background: rgba(20, 163, 168, 0.12);
-  --ifm-menu-color-background-active: rgba(20, 163, 168, 0.18);
+  --ifm-link-color: #7ba7dd;
+  --ifm-link-hover-color: #9abce6;
+  --ifm-menu-hover-background: rgba(123, 167, 221, 0.12);
+  --ifm-menu-color-background-active: rgba(123, 167, 221, 0.18);
 
   /* Borders - Subtle light borders on dark */
   --ifm-border-color: rgba(255, 255, 255, 0.08);
@@ -125,7 +168,7 @@
   /* Code Blocks */
   --ifm-code-background: #2a2a2c;
   --ifm-code-color: #f5f5f7;
-  --docusaurus-highlighted-code-line-bg: rgba(20, 163, 168, 0.15);
+  --docusaurus-highlighted-code-line-bg: rgba(123, 167, 221, 0.15);
 
   /* Component-specific - Unified background system */
   --ifm-navbar-background-color: rgba(12, 12, 14, 0.92);
@@ -164,7 +207,7 @@ a,
 button,
 [role='button'],
 summary {
-  -webkit-tap-highlight-color: rgba(13, 115, 119, 0.18);
+  -webkit-tap-highlight-color: rgba(31, 58, 95, 0.18);
 }
 
 a:focus-visible,
@@ -206,12 +249,12 @@ textarea:focus-visible {
 
 /* Selection */
 ::selection {
-  background: rgba(13, 115, 119, 0.2);
+  background: rgba(31, 58, 95, 0.2);
   color: inherit;
 }
 
 [data-theme='dark'] ::selection {
-  background: rgba(20, 163, 168, 0.25);
+  background: rgba(123, 167, 221, 0.25);
 }
 
 /* ============================================================================

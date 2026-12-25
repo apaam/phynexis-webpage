@@ -11,7 +11,7 @@ const baseUrl = '/phynexis-webpage/';
 
 const config: Config = {
   title: 'Phynexis',
-  tagline: 'A universal particle engine integrating NetDEM, CFDDEM, and computational mechanics modules',
+  tagline: 'Physics-first particle simulation for real engineering',
   favicon: 'img/favicon.svg',
 
   future: {

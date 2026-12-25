@@ -16,7 +16,7 @@ const products = (statusJson as unknown as StatusData).products;
 
 export default function Home(): ReactNode {
   const {siteConfig} = useDocusaurusContext();
-  const heroBg = useBaseUrl('/img/hero-bg.png');
+  const heroBg = useBaseUrl('/img/hero-bg.jpg');
   const heroBgWebp = useBaseUrl('/img/hero-bg.webp');
 
   return (
@@ -34,8 +34,8 @@ export default function Home(): ReactNode {
               <img
                 src={heroBg}
                 alt=""
-                width={2848}
-                height={1600}
+                width={2560}
+                height={1536}
                 fetchPriority="high"
               />
             </picture>
@@ -53,8 +53,8 @@ export default function Home(): ReactNode {
               <p className={styles.heroLead}>
                 <Translate id="homepage.hero.lead">
                   A unified engine for discrete elements, CFD–DEM coupling, and
-                  solid mechanics—scaled from laptops to clusters, with a Python
-                  surface for everyday workflows.
+                  solid mechanics—physics-first, benchmarked against standard
+                  validation cases, scaled from laptops to clusters.
                 </Translate>
               </p>
               <div className={styles.heroActions}>
@@ -188,8 +188,9 @@ export default function Home(): ReactNode {
                 </h3>
                 <p className={styles.pillarBody}>
                   <Translate id="homepage.pillars.card1.desc">
-                    Robust contact for spheres, meshes, level sets, and learned shape
-                    fields—with solvers suited to stiff and irregular assemblies.
+                    Robust contact for spheres, meshes, level sets, and learned
+                    shape fields—with solvers exercised on real packing and
+                    mixing assemblies, not just toy demos.
                   </Translate>
                 </p>
               </li>
@@ -199,8 +200,9 @@ export default function Home(): ReactNode {
                 </h3>
                 <p className={styles.pillarBody}>
                   <Translate id="homepage.pillars.card2.desc">
-                    Multiple CFD–DEM formulations for resolved and hybrid regimes, so you
-                    can move from dry granular packs to suspension-like flows.
+                    Multiple CFD–DEM formulations for resolved and hybrid regimes,
+                    covering the flow regimes that matter in real granular
+                    processing.
                   </Translate>
                 </p>
               </li>
@@ -210,8 +212,9 @@ export default function Home(): ReactNode {
                 </h3>
                 <p className={styles.pillarBody}>
                   <Translate id="homepage.pillars.card3.desc">
-                    Continuum and multiphysics hooks alongside hybrid OpenMP/MPI runs—one
-                    codebase from prototyping to batch jobs on HPC.
+                    Continuum and multiphysics hooks alongside hybrid OpenMP/MPI
+                    runs—the same physics follows the problem from a laptop
+                    prototype to real-scale HPC batches.
                   </Translate>
                 </p>
               </li>
@@ -221,12 +224,83 @@ export default function Home(): ReactNode {
                 </h3>
                 <p className={styles.pillarBody}>
                   <Translate id="homepage.pillars.card4.desc">
-                    Optional GPU-aware workflows (e.g. PyTorch) for surrogate contacts and
-                    geometric representations when classical models are too costly.
+                    Optional GPU-aware workflows (e.g. PyTorch) for surrogate
+                    contacts and geometric representations—an assistive layer on
+                    top of validated physics, not a substitute for it.
                   </Translate>
                 </p>
               </li>
             </ul>
+          </div>
+        </section>
+
+        <section className={styles.bench} aria-labelledby="bench-heading">
+          <div className={styles.container}>
+            <h2 id="bench-heading" className={styles.sectionTitle}>
+              <Translate id="homepage.bench.heading">Checked against benchmarks</Translate>
+            </h2>
+            <p className={styles.sectionSubtitle}>
+              <Translate id="homepage.bench.subtitle">
+                Standard granular cases, runnable from the site and inspectable
+                step by step.
+              </Translate>
+            </p>
+            <ul className={styles.benchGrid}>
+              <li>
+                <Link to="/docs/showcase/cases/random-packing/" className={styles.benchCard}>
+                  <span className={styles.benchTag}>
+                    <Translate id="homepage.bench.tag.runnable">Runnable case</Translate>
+                  </span>
+                  <span className={styles.benchTitle}>
+                    <Translate id="homepage.bench.card1.title">Random packing</Translate>
+                  </span>
+                  <p className={styles.benchBody}>
+                    <Translate id="homepage.bench.card1.desc">
+                      Rain-fall deposition of irregular particles into a dense
+                      packing—the basic check for contact and deposition physics.
+                    </Translate>
+                  </p>
+                </Link>
+              </li>
+              <li>
+                <Link to="/docs/showcase/cases/blade-mixing/" className={styles.benchCard}>
+                  <span className={styles.benchTag}>
+                    <Translate id="homepage.bench.tag.runnable">Runnable case</Translate>
+                  </span>
+                  <span className={styles.benchTitle}>
+                    <Translate id="homepage.bench.card2.title">Blade mixing</Translate>
+                  </span>
+                  <p className={styles.benchBody}>
+                    <Translate id="homepage.bench.card2.desc">
+                      A rotating blade mixer with STL-imported geometry—a
+                      workflow-scale check against real equipment setups.
+                    </Translate>
+                  </p>
+                </Link>
+              </li>
+              <li>
+                <Link to="/docs/showcase/cases/triaxial-compression/" className={styles.benchCard}>
+                  <span className={styles.benchTag}>
+                    <Translate id="homepage.bench.tag.planned">Case under development</Translate>
+                  </span>
+                  <span className={styles.benchTitle}>
+                    <Translate id="homepage.bench.card3.title">Triaxial compression</Translate>
+                  </span>
+                  <p className={styles.benchBody}>
+                    <Translate id="homepage.bench.card3.desc">
+                      A conventional triaxial test on irregular particles—the
+                      standard geotechnical validation path, documented as
+                      planned while the script is finalized.
+                    </Translate>
+                  </p>
+                </Link>
+              </li>
+            </ul>
+            <p className={styles.benchMore}>
+              <Link to="/docs/showcase/">
+                <Translate id="homepage.bench.more">All cases and the animation gallery</Translate>
+              </Link>
+            </p>
           </div>
         </section>
 

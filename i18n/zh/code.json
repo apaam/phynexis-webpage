@@ -1,6 +1,6 @@
 {
   "homepage.description": {
-    "message": "集成 NetDEM、CFDDEM 与计算力学模块的通用粒子引擎"
+    "message": "物理保真、面向真实工程的颗粒模拟引擎"
   },
   "homepage.hero.eyebrow": {
     "message": "Phynexis"
@@ -9,7 +9,7 @@
     "message": "颗粒介质与流固系统的粒子模拟"
   },
   "homepage.hero.lead": {
-    "message": "集离散元、CFD-DEM 耦合与固体力学于一体的统一引擎——从笔记本到集群均可扩展，提供 Python 接口满足日常计算需求。"
+    "message": "集离散元、CFD-DEM 耦合与固体力学于一体的统一引擎——物理保真，经标准验证算例检验，从笔记本到集群均可扩展。"
   },
   "homepage.hero.install": {
     "message": "安装"
@@ -42,25 +42,25 @@
     "message": "离散元"
   },
   "homepage.pillars.card1.desc": {
-    "message": "对球体、网格、水平集与学习型形状场的稳健接触处理——配备适用于刚性及不规则组装的求解器。"
+    "message": "对球体、网格、水平集与学习型形状场的稳健接触处理——求解器经真实堆积与混合算例检验，而非仅通过玩具算例。"
   },
   "homepage.pillars.card2.title": {
     "message": "流固耦合"
   },
   "homepage.pillars.card2.desc": {
-    "message": "多种 CFD-DEM 公式适用于解析与混合模式，助您从干颗粒堆积过渡到悬浮类流动。"
+    "message": "多种 CFD-DEM 公式适用于解析与混合模式，覆盖真实颗粒工艺中关键的流动形态。"
   },
   "homepage.pillars.card3.title": {
     "message": "力学与扩展"
   },
   "homepage.pillars.card3.desc": {
-    "message": "连续介质与多物理场接口，支持混合 OpenMP/MPI 运行——同一代码库从原型验证到 HPC 批处理。"
+    "message": "连续介质与多物理场接口，支持混合 OpenMP/MPI 运行——同一套物理从笔记本原型延伸到真实规模的 HPC 批作业。"
   },
   "homepage.pillars.card4.title": {
     "message": "智能辅助"
   },
   "homepage.pillars.card4.desc": {
-    "message": "可选的 GPU 感知工作流（如 PyTorch），用于传统模型代价过高时的替代接触与几何表示。"
+    "message": "可选的 GPU 感知工作流（如 PyTorch），用于替代接触与几何表示——是经检验物理之上的辅助层，而非其替代品。"
   },
   "homepage.paths.heading": {
     "message": "探索文档"
@@ -433,5 +433,38 @@
   "theme.tags.tagsPageTitle": {
     "message": "标签",
     "description": "The title of the tag list page"
+  },
+  "homepage.bench.heading": {
+    "message": "与标准算例对照"
+  },
+  "homepage.bench.subtitle": {
+    "message": "标准颗粒算例可在站内直接运行，并逐步检查计算过程。"
+  },
+  "homepage.bench.tag.runnable": {
+    "message": "可运行算例"
+  },
+  "homepage.bench.tag.planned": {
+    "message": "算例建设中"
+  },
+  "homepage.bench.card1.title": {
+    "message": "随机堆积"
+  },
+  "homepage.bench.card1.desc": {
+    "message": "不规则颗粒降雨式沉积形成致密堆积——检验接触与沉积物理的基础算例。"
+  },
+  "homepage.bench.card2.title": {
+    "message": "叶片混合"
+  },
+  "homepage.bench.card2.desc": {
+    "message": "带 STL 导入几何的旋转叶片混合器——面向真实设备流程的检验算例。"
+  },
+  "homepage.bench.card3.title": {
+    "message": "三轴压缩"
+  },
+  "homepage.bench.card3.desc": {
+    "message": "不规则颗粒的常规三轴试验——岩土工程标准验证路径；脚本定稿前按 planned 标注。"
+  },
+  "homepage.bench.more": {
+    "message": "全部算例与动画图库"
   }
 }

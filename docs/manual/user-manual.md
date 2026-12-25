@@ -2,7 +2,7 @@
 title: "Phynexis Overview"
 ---
 
-Phynexis is a high-performance C++ particle engine for computational mechanics of granular and particulate materials. It unifies discrete element method (DEM) simulation, CFD-DEM fluid-particle coupling, and machine-learning acceleration under a single framework, scaling from desktop workstations to HPC clusters.
+Phynexis is a physics-first, high-performance C++ particle engine for computational mechanics of granular and particulate materials, built for real engineering use. It unifies discrete element method (DEM) simulation, CFD-DEM fluid-particle coupling, and machine-learning acceleration under a single framework, scaling from desktop workstations to HPC clusters.
 
 ### Core Modules
 
