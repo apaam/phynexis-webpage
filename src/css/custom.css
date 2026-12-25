@@ -1234,3 +1234,9 @@ html[data-theme='dark'] {
   color: var(--ifm-color-emphasis-700);
   line-height: 1.5;
 }
+
+/* The language glyph carries its visual weight high in the box; the nudge
+   keeps it optically level with the label (same fix as the sibling sites). */
+.navbar__link svg[class*='iconLanguage'] {
+  transform: translateY(1px);
+}
