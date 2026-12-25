@@ -9,9 +9,7 @@ sidebar_label: "关于"
 
 ### 联系方式
 
-- **赖正首 博士**，副教授  
-  中山大学土木工程学院  
-  邮箱：[laizhengsh@mail.sysu.edu.cn](mailto:laizhengsh@mail.sysu.edu.cn)
+- **赖正首** · [laizhengsh@mail.sysu.edu.cn](mailto:laizhengsh@mail.sysu.edu.cn)
 
 ### 技术支持请求应包含的内容
 

@@ -9,9 +9,7 @@ Phynexis is under active development. For technical questions, bug reports, or c
 
 ### Contact
 
-- **Dr. Zhengshou Lai**, Associate Professor  
-  School of Civil Engineering, Sun Yat-sen University  
-  Email: [laizhengsh@mail.sysu.edu.cn](mailto:laizhengsh@mail.sysu.edu.cn)
+- **Zhengshou Lai** · [laizhengsh@mail.sysu.edu.cn](mailto:laizhengsh@mail.sysu.edu.cn)
 
 ### What to Include in a Support Request
 
