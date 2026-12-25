@@ -89,7 +89,7 @@
 .px-grid {
   display: grid;
   gap: 1rem;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
 }
 
 .px-card {
@@ -98,13 +98,15 @@
   gap: 0.75rem;
   padding: 1.25rem;
   border: 1px solid var(--ifm-border-color-card);
-  border-radius: 14px;
+  border-radius: 6px;
+  border-top: 2px solid var(--ifm-color-primary);
   background: var(--ifm-background-surface-color);
   transition: border-color 120ms ease;
 }
 
-.px-card:hover {
-  border-color: var(--ifm-border-color-card-hover);
+.px-card:hover,
+.px-card:focus-within {
+  border-color: var(--ifm-color-primary);
   background: var(--ifm-background-color);
 }
 
@@ -155,6 +157,7 @@
 
 .px-card-actions {
   display: flex;
+  margin-top: auto;
   flex-wrap: wrap;
   gap: 1rem;
   font-size: 0.85rem;
@@ -164,7 +167,7 @@
 .px-card-actions a {
   display: inline-flex;
   align-items: center;
-  min-height: 24px;
+  min-height: 32px;
   color: var(--ifm-color-primary);
 }
 

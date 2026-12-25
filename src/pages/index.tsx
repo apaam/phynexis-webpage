@@ -60,6 +60,9 @@ export default function Home(): ReactNode {
               <div className={styles.heroActions}>
                 <Link className={styles.btnPrimary} to="/docs/manual/installation/">
                   <Translate id="homepage.hero.install">Install</Translate>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+                    <path d="M5 12h14m-6-6 6 6-6 6" />
+                  </svg>
                 </Link>
                 <Link className={styles.btnGhost} to="/docs/manual/">
                   <Translate id="homepage.hero.manual">Manual</Translate>
@@ -86,29 +89,76 @@ export default function Home(): ReactNode {
           </div>
         </header>
 
-        <section className={styles.scope} aria-labelledby="scope-heading">
+        <section className={styles.paths} aria-labelledby="paths-heading">
           <div className={styles.container}>
-            <h2 id="scope-heading" className={styles.sectionTitle}>
-              <Translate id="homepage.scope.heading">What this site is for</Translate>
-            </h2>
-            <p className={styles.sectionLead}>
-              <Translate
-                id="homepage.scope.text"
-                values={{
-                  pythonInterface: <strong className={styles.scopeEm}>Python interface</strong>,
-                  aboutLink: <Link to="/docs/about/"><Translate id="homepage.hero.about">About</Translate></Link>,
-                }}>
-                {
-                  'Guides, examples, and reference material for using Phynexis—especially through its {pythonInterface}, which is the main integration path we document here. The high-performance C++ core is distributed under research licensing; see {aboutLink} for contact and acknowledgements.'
-                }
-              </Translate>
-            </p>
+            <div className={styles.sectionHead}>
+              <h2 id="paths-heading" className={styles.sectionTitle}>
+                <Translate id="homepage.paths.heading">Explore the docs</Translate>
+              </h2>
+              <div className={styles.pathMore}>
+                <Link to="/docs/showcase/" className={styles.pathChip}>
+                  <Translate id="homepage.paths.showcase">
+                    Examples &amp; gallery
+                  </Translate>
+                </Link>
+                <Link to="/agents/" className={styles.pathChip}>
+                  <Translate id="homepage.paths.agents">For agents</Translate>
+                </Link>
+              </div>
+            </div>
+            <div className={styles.pathFeatured}>
+              <Link to="/docs/manual/" className={styles.pathTile}>
+                <span className={styles.pathIconWrap} aria-hidden>
+                  <svg className={styles.pathIcon} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z" />
+                    <polyline points="14,2 14,8 20,8" />
+                    <line x1="16" y1="13" x2="8" y2="13" />
+                    <line x1="16" y1="17" x2="8" y2="17" />
+                  </svg>
+                </span>
+                <span className={styles.pathLabel}>
+                  <Translate id="homepage.paths.manual.label">Manual</Translate>
+                </span>
+                <span className={styles.pathDesc}>
+                  <Translate id="homepage.paths.manual.desc">Tutorials, theory notes, build tips</Translate>
+                </span>
+              </Link>
+              <Link to="/docs/python-api/" className={styles.pathTile}>
+                <span className={styles.pathIconWrap} aria-hidden>
+                  <svg className={styles.pathIcon} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+                    <polyline points="16 18 22 12 16 6" />
+                    <polyline points="8 6 2 12 8 18" />
+                  </svg>
+                </span>
+                <span className={styles.pathLabel}>
+                  <Translate id="homepage.paths.pythonApi.label">Python API</Translate>
+                </span>
+                <span className={styles.pathDesc}>
+                  <Translate id="homepage.paths.pythonApi.desc">Modules, classes, and signatures</Translate>
+                </span>
+              </Link>
+              <Link to="/docs/download/" className={styles.pathTile}>
+                <span className={styles.pathIconWrap} aria-hidden>
+                  <svg className={styles.pathIcon} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                    <polyline points="7 10 12 15 17 10" />
+                    <line x1="12" y1="15" x2="12" y2="3" />
+                  </svg>
+                </span>
+                <span className={styles.pathLabel}>
+                  <Translate id="homepage.paths.download.label">Download</Translate>
+                </span>
+                <span className={styles.pathDesc}>
+                  <Translate id="homepage.paths.download.desc">PDFs and packaged assets</Translate>
+                </span>
+              </Link>
+            </div>
           </div>
         </section>
 
         <section className={styles.products} aria-labelledby="products-heading">
           <div className={styles.container}>
-            <div className={styles.productsHead}>
+            <div className={styles.sectionHead}>
               <h2 id="products-heading" className={styles.sectionTitle}>
                 <Translate id="homepage.products.heading">Product family</Translate>
               </h2>
@@ -180,68 +230,23 @@ export default function Home(): ReactNode {
           </div>
         </section>
 
-        <section className={styles.paths} aria-labelledby="paths-heading">
+        <section className={styles.scope} aria-labelledby="scope-heading">
           <div className={styles.container}>
-            <h2 id="paths-heading" className={styles.sectionTitle}>
-              <Translate id="homepage.paths.heading">Explore the docs</Translate>
+            <h2 id="scope-heading" className={styles.sectionTitle}>
+              <Translate id="homepage.scope.heading">What this site is for</Translate>
             </h2>
-            <div className={styles.pathFeatured}>
-              <Link to="/docs/manual/" className={styles.pathTile}>
-                <span className={styles.pathIconWrap} aria-hidden>
-                  <svg className={styles.pathIcon} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-                    <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z" />
-                    <polyline points="14,2 14,8 20,8" />
-                    <line x1="16" y1="13" x2="8" y2="13" />
-                    <line x1="16" y1="17" x2="8" y2="17" />
-                  </svg>
-                </span>
-                <span className={styles.pathLabel}>
-                  <Translate id="homepage.paths.manual.label">Manual</Translate>
-                </span>
-                <span className={styles.pathDesc}>
-                  <Translate id="homepage.paths.manual.desc">Tutorials, theory notes, build tips</Translate>
-                </span>
-              </Link>
-              <Link to="/docs/python-api/" className={styles.pathTile}>
-                <span className={styles.pathIconWrap} aria-hidden>
-                  <svg className={styles.pathIcon} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-                    <polyline points="16 18 22 12 16 6" />
-                    <polyline points="8 6 2 12 8 18" />
-                  </svg>
-                </span>
-                <span className={styles.pathLabel}>
-                  <Translate id="homepage.paths.pythonApi.label">Python API</Translate>
-                </span>
-                <span className={styles.pathDesc}>
-                  <Translate id="homepage.paths.pythonApi.desc">Modules, classes, and signatures</Translate>
-                </span>
-              </Link>
-              <Link to="/docs/download/" className={styles.pathTile}>
-                <span className={styles.pathIconWrap} aria-hidden>
-                  <svg className={styles.pathIcon} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-                    <polyline points="7 10 12 15 17 10" />
-                    <line x1="12" y1="15" x2="12" y2="3" />
-                  </svg>
-                </span>
-                <span className={styles.pathLabel}>
-                  <Translate id="homepage.paths.download.label">Download</Translate>
-                </span>
-                <span className={styles.pathDesc}>
-                  <Translate id="homepage.paths.download.desc">PDFs and packaged assets</Translate>
-                </span>
-              </Link>
-            </div>
-            <div className={styles.pathMore}>
-              <Link to="/docs/showcase/" className={styles.pathChip}>
-                <Translate id="homepage.paths.showcase">
-                  Examples &amp; gallery
-                </Translate>
-              </Link>
-              <Link to="/agents/" className={styles.pathChip}>
-                <Translate id="homepage.paths.agents">For agents</Translate>
-              </Link>
-            </div>
+            <p className={styles.sectionLead}>
+              <Translate
+                id="homepage.scope.text"
+                values={{
+                  pythonInterface: <strong className={styles.scopeEm}>Python interface</strong>,
+                  aboutLink: <Link to="/docs/about/"><Translate id="homepage.hero.about">About</Translate></Link>,
+                }}>
+                {
+                  'Guides, examples, and reference material for using Phynexis—especially through its {pythonInterface}, which is the main integration path we document here. The high-performance C++ core is distributed under research licensing; see {aboutLink} for contact and acknowledgements.'
+                }
+              </Translate>
+            </p>
           </div>
         </section>
 

@@ -276,7 +276,7 @@ Views are non-owning. They are constructed from `BoundLayout` or raw `FieldBase*
 
 ## 7. Storage Implementations
 
-### 7.1 Field<T> — 1D Contiguous Array
+### 7.1 `Field<T>` — 1D Contiguous Array {#71-field--1d-contiguous-array}
 
 `Field<T>` is the workhorse scalar storage. It owns a raw `T*` buffer with explicit `size_` and `capacity_` (no `std::vector` overhead). Dynamic operations are optimized:
 
@@ -284,7 +284,7 @@ Views are non-owning. They are constructed from `BoundLayout` or raw `FieldBase*
 - **Erase/reorder**: Uses `parallel_for` for non-trivially-copyable types; `std::memcpy` for trivially-copyable bulk ops.
 - **Stream compaction** (`erase_indices`): Boolean mask + prefix sum → two-phase parallel copy.
 
-### 7.2 VecXField<T> — 2D Jagged Array
+### 7.2 `VecXField<T>` — 2D Jagged Array {#72-vecxfield--2d-jagged-array}
 
 `VecXField<T>` stores variable-length data per row (e.g., neighbor lists, contact pairs). Each row is a separately allocated `T*` with its own `size_`/`capacity_`.
 

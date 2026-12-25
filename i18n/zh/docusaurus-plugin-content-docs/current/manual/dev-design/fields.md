@@ -278,7 +278,7 @@ public:
 
 ## 7. 存储实现
 
-### 7.1 Field<T> — 一维连续数组
+### 7.1 `Field<T>` — 一维连续数组 {#71-field--一维连续数组}
 
 `Field<T>` 是承担主要工作的标量存储。它拥有一个带显式 `size_` 与 `capacity_` 的裸 `T*` 缓冲区（没有 `std::vector` 的开销）。动态操作经过优化：
 
@@ -286,7 +286,7 @@ public:
 - **删除/重排**：对非平凡可复制类型使用 `parallel_for`；对平凡可复制的批量操作使用 `std::memcpy`。
 - **流压缩**（`erase_indices`）：布尔掩码 + 前缀和 → 两阶段并行复制。
 
-### 7.2 VecXField<T> — 二维锯齿数组
+### 7.2 `VecXField<T>` — 二维锯齿数组 {#72-vecxfield--二维锯齿数组}
 
 `VecXField<T>` 按行存储变长数据（例如邻居列表、接触对）。每一行都是单独分配的 `T*`，拥有自己的 `size_`/`capacity_`。
 

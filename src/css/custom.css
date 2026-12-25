@@ -21,14 +21,14 @@
 
   /* Background Colors - 3-layer hierarchy: page → card → hover */
   --ifm-background-color: #ffffff;
-  --ifm-background-surface-color: #f5f5f7;
+  --ifm-background-surface-color: #f2f6f7;
   --ifm-background-secondary: #ececee;
   --ifm-background-tertiary: #e2e2e5;
 
   /* Text Colors - Apple-style neutral gray */
-  --ifm-font-color-base: #1d1d1f;
-  --ifm-font-color-secondary: #6e6e73;
-  --ifm-font-color-tertiary: #75757a;
+  --ifm-font-color-base: #132a32;
+  --ifm-font-color-secondary: #52636c;
+  --ifm-font-color-tertiary: #5a6b73;
   --ifm-font-color-muted: #a1a1a6;
 
   /* Interactive States */
@@ -45,13 +45,13 @@
   --ifm-border-color-card-hover: rgba(0, 0, 0, 0.12);
 
   /* Code Blocks */
-  --ifm-code-background: #f5f5f7;
-  --ifm-code-color: #1d1d1f;
+  --ifm-code-background: #f2f6f7;
+  --ifm-code-color: #132a32;
   --docusaurus-highlighted-code-line-bg: rgba(13, 115, 119, 0.1);
 
   /* Component-specific - Unified background system */
   --ifm-navbar-background-color: rgba(255, 255, 255, 0.92);
-  --ifm-sidebar-background-color: #f5f5f7;
+  --ifm-sidebar-background-color: #f2f6f7;
   --ifm-footer-background-color: #ffffff;
 
   /* Card backgrounds */
@@ -66,7 +66,7 @@
   /* Typography */
   --ifm-font-family-base: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
   --ifm-font-family-monospace: 'SF Mono', 'Fira Code', 'JetBrains Mono', monospace;
-  --ifm-heading-font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif;
+  --ifm-heading-font-family: 'Avenir Next', 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
   --ifm-heading-font-weight: 600;
   --ifm-heading-line-height: 1.2;
   --ifm-h1-font-size: 2rem;
@@ -76,7 +76,7 @@
   /* Spacing */
   --ifm-leading-desktop: 1.8;
   --ifm-leading-mobile: 1.6;
-  --ifm-navbar-height: 56px;
+  --ifm-navbar-height: 64px;
   --ifm-navbar-padding-horizontal: 2rem;
   --ifm-navbar-shadow: none;
 }
@@ -246,8 +246,9 @@ textarea:focus-visible {
 .navbar__link {
   font-weight: 500;
   color: var(--ifm-font-color-secondary);
-  padding: 0.5rem 1rem;
-  border-radius: 8px;
+  padding: 0.5rem clamp(0.5rem, 1.05vw, 0.9rem);
+  font-size: 0.94rem;
+  border-radius: 5px;
   transition:
     color 0.2s ease,
     background-color 0.2s ease;
@@ -835,6 +836,9 @@ html[data-theme='dark'] {
 
 @media screen and (max-width: 996px) {
   .navbar {
+    /* A filter on the bar traps the fixed mobile drawer. */
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
     padding: 0 1rem;
   }
 
