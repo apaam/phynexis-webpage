@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 423">
+  <defs>
+    <pattern id="grains" width="64" height="52" patternUnits="userSpaceOnUse">
+      <g stroke="#394f66" stroke-width="1.4" stroke-linejoin="round">
+        <path fill="#8da9c0" d="M2 13 8 2 22 4 26 19 12 25 3 21Z"/>
+        <path fill="#b4ccdb" d="M28 8 38 1 53 8 46 23 30 20Z"/>
+        <path fill="#d4e0e9" d="M57 1 63 4 63 21 52 24Z"/>
+        <path fill="#c3d6e6" d="M1 26 16 29 17 47 5 51 1 42Z"/>
+        <path fill="#799bb6" d="M20 28 32 24 44 35 34 51 21 45Z"/>
+        <path fill="#d7b7a7" d="M46 30 59 26 63 43 57 51 40 49Z"/>
+      </g>
+    </pattern>
+    <marker id="arrow" orient="auto" markerWidth="6" markerHeight="6" refX="4" refY="3"><path fill="#a34236" d="M0 0 5 3 0 6Z"/></marker>
+  </defs>
+  <rect width="640" height="423" fill="#fff"/>
+  <rect x="186" y="68" width="268" height="286" rx="14" fill="#eef5fa" stroke="#86a5bb" stroke-width="2"/>
+  <rect x="243" y="97" width="154" height="228" rx="6" fill="url(#grains)" stroke="#334f65" stroke-width="3"/>
+  <path fill="#43596a" d="M230 82h180v17H230zM230 323h180v17H230z"/>
+  <g fill="none" stroke="#a34236" stroke-width="5" marker-end="url(#arrow)">
+    <path d="M320 17v55"/><path d="M320 405v-55"/>
+    <path d="M130 145h96"/><path d="M130 211h96"/><path d="M130 277h96"/>
+    <path d="M510 145h-96"/><path d="M510 211h-96"/><path d="M510 277h-96"/>
+  </g>
+</svg>

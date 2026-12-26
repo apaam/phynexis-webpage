@@ -14,6 +14,15 @@ import styles from './index.module.css';
 
 const products = (statusJson as unknown as StatusData).products;
 
+function CapabilityIcon({path}: {path: string}): ReactNode {
+  return (
+    <svg className={styles.capabilityIcon} viewBox="0 0 32 32" fill="none"
+      stroke="currentColor" strokeWidth="1.65" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+      <path d={path} />
+    </svg>
+  );
+}
+
 export default function Home(): ReactNode {
   const {siteConfig} = useDocusaurusContext();
   const heroBg = useBaseUrl('/img/hero-bg.jpg');
@@ -183,6 +192,7 @@ export default function Home(): ReactNode {
             </p>
             <ul className={styles.pillarGrid}>
               <li className={styles.pillarCard}>
+                <CapabilityIcon path="M3 9l6-6 8 5-4 9-9-1zM17 8l9-2 3 9-8 4-8-2M13 17l-5 9 11 3 2-10" />
                 <h3 className={styles.pillarTitle}>
                   <Translate id="homepage.pillars.card1.title">Discrete elements</Translate>
                 </h3>
@@ -194,6 +204,7 @@ export default function Home(): ReactNode {
                 </p>
               </li>
               <li className={styles.pillarCard}>
+                <CapabilityIcon path="M3 9c8 1 11-9 26-4M3 16c9 0 10-11 26-5M3 24c5 0 8-6 11-7m11-2 4 1M25 22a5 5 0 1 0-10 0 5 5 0 1 0 10 0" />
                 <h3 className={styles.pillarTitle}>
                   <Translate id="homepage.pillars.card2.title">Fluid–particle coupling</Translate>
                 </h3>
@@ -205,6 +216,7 @@ export default function Home(): ReactNode {
                 </p>
               </li>
               <li className={styles.pillarCard}>
+                <CapabilityIcon path="M11 3h10v8H11zM3 21h10v8H3zm16 0h10v8H19zM16 11v5M8 21v-5h16v5" />
                 <h3 className={styles.pillarTitle}>
                   <Translate id="homepage.pillars.card3.title">Parallel computing</Translate>
                 </h3>
@@ -216,6 +228,7 @@ export default function Home(): ReactNode {
                 </p>
               </li>
               <li className={styles.pillarCard}>
+                <CapabilityIcon path="M6 5a2 2 0 1 0 .01 4A2 2 0 0 0 6 5M6 23a2 2 0 1 0 .01 4A2 2 0 0 0 6 23M16 12a4 4 0 1 0 .01 8A4 4 0 0 0 16 12M27 5a2 2 0 1 0 .01 4A2 2 0 0 0 27 5M27 23a2 2 0 1 0 .01 4A2 2 0 0 0 27 23M8 8l5 5M8 24l5-5M25 8l-6 5m6 11-6-5" />
                 <h3 className={styles.pillarTitle}>
                   <Translate id="homepage.pillars.card4.title">Machine learning</Translate>
                 </h3>
@@ -244,6 +257,8 @@ export default function Home(): ReactNode {
             <ul className={styles.benchGrid}>
               <li>
                 <Link to="/docs/showcase/cases/random-packing/" className={styles.benchCard}>
+                  <img className={styles.caseView} src={useBaseUrl('/img/showcase/random-packing.webp')}
+                    alt="" loading="lazy" width={640} height={423} />
                   <span className={styles.benchTag}>
                     <Translate id="homepage.bench.tag.runnable">Python script</Translate>
                   </span>
@@ -260,6 +275,8 @@ export default function Home(): ReactNode {
               </li>
               <li>
                 <Link to="/docs/showcase/cases/blade-mixing/" className={styles.benchCard}>
+                  <img className={styles.caseView} src={useBaseUrl('/img/showcase/granular-mixing.webp')}
+                    alt="" loading="lazy" width={640} height={423} />
                   <span className={styles.benchTag}>
                     <Translate id="homepage.bench.tag.runnable">Python script</Translate>
                   </span>
@@ -276,6 +293,8 @@ export default function Home(): ReactNode {
               </li>
               <li>
                 <Link to="/docs/showcase/cases/triaxial-compression/" className={styles.benchCard}>
+                  <img className={styles.caseView} src={useBaseUrl('/img/showcase/triaxial-schematic.svg')}
+                    alt="" loading="lazy" width={640} height={423} />
                   <span className={styles.benchPending}>
                     <Translate id="homepage.bench.tag.planned">Script forthcoming</Translate>
                   </span>
