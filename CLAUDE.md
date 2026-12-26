@@ -98,3 +98,18 @@ Guardrails:
 - Honest status: research-license distribution and the beta channel are stated as-is; never imply GA or self-developed AI foundations.
 - "Real engineering" claims must point at shipped evidence (benchmark cases, showcase gallery, quantified comparisons). Planned capabilities stay labeled planned.
 - Do not name in-progress digital-twin projects on this site.
+
+## Asset & collaboration notes (2026-12)
+
+- **Fonts**: Literata + Source Sans 3 woff2 under `static/fonts/` are self-hosted
+  copies (SIL OFL) taken from the xiaohe-webpage site — keep them in sync by
+  copying, not re-downloading.
+- **i18n**: copy lives in BOTH `i18n/en/code.json` and `i18n/zh/code.json`;
+  either overrides the inline TSX defaults. Change copy in all three places
+  and verify `/en/` with curl.
+- **parsim wording**: the manual and landing page name **parsim** as the
+  parallel-simulation framework (scene graph + operators + simulator) and the
+  Python entry point. Keep module claims aligned with `phynexis::` bindings
+  (netdem, fvmdem, netfem, peridigm, ml, …).
+- **Single-writer commits**: add only task files; push straight to main on
+  GitHub (deploys via Actions).
