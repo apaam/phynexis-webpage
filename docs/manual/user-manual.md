@@ -2,12 +2,13 @@
 title: "Phynexis Overview"
 ---
 
-Phynexis is a physics-first, high-performance C++ particle engine for computational mechanics of granular and particulate materials, built for real engineering use. It unifies discrete element method (DEM) simulation, CFD-DEM fluid-particle coupling, and machine-learning acceleration under a single framework, scaling from desktop workstations to HPC clusters.
+Phynexis is a physics-first, high-performance C++ particle engine for computational mechanics of granular and particulate materials, built for real engineering use. It unifies discrete element method (DEM) simulation, CFD-DEM fluid-particle coupling, and machine-learning acceleration under a single framework, scaling from desktop workstations to HPC clusters. The common entry point of the framework is **parsim**, the parallel-simulation layer that describes a simulation as a scene graph, applies operators, and drives the solvers — the same abstraction the Python API is built on.
 
 ### Core Modules
 
 | Module | Description |
 |--------|-------------|
+| **parsim** | Parallel-simulation framework: the scene graph, operators and simulator that every method module plugs into; the common Python entry point. |
 | **NetDEM** | Discrete element solver with sphere, GJK, and signed-distance-field (SDF) contact algorithms for arbitrary particle shapes. Supports hybrid OpenMP/MPI parallelism. |
 | **CFDDEM** | Coupled CFD-DEM solvers (hybridCFDdem, interIBdem, semiResolvedCFDdem) for fluid-particle interaction, built on OpenFOAM. |
 | **Peridigm** | Peridynamics-based particle breakage analysis with level-set domain splitting for fragment reconstruction. |
