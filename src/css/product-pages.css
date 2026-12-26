@@ -279,48 +279,69 @@
 }
 
 .px-table-wrap {
+  margin-block: 1rem;
   overflow-x: auto;
   overscroll-behavior-x: contain;
-  border: 1px solid var(--ifm-border-color-card);
-  border-radius: 12px;
-  background: var(--ifm-background-color);
-}
-
-/* The status matrix is a flat table, not a striped one. */
-.px-table tbody tr,
-.px-table tbody tr:nth-child(2n) {
-  background: transparent;
 }
 
 .px-table {
-  display: table;
-  width: 100%;
-  border-collapse: collapse;
   font-size: 0.9rem;
 }
 
-.px-table th,
-.px-table td {
-  padding: 0.65rem 0.9rem;
-  border-bottom: 1px solid var(--ifm-border-color);
-  text-align: left;
-  vertical-align: top;
-}
-
-.px-table tr:last-child td {
-  border-bottom: 0;
-}
-
 .px-table th {
-  background: var(--ifm-background-surface-color);
-  color: var(--ifm-font-color-tertiary);
-  font-size: 0.7rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font-size: 0.8125rem;
+  letter-spacing: 0.02em;
 }
 
 .px-table a {
   font-weight: 500;
+}
+
+.px-status-table td {
+  vertical-align: middle;
+}
+
+.px-status-table td:first-child {
+  color: var(--ifm-font-color-base);
+}
+
+.px-status-table :is(th, td):last-child {
+  text-align: right;
+}
+
+@media (max-width: 36rem) {
+  .px-status-table thead {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+
+  .px-status-table tbody tr {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.75rem 0;
+    border-top: 1px solid var(--ifm-border-color-strong);
+  }
+
+  .px-status-table tbody tr td {
+    padding: 0;
+    border: 0;
+  }
+
+  .px-status-table td:first-child {
+    grid-column: 1 / -1;
+    font-weight: 500;
+  }
+
+  .px-status-table a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2rem;
+  }
 }
 
 .px-issues {

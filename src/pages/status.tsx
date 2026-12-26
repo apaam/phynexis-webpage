@@ -76,7 +76,7 @@ function ProductStatusBlock({product}: {product: ProductStatus}): ReactNode {
           role="region"
           aria-label={caption}
           tabIndex={0}>
-          <table className="px-table">
+          <table className="px-table px-status-table">
             <caption className="px-sr-only">{caption}</caption>
             <thead>
               <tr>
@@ -94,7 +94,11 @@ function ProductStatusBlock({product}: {product: ProductStatus}): ReactNode {
                   </td>
                   <td>
                     {feature.docs ? (
-                      <Link to={feature.docs}>{t.common.open}</Link>
+                      <Link
+                        to={feature.docs}
+                        aria-label={`${t.common.open} · ${localized(feature.name, feature.name_zh, locale)}`}>
+                        {t.common.open}
+                      </Link>
                     ) : (
                       <span className="px-section-note">
                         {t.common.notDocumented}

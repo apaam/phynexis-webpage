@@ -572,53 +572,75 @@ textarea:focus-visible {
    Table Styles
    ============================================================================ */
 
-/*
- * Infima sets `table { display: block; overflow: auto; }` for horizontal scroll.
- * That breaks normal column stretching — tables stay content-width with empty space.
- * Restore table layout in markdown so `width: 100%` fills the article column.
- */
-.theme-doc-markdown table,
-.markdown table {
-  display: table;
-  width: 100%;
+/* Keep the article width independent of wide API and reference tables. */
+.doc-table-scroll {
   max-width: 100%;
-  table-layout: auto;
+  margin-block: 1.25rem;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
 }
 
 table {
-  border-collapse: separate;
+  --ifm-table-border-width: 0px;
+  --ifm-table-background: transparent;
+  --ifm-table-stripe-background: transparent;
+  --ifm-table-head-background: transparent;
+  display: table;
+  width: 100%;
+  margin: 0;
   border-spacing: 0;
-  border-radius: 8px;
-  overflow: hidden;
-  border: 1px solid var(--ifm-border-color);
-  margin: 1rem 0;
-  background: var(--ifm-background-surface-color);
   font-size: 0.9375rem;
+  font-variant-numeric: tabular-nums;
 }
 
-table thead {
-  background: var(--ifm-background-secondary);
+table thead tr {
+  border-bottom: 0;
+}
+
+table th,
+table td {
+  padding: 0.7rem 0.85rem;
+  vertical-align: top;
+  text-align: left;
 }
 
 table th {
-  font-weight: 600;
-  padding: 0.625rem 0.75rem;
-  border-bottom: 1px solid var(--ifm-border-color);
+  border-bottom: 1px solid color-mix(in srgb, var(--ifm-font-color-base) 22%, transparent);
   color: var(--ifm-font-color-base);
+  font-size: 0.875rem;
+  font-weight: 600;
 }
 
 table td {
-  padding: 0.625rem 0.75rem;
-  border-bottom: 1px solid var(--ifm-border-color-subtle);
   color: var(--ifm-font-color-secondary);
 }
 
-table tr:last-child td {
-  border-bottom: none;
+table tbody tr + tr td {
+  border-top: 1px solid var(--ifm-border-color-strong);
 }
 
-table tr:hover td {
-  background: var(--ifm-background-secondary);
+table :is(th, td):first-child {
+  padding-left: 0;
+}
+
+table :is(th, td):last-child {
+  padding-right: 0;
+}
+
+.doc-table-scroll td:first-child {
+  color: var(--ifm-font-color-base);
+  font-weight: 500;
+  min-width: 5em;
+}
+
+.doc-table-scroll table:has(th:nth-child(4)) {
+  min-width: 36rem;
+}
+
+@media (hover: hover) {
+  table tbody tr:hover {
+    background-color: color-mix(in srgb, var(--ifm-color-primary) 4%, transparent);
+  }
 }
 
 /* ============================================================================
